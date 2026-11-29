@@ -157,6 +157,28 @@ SDC *MATLAB Programming for Engineers* - Pratap *Getting Started with MATLAB*
   - [9.6 Pie Charts](#96-pie-charts)
   - [9.7 3D Surface, Colormap, Viewpoint, Colorbar](#97-3d-surface-colormap-viewpoint-colorbar)
 - [SDC Chapter 9 — Exercises](#sdc-chapter-9--exercises)
+- [SDC Chapter 10 — MATLAB Toolboxes: Curve Fitting](#sdc-chapter-10--matlab-toolboxes-curve-fitting)
+  - [10.1 Introduction: Toolboxes and the Help Screen](#101-introduction-toolboxes-and-the-help-screen)
+  - [10.2 Apps Tab](#102-apps-tab)
+  - [10.3 Curve Fitting: Computer Use Example](#103-curve-fitting-computer-use-example)
+  - [10.4 Goodness of Fit](#104-goodness-of-fit)
+  - [10.5 Fitting Methods](#105-fitting-methods)
+  - [10.6 Heat-Treatment Curve Fitting Example](#106-heat-treatment-curve-fitting-example)
+  - [10.7 Checking Projections: curve4 and curve5](#107-checking-projections-curve4-and-curve5)
+  - [10.8 Rate of Change: Where This Goes Next](#108-rate-of-change-where-this-goes-next)
+- [SDC Chapter 10 — Exercises](#sdc-chapter-10--exercises)
+- [SDC Chapter 11 — Symbolic Math](#sdc-chapter-11--symbolic-math)
+  - [11.1 Introduction](#111-introduction)
+  - [11.2 Getting Started with Sym Variables](#112-getting-started-with-sym-variables)
+  - [11.3 The Live Editor: Velocity Formula](#113-the-live-editor-velocity-formula)
+  - [11.4 Entering Code in the Live Editor](#114-entering-code-in-the-live-editor)
+  - [11.5 Adding Text in the Live Editor](#115-adding-text-in-the-live-editor)
+  - [11.6 Embedding Images in the Live Editor](#116-embedding-images-in-the-live-editor)
+  - [11.7 Rate of Change Curves: ratecurve.m](#117-rate-of-change-curves-ratecurvem)
+  - [11.8 Symbolic, Variable-Precision and Double Arithmetic](#118-symbolic-variable-precision-and-double-arithmetic)
+  - [11.9 Using Symbolic Math with Units](#119-using-symbolic-math-with-units)
+  - [11.10 terminal_velocitySymUnits](#1110-terminal_velocitysymunits)
+- [SDC Chapter 11 — Exercises](#sdc-chapter-11--exercises)
 - [HO — Trend Analysis and Forecasting (Week 9)](#ho--trend-analysis-and-forecasting-week-9)
   - [H.1 Forecasting and Trend Projection](#h1-forecasting-and-trend-projection)
   - [H.2 Least-Squares Regression](#h2-least-squares-regression)
@@ -667,7 +689,7 @@ Topics: ls mkdir * path; importing - exporting
 | `#4 Graph y=x^3-12x` | 5 | P.202 | [Ex 9.4](#sdc-ch9-ex-4) |
 | #5 Graph Mortality-1.xlsx | 5 | P202 | [Ex 9.5](#sdc-ch9-ex-5) |
 
-### Chap 10 - Tools (20 pts) - [HO — Trend Analysis and Forecasting (Week 9)](#ho--trend-analysis-and-forecasting-week-9)
+### Chap 10 - Tools (20 pts) - [SDC Chapter 10 — MATLAB Toolboxes: Curve Fitting](#sdc-chapter-10--matlab-toolboxes-curve-fitting)
 
 **Chapter 10 - Matlab Toolboxes: Curve Fitting** (Ch.10 - 2 projects - 5 exercises)
 
@@ -676,30 +698,30 @@ Topics: ls mkdir * path; importing - exporting
 | If using Octave - Do in Excel |  | P.203-18 | [HO — Trend Analysis and Forecasting (Week 9)](#ho--trend-analysis-and-forecasting-week-9) |
 | Also do Canvas HO "Forcasting" |  |  | [HO — Trend Analysis and Forecasting (Week 9)](#ho--trend-analysis-and-forecasting-week-9) |
 | **Exercises10  #1 - 5** |  |  |  |
-| #1  USPopulationData.xlsx | 5 | P.219 | [HO — Trend Analysis and Forecasting — Exercises](#ho--trend-analysis-and-forecasting--exercises) |
-| #2 Curve fit equation for growth | 5 | P.219 | [HO — Trend Analysis and Forecasting — Exercises](#ho--trend-analysis-and-forecasting--exercises) |
-| #3 Compare Equation for 2016 | 5 | P.219 | [HO — Trend Analysis and Forecasting — Exercises](#ho--trend-analysis-and-forecasting--exercises) |
-| #4 Projected 2043 population | 5 | P.219 | [HO — Trend Analysis and Forecasting — Exercises](#ho--trend-analysis-and-forecasting--exercises) |
-| #5 HeatTreatData.xlsx | 5 | P.219 | [HO — Trend Analysis and Forecasting — Exercises](#ho--trend-analysis-and-forecasting--exercises) |
+| #1  USPopulationData.xlsx | 5 | P.219 | [Ex 10.1](#sdc-ch10-ex-1) |
+| #2 Curve fit equation for growth | 5 | P.219 | [Ex 10.2](#sdc-ch10-ex-2) |
+| #3 Compare Equation for 2016 | 5 | P.219 | [Ex 10.3](#sdc-ch10-ex-3) |
+| #4 Projected 2043 population | 5 | P.219 | [Ex 10.4](#sdc-ch10-ex-4) |
+| #5 HeatTreatData.xlsx | 5 | P.219 | [Ex 10.5](#sdc-ch10-ex-5) |
 
-### Chap 11 - Symbolic Math (20 pts)
+### Chap 11 - Symbolic Math (20 pts) - [SDC Chapter 11 — Symbolic Math](#sdc-chapter-11--symbolic-math)
 
 **Chapter 11 - Symbolic Math** (Ch.11 - 6 inputs - 5 exercises)
 
 | Item | Pts | SDC Book | Notebook link |
 |---|---|---|---|
-| `>> syms x; f(x) = sin(x); fplot(f)` | 5 | P.221 | - |
+| `>> syms x; f(x) = sin(x); fplot(f)` | 5 | P.221 | [11.2 Getting Started with Sym Variables](#112-getting-started-with-sym-variables) |
 | `>> fplot (sin(x), '-.b')` | 5 | P.222 | - |
-| Live Editor | 5 | P.223-30 | - |
+| Live Editor | 5 | P.223-30 | [11.3 The Live Editor: Velocity Formula](#113-the-live-editor-velocity-formula) |
 | `>>syms x;  p1 = .0008579` | 5 | P.230-31 | - |
-| load ratecurve.m | 5 | P.232-33 | - |
-| `>> terminal_velocitySymUnits` | 5 | P.233-36 | - |
+| load ratecurve.m | 5 | P.232-33 | [11.7 Rate of Change Curves: ratecurve.m](#117-rate-of-change-curves-ratecurvem) |
+| `>> terminal_velocitySymUnits` | 5 | P.233-36 | [11.10 terminal_velocitySymUnits](#1110-terminal_velocitysymunits) |
 | **Exercises11  #1 - 5** |  |  |  |
-| #1 GT 585/hr or 350/hr? | 5 | P.238 | - |
-| #2 script to convert density | 5 | P.238 | - |
-| #3  sin(x) asin(x) sin(h) | 5 | P.239 | - |
-| #4 simplify expressions | 5 | P.239 | - |
-| #5 Explain w/sketch | 5 | P.239 | - |
+| #1 GT 585/hr or 350/hr? | 5 | P.238 | [Ex 11.1](#sdc-ch11-ex-1) |
+| #2 script to convert density | 5 | P.238 | [Ex 11.2](#sdc-ch11-ex-2) |
+| #3  sin(x) asin(x) sin(h) | 5 | P.239 | [Ex 11.3](#sdc-ch11-ex-3) |
+| #4 simplify expressions | 5 | P.239 | [Ex 11.4](#sdc-ch11-ex-4) |
+| #5 Explain w/sketch | 5 | P.239 | [Ex 11.5](#sdc-ch11-ex-5) |
 
 
 **Pratap  Tutorial 1**
