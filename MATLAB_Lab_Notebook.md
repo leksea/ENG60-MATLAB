@@ -11680,6 +11680,1338 @@ ylabel('Value from Mortality-1.xlsx')
 
 ---
 
+## SDC Chapter 10 — MATLAB Toolboxes: Curve Fitting
+
+### Objectives
+
+1. MATLAB toolboxes.
+2. Curve Fitting toolbox.
+3. Basic issues in curve fitting.
+
+### Summary of functions used in this chapter
+
+| Function / keyword | What it does | Example |
+|---|---|---|
+| `load` | load variables from a .mat file | `load('ComputerUse2012.mat')` |
+| `scatter(x,y)` | scatter plot (Plots tab > Scatter) | `scatter(Year,ComputerUseinthousands)` |
+| Curve Fitting app | Apps tab > Curve Fitting. Pick X data, Y data, fit type | Polynomial, Exponential, Custom Equation |
+| `edit` | create / open a script in the Editor | `edit curve4` |
+| `format` | digits shown in the Command Window | `format long` |
+
+
+### 10.1 Introduction: Toolboxes and the Help Screen
+
+- **Toolboxes** = add-ons to main MATLAB. Extend it for many applications and features.
+- Typical student suite: Simulink + Control Systems, Data Acquisition, DSP System, Image Processing, Instrument Control, Optimization, Signal Processing, Simulink Control Design, Statistics & Machine Learning, Symbolic Math.
+- Add-ons $\rightarrow$ you may or may not have them licensed.
+- Main help screen shows toolboxes you have: click **Help** (?), look under **My Products**.
+
+### 10.2 Apps Tab
+
+- **Apps tab** (Applications) = GUI to browse apps for your add-on toolboxes.
+- **Get More Apps** $\rightarrow$ install additional apps and purchase them.
+- **Install App** $\rightarrow$ install an app.
+- **Package App** $\rightarrow$ package your own apps / toolboxes so others can use them.
+- Buttons at right depend on which apps you have licensed and installed.
+### 10.3 Curve Fitting: Computer Use Example
+
+- **Curve fitting** = generate an equation / function from given data points. Equation then predicts or extrapolates beyond measured data.
+- Example: school district measures enrollment over years $\rightarrow$ equation predicts students in future years.
+- Data file `ComputerUse2012.mat`: years 1989 through 2012 and number of households (in thousands) using computers.
+
+Load it (Command Window or browse to the file) and scatter plot:
+
+```matlab
+load('ComputerUse2012.mat')
+scatter(Year,ComputerUseinthousands)
+```
+
+- Workspace shows two variables: `Year`, `ComputerUseinthousands`.
+- Same plot with **PLOTS** tab: select both variables, click **Scatter**.
+Fit a curve:
+
+1. **Apps** tab $\rightarrow$ **Curve Fitting**. Curve Fitting Tool opens.
+2. X data: `Year`.
+3. Y data: `ComputerUseinthousands`.
+4. Fit type: **Polynomial** (central area), Degree 1.
+
+Results panel, upper portion:
+
+```text
+Linear model Poly1:
+f(x) = p1*x + p2
+Coefficients (with 95% confidence bounds):
+p1 = 1252 (1153, 1351)
+p2 = -2.396e+06 (-2.595e+06, -2.198e+06)
+```
+### 10.4 Goodness of Fit
+
+- Results area shows how well the curve matches the data points. Use the statistics to compare fits from different fit algorithms.
+- Smaller error between fit equation and data points $\rightarrow$ equation may predict more accurately.
+- Detailed explanation of fit statistics = a course in itself. Brief descriptions here. More in MATLAB help.
+
+Fit statistics for the computer use data (poly1):
+
+```text
+Goodness of fit:
+SSE: 1.824e+07
+R-square: 0.9875
+Adjusted R-square: 0.9862
+RMSE: 1351
+```
+
+| Statistic | What it measures | Better |
+|---|---|---|
+| **SSE** (sum of squares) | deviation of actual data from predicted curve: sum of squares of the deviations. Always positive. | closer to 0 |
+| **R-square** | ratio correlating actual values with the fitted curve. Ranges 0 to 1 (can be negative = severe problems). 1 = 100% correlation. 0.9875 $\rightarrow$ curve explains 98.75% of the variation in the data. | closer to 1 |
+| **Adjusted R-square** | R-square refined by the number of predictors in the model. Range similar to R-square. | closer to 1 |
+| **RMSE** (root mean squared error) | difference between actual and predicted values (**residuals**): square residuals, average, square root. | closer to 0 |
+
+**Residuals plot:** click **Residuals plot** button on the Curve Fitting Tool menu.
+
+- Tip: no menu bar if the tool is docked in the Command Window area. Press **CTRL + Shift + U**, or click the small arrow at upper right and choose **Undock**.
+- Tip: click and drag the legend to a better place. Use the corner grips to resize it.
+
+### 10.5 Fitting Methods
+
+#### Polynomial Order
+
+- General form: f(x) = $a_n x^n + a_{n-1} x^{n-1} + \dots + a_2 x^2 + a_1 x + a_0$. Coefficient $a$ times variable $x$ raised to power $n$.
+- **Degree** = highest exponent. Example: f(x) = $7x^3 + 5x^2 + 2$ is 3rd degree.
+- Graph of a polynomial has one less possible inflection point than the degree.
+- 1st order f(x) = 3x + 2 $\rightarrow$ straight line (our computer use fit).
+- f(x) = $x^2$: one inflection point, parabola. f(x) = $x^3$: up to two. 4th order: up to three, can be fewer depending on the terms. And so on.
+- Figure shows y = $x^2$, y = $x^3$, y = $x^4$ - 10$x^2$ + 50 with inflection points marked.
+- Very high order polynomial passes through more of your points. Sounds good, but generally pick the **lowest order polynomial that still fits the general trend**.
+
+Try degree 7:
+
+1. Select Degree: **7** (below Polynomial).
+2. Click **Center and scale** (so it appears checked).
+
+#### Exponential Growth
+
+- Click to expand the fitting options in the central panel of the Curve Fitting Tool. On your own: scroll down and examine the full list.
+- Types in the list: Polynomial, Custom Equation, Exponential, Fourier, Gaussian, Interpolant, Linear Fitting, Polynomial, Power.
+
+- Model form f(x) = a*exp(b*x). R-square = 0.9842.
+- Still a pretty good fit statistically. But it reflects a belief that the rate of change in households with computers keeps increasing. In fact we would expect market saturation to slow the rate over time.
+- Makes sense for certain types of data. Take care when using it for predictions.
+
+#### Custom Equation
+
+- Enter your own general equation type with the **Custom** selection. Very useful when you know the general form that should fit your data.
+- Custom Equation box: `y = f(x)` = `a*x+c`.
+- Tip: good overview of curve fitting at http://physics.info/curve-fitting/.
+### 10.6 Heat-Treatment Curve Fitting Example
+
+- Heat-treated materials: stronger, more resistant to bending and to abrasion and rust.
+- Treating routine = sequential immersion in heating and quenching environments on a strict schedule. Heating for a shorter or longer period can make the part fail.
+- What matters: not just the temperatures, but how fast or slowly you heat / cool.
+- Goal: representative function for temperature over time. Later: slope (derivative) of that continuous function $\rightarrow$ heating / cooling rate.
+- Data points are "scattered" (measurement errors, instrument problems). Best case, a curve through the vicinity of the points with minimum statistical deviation from them.
+- Process engineer rejects the part if **heating rate > 600 F per hour** or **cooling rate > 400 F per hour**.
+- Process lasts 12 hours, temperature ranges 80 to 2600 F. In the data file T is in kiloFahrenheit, t in decimal hours.
+- Example: (t = 3.95, T = 0.811) $\rightarrow$ 3.95 hours (3 h 57 min) into the process the temperature was 811 F.
+
+| Time (hours after start) | Temperature (in 1000 degrees F) |
+|---|---|
+| 1.0 | 0.101 |
+| 2.0 | 0.466 |
+| 3.0 | 1.03 |
+| 4.0 | 1.8 |
+| 5.0 | 2.22 |
+| 6.0 | 2.04 |
+| 7.0 | 2.3 |
+| 3.5 | 0.9 |
+| 4.2 | 1.5 |
+| 8.0 | 1.8 |
+| 10.0 | 1.99 |
+| 11.0 | 2.8 |
+| 12.0 | 2.406 |
+
+- No absolute rule for the "best" degree. Higher degree $\rightarrow$ curve more likely hits every point (smaller rms deviation), but the penalty is the slope can vary drastically. With heat-treating, heating / cooling rates are determined from the slope, so wild slopes cause artificially large rates and rejected parts.
+
+**On your own:** import the spreadsheet `HeatTreatData.xlsx` from the data files. Import **Time** and **Temperature** as **Column Vectors**, then scatter plot (Figure 10.13).
+
+```matlab
+scatter(Time,Temperature)
+```
+
+- Tip: plot not similar to the figure $\rightarrow$ use the **Swap** button in the Import tool to switch the variable order.
+- Tip: rule of thumb, max degree of the polynomial = one less than the number of points. Seven points $\rightarrow$ degree at most six.
+Curve Fitting app: X data = **Time**, Y data = **Temperature**, **Degree 2**.
+
+```text
+Linear model Poly2:
+f(x) = p1*x^2 + p2*x + p3
+Coefficients (with 95% confidence bounds):
+p1 = -0.02871 (-0.04959, -0.007824)
+p2 = 0.5729 (0.2892, 0.8566)
+p3 = -0.4151 (-1.211, 0.3807)
+
+Goodness of fit:
+SSE: 1.181
+R-square: 0.847
+Adjusted R-square: 0.8165
+RMSE: 0.3437
+```
+Name this fit, then compare it with a third order fit:
+
+1. Fit Name: **Heat Treat Poly 2**.
+2. **Fit > Duplicate Heat Treat Poly 2**.
+3. On your own: change the name of the copy to **Heat Treat Poly 3**, change the Polynomial order to degree **3**.
+
+- Tip: screen does not look like the figure $\rightarrow$ **Window > Maximize** to show each curve in overlapping tabs. Experiment with **Left/Right Tile** and **Top/Bottom Tile**.
+- Table of Fits at the bottom shows both fits (Figure 10.15).
+
+```text
+Linear model Poly3:
+f(x) = p1*x^3 + p2*x^2 + p3*x + p4
+Coefficients (with 95% confidence bounds):
+p1 = 0.004065 (-0.002858, 0.01099)
+p2 = -0.1064 (-0.2403, 0.0275)
+p3 = 0.9818 (0.232, 1.732)
+p4 = -0.9597 (-2.171, 0.2514)
+```
+- R-square improved (0.847 $\rightarrow$ 0.8721) and visually the 3rd order fit matches the points better.
+- **On your own:** add the fits for the fourth, fifth and sixth order polynomials. Table of Fits (Figure 10.xx):
+Fit equations, 2nd to 6th:
+
+```text
+f(x) = p1*x^2 + p2*x + p3
+f(x) = p1*x^3 + p2*x^2 + p3*x + p4
+f(x) = p1*x^4 + p2*x^3 + p3*x^2 + p4*x + p5
+f(x) = p1*x^5 + p2*x^4 + p3*x^3 + p4*x^2 + p5*x + p6
+f(x) = p1*x^6 + p2*x^5 + p3*x^4 + p4*x^3 + p5*x^2 + p6*x + p7
+```
+
+
+### 10.7 Checking Projections: curve4 and curve5
+
+Use the equations to project the temperature. Create a new script from the Curve Fitting app results.
+
+1. Command Window: `edit curve4`. Select **Yes** to create `curve4.m`. Editor opens with `curve4.m`.
+2. On your own: go to the 4th degree polynomial fit in the Curve Fitting app.
+3. Highlight the equation and coefficients in the Results area, copy (right-click > **Copy** or Ctrl+C).
+4. Paste into the Editor window for `curve4.m` (right-click > **Paste** or Ctrl+V).
+5. On your own: edit the pasted text as in Figure 10.17.
+
+- Add a value for `x` before the equation = the value to test how the curve predicts the temperature.
+- Extra values in parentheses removed. `f(x)` changed to `y4`. `%` added to the explanatory text.
+
+```matlab
+% Coefficients:
+p1 = 0.0008579 ;
+p2 = -0.01787 ;
+p3 = 0.07824 ;
+p4 = 0.4089 ;
+p5 = -0.4577 ;
+% Test value:
+x=13
+% Linear model Poly4:
+y4 = p1*x^4 + p2*x^3 + p3*x^2 + p4*x + p5
+```
+
+Run it:
+
+```matlab
+curve4
+```
+
+```text
+x =
+
+    13
+
+
+y4 =
+
+   3.322651899999999
+```
+
+- x = 13, y4 = 3.322651899999999 (3322 F).
+- Tip: more or fewer decimals in the Command Window with the `format` command.
+
+
+| Fit | Fit type | SSE | R-square | DFE | Adj R-sq | RMSE | # Coeff |
+|---|---|---|---|---|---|---|---|
+| Heat Treat Poly 2 | poly2 | 1.181 | 0.8470 | 10 | 0.8165 | 0.3437 | 3 |
+| Heat Treat Poly 3 | poly3 | 0.9878 | 0.8721 | 9 | 0.8295 | 0.3313 | 4 |
+| Heat Treat Poly 4 | poly4 | 0.9168 | 0.8813 | 8 | 0.8220 | 0.3385 | 5 |
+| Heat Treat Poly 5 | poly5 | 0.5668 | 0.9266 | 7 | 0.8742 | 0.2846 | 6 |
+| Heat Treat Poly 6 | poly6 | 0.3284 | 0.9575 | 6 | 0.9150 | 0.2340 | 7 |
+
+**On your own:** change x to 5, run `curve4` again: y4 = 1.845237500000000. Try x = 1: y4 = 0.012427900000000.
+
+- Compare with the data. No value was given for x = 13, but for x = 1 and x = 5 the data values are:
+
+| Time (hours after start) | Temperature (in 1000 degrees F) |
+|---|---|
+| 1.0 | 0.101 |
+| 5.0 | 2.22 |
+
+Same again with the 5th order fit:
+
+1. On your own: start a new script file `curve5.m` in the Editor.
+2. Return to the Curve Fitting app, copy and paste the coefficients and formula into the Editor.
+3. Edit as in Figure 10.18, with x = 13.
+4. Run `curve5` in the Command Window.
+
+```matlab
+% Coefficients:
+p1 = -0.0007062 ;
+p2 = 0.02394 ;
+p3 = -0.2925 ;
+p4 = 1.52 ;
+p5 = -2.774 ;
+p6 = 1.703 ;
+% Test value:
+x=13
+% Linear model Poly5:
+y5 = p1*x^5 + p2*x^4 + p3*x^3 + p4*x^2 + p5*x + p6
+```
+
+```text
+x =
+
+    13
+
+
+y5 =
+
+   1.441723399999984
+```
+- x = 13: y5 = 1.441723399999984 vs curve4 y4 = 3.322651899999999. Data is in thousands of degrees, so this difference is very significant for predictions.
+- Try `curve5` with x = 1 then x = 5:
+
+```text
+x = 1:  y5 = 0.179733800000000
+x = 5:  y5 = 2.026125000000001
+```
+
+- Which curve represents the data better? Not cut and dried when there are few data points. One way to improve the result: collect more data.
+
+
+### 10.8 Rate of Change: Where This Goes Next
+
+- Heat treatment: we care about the **rate of change** of heating / cooling = first derivative of the fit equations = slope.
+- Rate curves = derivatives of the fit equations. They show which fit best represents the heat-treatment scenario.
+- Basic calculus: temperature curve as 4th degree polynomial
+
+f(x) = p1*x^4 + p2*x^3 + p3*x^2 + p4*x + p5
+
+then the rate curve is the 3rd degree polynomial
+
+f'(x) = 4*p1*x^3 + 3*p2*x^2 + 2*p3*x + p4
+
+- Plot the rate curves $\rightarrow$ better picture of the restrictions on heating / cooling rates.
+- Symbolic math for derivatives and plotting symbolic functions = next chapter. Return to this heat-treating question there.
+
+
+---
+
+## SDC Chapter 10 — Exercises
+
+Using the data file `USPopulationData.xlsx`, where the population of the USA in 1920 was 106,461,000 and the population in 2010 was 310,232,863, answer the following questions.
+
+<a id="sdc-ch10-ex-1"></a>**Exercise 10.1** — Projecting exponential growth, what will be the projected population of the USA in 2020?
+
+<details><summary>Solution</summary>
+
+```matlab
+P1920 = 106461000;
+P2010 = 310232863;
+k = log(P2010/P1920)/(2010-1920)
+P = @(yr) P1920*exp(k*(yr-1920));
+P(2020)
+
+k =
+
+    0.0119
+
+
+ans =
+
+   3.4938e+08
+```
+
+- Exponential growth $P(t) = P_{1920} e^{k(t-1920)}$, k from the two given values.
+- Projected 2020 population: about **349,380,000**.
+
+</details>
+
+<a id="sdc-ch10-ex-2"></a>**Exercise 10.2** — Write the curve fit equation for the exponential growth model for the data. In your opinion is an exponential growth model the best projection? Present at least one alternative curve fit equation.
+
+<details><summary>Solution</summary>
+
+- Model: $P(t) = 106{,}461{,}000\, e^{0.01188\,(t-1920)}$, t = year.
+- In the Curve Fitting form `a*exp(b*x)` with x = year: b = 0.01188, a = 0.01312 (= $P_{1920} e^{-1920b}$).
+- Doubling time $\ln 2 / k$ = about 58 years.
+- Opinion: not the best. Constant percent growth cannot go on forever (resources, falling birth rates, saturation), same issue as the computer use data.
+- Alternative, linear:
+
+```matlab
+slope = (P2010 - P1920)/(2010-1920)
+Plin = @(yr) P1920 + slope*(yr-1920);
+
+slope =
+
+   2.2641e+06
+```
+
+- $P(t) = 106{,}461{,}000 + 2{,}264{,}132\,(t - 1920)$.
+- A low degree polynomial (2nd degree) fit to all rows of the file is another candidate.
+
+</details>
+
+<a id="sdc-ch10-ex-3"></a>**Exercise 10.3** — The population recorded for 2016 was 324,118,787. What does your exponential growth model predict? What is the difference between the collected data and that of your model?
+
+<details><summary>Solution</summary>
+
+```matlab
+actual2016 = 324118787;
+model2016 = P(2016)
+diff2016 = actual2016 - model2016
+
+model2016 =
+
+   3.3316e+08
+
+
+diff2016 =
+
+  -9.0423e+06
+```
+
+- Exponential model predicts **333,161,098**.
+- Recorded minus model = **-9,042,311** (model too high by 2.8%).
+- Linear alternative predicts 323,817,654, only 301,133 below the recorded value (0.09%). The linear model matches 2016 much better.
+
+</details>
+
+<a id="sdc-ch10-ex-4"></a>**Exercise 10.4** — What is the projected population of the USA in 2043?
+
+<details><summary>Solution</summary>
+
+```matlab
+P(2043)
+
+ans =
+
+   4.5920e+08
+```
+
+- Exponential model: about **459,201,674**.
+- Linear alternative: 384,949,213.
+- Gap of 74 million between the two models shows how sensitive the projection is to the model choice.
+
+</details>
+
+<a id="sdc-ch10-ex-5"></a>**Exercise 10.5** — Given the recorded heat-treatment data from the file, `HeatTreatData.xlsx`, find the likely variation of temperature in the furnace.
+
+<details><summary>Solution</summary>
+
+```matlab
+Time = [1 2 3 4 5 6 7 3.5 4.2 8 10 11 12]';
+Temperature = [0.101 0.466 1.03 1.8 2.22 2.04 2.3 0.9 1.5 1.8 1.99 2.8 2.406]';
+scatter(Time,Temperature)
+hold on
+p3 = polyfit(Time,Temperature,3)
+tt = 1:0.1:12;
+plot(tt,polyval(p3,tt))
+hold off
+
+p3 =
+
+    0.0041   -0.1064    0.9818   -0.9597
+```
+
+- Degree 3 fit (kiloFahrenheit, t in hours):
+
+$T(t) = 0.004065\,t^3 - 0.1064\,t^2 + 0.9818\,t - 0.9597$, R-square 0.8721.
+
+- Degrees 2 to 6 (table in 10.6): R-square 0.847, 0.8721, 0.8813, 0.9266, 0.9575. Degree 6 has 7 coefficients for 13 points and its slope swings wildly, so pick a low degree.
+- Rate = derivative: `polyder(p3)`, times 1000 for F/hour. Degree 2 gives peak heating rate 515 F/h at t = 1. Degree 3 gives 781 F/h at t = 1.
+
+</details>
+
+---
+
+## SDC Chapter 11 — Symbolic Math
+
+### Objectives
+
+1. Use the Live Editor to add explanation and formatting to your MATLAB project.
+2. Create symbolic variables.
+3. Use symbolic mathematical expressions in MATLAB.
+
+### Summary of functions used in this chapter
+
+| Function / keyword | What it does | Example |
+|---|---|---|
+| `syms` | create symbolic variable(s) | `syms x` |
+| `fplot(f)` | plot a function over an interval (default -5 to 5) | `fplot(f)` |
+| `fplot(@(t) V(t), range)` | plot with function handle and explicit range | `fplot(@(t) V(t), [0 10000])` |
+| `exp(1)` | the constant e | `exp(1)` |
+| `hold on` / `hold off` | add to same axes / release | `hold on` |
+| `diff(F,x)` | symbolic derivative of F with respect to x | `g = diff(F,x)` |
+| `size(A,dim)` | rows (1) / columns (2) of a matrix | `rows = size(HeatTreatCoef,1)` |
+| `fprintf` | print formatted text | `fprintf("\n")` |
+| `sym`, `vpa`, `digits`, `double` | exact symbolic / variable precision / double precision numbers | `a = sym(pi)`, `b = vpa(pi)` |
+| `symunit` | create storage for symbolic units (`u.mm`, `u.cm`, `u.g`, ...) | `u = symunit;` |
+| `rewrite(x,unit)` | express a symbolic quantity in other units | `dia = rewrite(dia,u.cm)` |
+| `separateUnits(x)` | split value from units | `[VtNum,VtUnits] = separateUnits(Vt);` |
+| `simplify` | simplify a symbolic expression | `simplify(sin(x)^2 + cos(x)^2)` |
+
+
+### 11.1 Introduction
+
+- **Symbolic Math Toolbox** = manipulate and solve mathematical equations symbolically.
+- Until now: variables were assigned a numeric value before use in equations.
+- With the toolbox: define **symbolic variables** and use them in equations, very similar to solving by hand.
+- Features: calculus, linear algebra, ordinary differential equations, simplifying equations, other functions. Can also plot symbolic equations.
+- **Live Editor** = add explanation and standard mathematical typesetting for equations. Useful for papers and other documentation.
+
+#### Key Terms
+
+Symbolic Math Toolbox, Live Editor
+
+
+### 11.2 Getting Started with Sym Variables
+
+- Until now: assign a value to a variable before using it.
+- `syms` object type $\rightarrow$ use variables symbolically.
+- `fplot` plots a curve defined by a function. Interval optional, default range **-5 to +5** when none is given.
+
+```matlab
+syms x
+f(x) = sin (x)
+fplot (f)
+```
+### 11.3 The Live Editor: Velocity Formula
+
+- Formula for velocity as a function of time, V(t), of an object falling through air:
+
+$V(t) = \dfrac{mg}{k} + \left(v_0 - \dfrac{mg}{k}\right) e^{-kt/m}$
+
+- Variables:
+  - m = mass of the object
+  - g = gravitational attraction
+  - k = constant that depends on air density and the shape of the object (essentially the drag constant times the cross sectional area)
+  - $v_0$ = initial velocity
+  - e = constant whose natural log equals one
+- Similar to the terminal velocity example in Tutorial 1. Here: velocity as a function of time when given an initial velocity, rather than merely falling.
+- k in this equation = hypothesis of linear resistance due to air molecules, compared with the alternative that resistance is proportional to the square of the speed.
+- **On your own:** save the Live Editor file as `Velocity.mlx`.
+
+
+### 11.4 Entering Code in the Live Editor
+
+- MATLAB must interpret the syntax of commands and functions, so code looks different from the typed and formatted math expression.
+- Press **Enter** to exit the equation editor, or click outside the equation box.
+- Activate the **Code** button (grayed out when not selected, may need to click **Text** button first to toggle to Code).
+- A gray box with a cursor appears where you enter lines of MATLAB code. Running the Live Script executes these lines.
+- Descriptive text and equations only document and describe. They are not run as MATLAB code.
+- Tip: while entering code, normal code editing features are active (for / end highlighting). Not looking like code $\rightarrow$ you may be entering text. Highlight the text, right-click menu **Convert Between Code and Text**, or **CTRL+E**.
+
+**On your own:** enter these lines at the Live Editor code cursor.
+
+```matlab
+clear
+syms t
+
+m = 1.0
+g = 981
+C = 0.47
+airDensity = 0.001225
+k = airDensity * C
+v0 = [0 200000 500000 800000]
+numv0 = 4
+range = [0 10000]
+
+t
+for n = 1:numv0
+    V(t) = ((m*g)/k ) + ( (v0(n) - (m*g)/k) * ((exp(1))^(-(k*t)/m)) );
+    fplot (@(t) V(t) , range )
+    hold on
+end
+```
+
+
+- Plot window appears (Figure xx).
+
+- Four initial velocities (0, 200000, 500000, 800000). Loop runs four times, each pass plots velocity as a function of time. What results do you expect?
+- Click **Run**.
+
+```text
+m =
+
+     1
+
+
+g =
+
+   981
+
+
+C =
+
+   0.470000000000000
+
+
+airDensity =
+
+   0.001225000000000
+
+
+k =
+
+   5.757500000000000e-04
+
+
+v0 =
+
+           0      200000      500000      800000
+
+
+numv0 =
+
+     4
+
+
+range =
+
+           0       10000
+
+
+t =
+
+t
+```
+- For each initial velocity, as time increases velocity approaches the asymptote = **terminal velocity**.
+- Try negative values for `v0`, similar range, e.g. -200000, 0, 300000, 600000 so the lines have some separation. What is the result? What does a negative `v0` represent?
+
+**Saving the plot:**
+
+- Open the plot results in a new window and save to other formats: click the graph image to show the tools (Figure 11.12).
+- Click **Open in figure window** button. Figure window opens: annotations, save to other formats.
+- Click **File, Save As**. **On your own:** file type `.jpg`, name `TerminalVelocityLaunchedObj.jpg`. Close the Figure window.
+
+### 11.5 Adding Text in the Live Editor
+
+- **Text** button $\rightarrow$ enter text in the Live Editor.
+- Click **Text** button, click in a blank line above the equation, enter a description such as:
+
+> "Let's examine the velocity with respect to time for an object launched in a direction exactly opposite to that of gravity. The formula for the velocity of an object falling through air as a function of time, given the starting velocity of the object is:"
+
+- **On your own:** click past the equation and ahead of the MATLAB code. Enter descriptive text similar to:
+
+> "where m is the mass of the falling object, g is gravitational attraction, k is a constant which is dependent on air density and the shape of the object (essentially the drag constant times the cross sectional area), v0 is the object's initial velocity, and e the constant which has the natural log equal to one."
+
+- Document should look like Figure xx.
+
+### 11.6 Embedding Images in the Live Editor
+
+- Add graphics to Live Editor documents.
+- **On your own:** create a blank line at the end of the last descriptive text, position the cursor in that line.
+- Click **Image** button. A file browser opens.
+- **On your own:** select `Rocket-1.jpg` from your datafiles-matlab folder.
+
+
+### 11.7 Rate of Change Curves: ratecurve.m
+
+- Figure 11.16: differential curve for the 4th order polynomial (default `fplot` range -5 to 5).
+
+- Problems: typing all the coefficients each time, and the default plot starts at -5 = before the heat-treating process even started. Set the `fplot` range.
+- Script `ratecurve.m` = starting point for generating the rate of change curves. **On your own:** load `ratecurve.m`.
+- Data file `heatTreatCoeff.mat` = coefficients copied and pasted from the curve fit table of the previous chapter. `ratecurve.m` loads it. May need to set the path to your datafiles, or copy `heatTreatCoeff.mat` into your current folder.
+
+```matlab
+% Don't forget to load ('heatTreatCoeff.mat') from the datafiles
+load('heatTreatCoeff.mat')
+
+% Variables
+syms x
+rows = size(HeatTreatCoef,1);
+columns = size(HeatTreatCoef,2);
+plotRange = [1, 12];
+rowNum = 2;
+
+% Process one row of coefficients at a time
+while rowNum <= rows
+    % Use the coefficients from the row of HeatTreatCoef in the equation
+    % f(x) = p1*x^4 + p2*x^3 + p3*x^2 + p4*x + p5   (4th order example)
+    polyOrder = rowNum;
+    F = 0;
+    j = polyOrder;
+    for i = 1:polyOrder + 1
+        fprintf("HeatTreatCoef(%d, %d)*(x)^%d + ",polyOrder,i,j);
+        F = F + HeatTreatCoef(polyOrder, i)*x^j;
+        j = j - 1;
+    end
+    fprintf("\n");
+    g = diff (F, x)
+    fplot (g, plotRange)
+    hold on
+    rowNum = rowNum + 1
+    % Go to the next row and do it all over again
+end
+hold off
+```
+
+
+- `rowNum` starts at 2 = 2nd order polynomial. Each row of `HeatTreatCoef` = coefficients of one fit. `diff(F,x)` = rate curve.
+- **On your own:** run `ratecurve.m` (path adjustments if needed). Figure window opens like Figure 11.18. Click **Insert Legend** button, drag / resize the legend to a better place.
+
+
+- Reading the rate curves = rate of change of the polynomial fit equations for the heat-treatment data.
+- Higher order polynomial had the best fit to the data, but its rate of change fluctuates radically. Keep this in mind when selecting the best fit curve.
+- Rule: reject the part if heating rate > 600 F per hour or cooling rate > 400 F per hour. y axis is in thousands of degrees. Should the part pass inspection? Which fit are you using for the decision? Why did you select it?
+- There is some art to selecting the best fitting equations, based on deeper knowledge of the processes and the relevant science.
+
+
+### 11.8 Symbolic, Variable-Precision and Double Arithmetic
+
+- Symbolic Math Toolbox lets you use symbolic or numeric arithmetic. Until this tutorial: default numeric arithmetic.
+- Numeric arithmetic in MATLAB = **variable precision** or **double precision** (Tutorial 2). Symbolic arithmetic allows precise calculations and use of symbolic units.
+- More detail in MATLAB help, topic **Choose Symbolic or Numeric Arithmetic**.
+
+| | Symbolic | Variable precision | Double precision |
+|---|---|---|---|
+| Example: find sin($\pi$) | `a = sym(pi)`<br>`sin(a)` | `b = vpa(pi)`<br>`sin(b)` | `pi`<br>`sin(pi)` |
+| Result | `a = pi`, `ans = 0` | `b = 3.14159265358979323846264338327950`, `ans = -3.2101083013100396069547145883568e-40` | `ans = 3.1416`, `ans = 1.2246e-16` |
+| Functions used | `sym` | `vpa` | `digits`, `double` |
+| Round-off errors | No, exact results | Yes, depends on precision used | Yes, 16 digits of precision |
+
+
+### 11.9 Using Symbolic Math with Units
+
+- Specify **units of measurement** for the symbolic values in use. You still must be attentive to your input units.
+- Units used with `symunit` are like symbolic math expressions, similar to y = sin(x) at the start of the tutorial.
+- Before specifying units, use `symunit` to create a place for them to be stored symbolically.
+- Then use that storage location with **dot notation** to specify the unit, e.g. `u.mm`.
+- Unit types: MATLAB help, topic **Unit List**.
+
+```matlab
+u = symunit;
+dia = 2.50*u.mm
+```
+
+| Type | Units (alias in parentheses) |
+|---|---|
+| Length | `.Ao` (= Angstroem = angstroem = Angstrom = angstrom), `.nm` (= nanometer), `.My` (= micron = micrometer), `.mm` (= millimeter), `.cm` (= centimeter), `.dm` (= decimeter), `.m` (= meter), `.inch` (= inch), `.ft` (= foot), `.ft_US` (= foot_US), `.yd` (= yard), `mile`, `nmile`, `inm` (= INM), `.AU` (= AE), `.ly` (= lightyear = Lj = lj), `.pc` (= parsec) |
+| Mass | `.ag`, `.fg`, `.pg`, `.ng`, `.mcg` (= mcgram = microgram), `.mg` (= milligram), `.cg`, `.dg`, `.g` (= gram), `.kg` (= kilogram), `.oz` (= ounce), `.lb` (= pound) |
+| Time | `.as`, `.fs`, `.ps`, `.ns` (= nsec = nanosecond), `.mcsec` (= mcsecond = microsec = microsecond), `.ms` (= msec = millisec = millisecond), `cs`, `ds`, `.s` (= sec = second), `das`, `hs`, `ks` |
+| Temperature | `.K` (= kelvin = Kelvin), `.Fahrenheit` (= fahrenheit), `.Celsius` (= celsius) |
+| Angle | `.degree` (= angular degree), `.rad` (= radian) |
+
+- Think there should be a unit for it? There probably is. Use the help system to look them up.
+
+
+### 11.10 terminal_velocitySymUnits
+
+Terminal velocity script from Tutorial 1, with symbolic units.
+
+1. **On your own:** open `terminal_velocity.m` in the Editor.
+2. Save the file as `terminal_velocitySymUnits.m`.
+3. Edit the code block as follows:
+
+```matlab
+% program to calculate terminal velocity
+% Vt = terminal velocity
+% dia = diameter of sphere (in cm)
+% mass = mass of the falling object(65.4710 grams)
+% gravity = acceleration due to gravity(approximately 981.0 cm/s2)
+% airDensity = density of the medium (air at 0.001225 g/cm3.)
+% area = cross-sectional area of the object (in cm^2),
+% for a sphere it is pi*radius^2
+% C = drag coefficient (sphere is approx 0.47)
+u = symunit;
+dia=2.50*u.mm
+dia = rewrite(dia,u.cm)
+area= pi*((dia/2)^2)
+mass=65.4710*u.g
+gravity=981.0*u.cm/u.s^2
+airDensity=0.001225*u.g/u.cm^3
+C=0.47
+Vt=sqrt((2*mass*gravity)/(airDensity*C*area))
+```
+
+- Tip: take the semicolon off the `dia = 2.50*u.mm` line and the others so you can see the symbolic units in action.
+
+Run it with the Run button or type the script name:
+
+```matlab
+terminal_velocitySymUnits
+```
+
+```text
+dia =
+
+(5/2)*[mm]
+
+
+dia =
+
+(1/4)*[cm]
+
+
+area =
+
+(pi/64)*[cm]^2
+
+
+mass =
+
+(65471/1000)*[g]
+
+
+gravity =
+
+981*([cm]/[s]^2)
+
+
+airDensity =
+
+(49/40000)*([g]/[cm]^3)
+
+
+C =
+
+   0.470000000000000
+
+
+Vt =
+
+((7^(1/2)*99952128000^(1/2))/(7*pi^(1/2)))*([cm]/[s])
+```
+
+- Units appear in square brackets `[ ]`.
+- `dia = rewrite(dia,u.cm)` changed `dia` from the original mm to cm.
+- Output `Vt` is symbolic. Convert symbolic to real, but first separate the units with `separateUnits`.
+
+Add at the end of the code in the Editor:
+
+```matlab
+[VtNum,VtUnits] = separateUnits(Vt);
+vtNum = double(VtNum)
+VtUnits
+```
+
+Run the code again. End of the output:
+
+```text
+vtNum =
+
+   6.741741030699041e+04
+
+
+VtUnits =
+
+1*([cm]/[s])
+```
+
+- Symbolic value converted to a double-precision real number. Units are still symbolic.
+- Symbolic units help prevent unit errors. Always track what units the original data uses. No foolproof way to prevent unit errors other than paying attention to the details.
+
+#### Key Terms (book list)
+
+Symbolic Math Toolbox, Live Editor, variable precision, double precision
+
+#### Key Commands (book list)
+
+`syms`, `fplot`, `symunit`, `rewrite`, `separateUnits`
+
+
+---
+
+## SDC Chapter 11 — Exercises
+
+<a id="sdc-ch11-ex-1"></a>**Exercise 11.1** — The following variation of furnace temperature is recorded during the heat-treatment of a part:
+
+| Time (hours after start) | 1 | 2 | 2.5 | 3 | 4 | 5 | 6 | 7 | 8 | 10 | 11 | 12 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Temperature (thousands of degrees F) | 0.102 | 0.458 | .59 | 1.06 | 1.75 | 2.12 | 1.97 | 2.36 | 1.85 | 2.05 | 2.75 | 2.40 |
+
+The process engineer wants the part to be rejected if the heating rate exceeded 585 F per hour or the cooling rate exceeded 350 F per hour. Determine if the part passes or is rejected based on the data observed during its heat-treatment.
+
+<details><summary>Solution</summary>
+
+```matlab
+t = [1 2 2.5 3 4 5 6 7 8 10 11 12];
+T = [0.102 0.458 0.59 1.06 1.75 2.12 1.97 2.36 1.85 2.05 2.75 2.40]*1000;
+rate = diff(T)./diff(t);
+max(rate)
+min(rate)
+
+ans =
+
+  940.0000
+
+
+ans =
+
+  -510.0000
+```
+
+| Interval (h) | 1-2 | 2-2.5 | 2.5-3 | 3-4 | 4-5 | 5-6 | 6-7 | 7-8 | 8-10 | 10-11 | 11-12 |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| Rate (F/h) | 356 | 264 | **940** | **690** | 370 | -150 | 390 | **-510** | 100 | **700** | -350 |
+
+- Heating > 585 F/h: 2.5-3 h (940), 3-4 h (690), 10-11 h (700).
+- Cooling > 350 F/h: 7-8 h (510). The 11-12 h drop is exactly 350, not more.
+- **Rejected**, both limits exceeded.
+- Polynomial fits (degree 3 to 6) also show a peak heating rate above 585 F/h (829, 601, 771, 656).
+
+</details>
+
+<a id="sdc-ch11-ex-2"></a>**Exercise 11.2** — a. Write a script using symbolic units to convert the densities for the materials listed in the table from lb/ft^3 to kg/m^3. b. Rewrite the script to accept the input of a material name and its density in lb/ft^3 and output its density in kg/m^3.
+
+| Material | Density (lb/ft3) | Material | Density (lb/ft3) |
+|---|---|---|---|
+| ABS | 66 | Gallium | 366 |
+| Aluminum | 167 | Glass, Pyrex | 138 |
+| Aluminum Bronze | 481 | Lead | 708 |
+| Antimony, cast | 418 | Lithium | 33 |
+| Asbestos | 125 - 175 | Magnesium | 109 |
+| Asphalt, compact | 147 | Nickel | 555 |
+| Balsa Wood | 8.1 | Paper | 44 - 72 |
+| Bismuth | 607 | Platinum | 1342 |
+| Calcium | 97 | Porcelain | 143 - 156 |
+| Cement, Portland | 94 | Silicon | 144 |
+| Coal, anthracite | 87 - 112 | Silver | 655 |
+| Coal, bituminous | 75 - 94 | Talc | 168 - 174 |
+| Copper | 548 | Titanium | 281 |
+| Cork | 14 - 16 | Zinc | 444 |
+| Diamond | 188 - 220 | | |
+
+<details><summary>Solution</summary>
+
+a.
+
+```matlab
+u = symunit;
+names = {'ABS','Aluminum','Aluminum Bronze','Antimony, cast','Asbestos', ...
+    'Asphalt, compact','Balsa Wood','Bismuth','Calcium','Cement, Portland', ...
+    'Coal, anthracite','Coal, bituminous','Copper','Cork','Diamond','Gallium', ...
+    'Glass, Pyrex','Lead','Lithium','Magnesium','Nickel','Paper','Platinum', ...
+    'Porcelain','Silicon','Silver','Talc','Titanium','Zinc'};
+lo = [66 167 481 418 125 147 8.1 607 97 94 87 75 548 14 188 366 138 708 33 109 555 44 1342 143 144 655 168 281 444];
+hi = [66 167 481 418 175 147 8.1 607 97 94 112 94 548 16 220 366 138 708 33 109 555 72 1342 156 144 655 174 281 444];
+for i = 1:numel(names)
+    kgLo = rewrite(lo(i)*u.lb/u.ft^3, u.kg/u.m^3);
+    kgHi = rewrite(hi(i)*u.lb/u.ft^3, u.kg/u.m^3);
+    [numLo,~] = separateUnits(kgLo);
+    [numHi,~] = separateUnits(kgHi);
+    fprintf('%-18s %9.1f %9.1f kg/m^3\n', names{i}, double(numLo), double(numHi));
+end
+```
+
+b.
+
+```matlab
+u = symunit;
+name = input('Material name: ','s');
+d = input('Density in lb/ft^3: ');
+rho = rewrite(d*u.lb/u.ft^3, u.kg/u.m^3);
+[val,~] = separateUnits(rho);
+fprintf('%s: %.1f kg/m^3\n', name, double(val));
+```
+
+- 1 lb/ft^3 = 16.0185 kg/m^3.
+
+| Material | kg/m^3 | Material | kg/m^3 |
+|---|---|---|---|
+| ABS | 1057.2 | Gallium | 5862.8 |
+| Aluminum | 2675.1 | Glass, Pyrex | 2210.5 |
+| Aluminum Bronze | 7704.9 | Lead | 11341.1 |
+| Antimony, cast | 6695.7 | Lithium | 528.6 |
+| Asbestos | 2002 - 2803 | Magnesium | 1746.0 |
+| Asphalt, compact | 2354.7 | Nickel | 8890.2 |
+| Balsa Wood | 129.7 | Paper | 705 - 1153 |
+| Bismuth | 9723.2 | Platinum | 21496.8 |
+| Calcium | 1553.8 | Porcelain | 2291 - 2499 |
+| Cement, Portland | 1505.7 | Silicon | 2306.7 |
+| Coal, anthracite | 1394 - 1794 | Silver | 10492.1 |
+| Coal, bituminous | 1201 - 1506 | Talc | 2691 - 2787 |
+| Copper | 8778.1 | Titanium | 4501.2 |
+| Cork | 224 - 256 | Zinc | 7112.2 |
+| Diamond | 3011 - 3524 | | |
+
+</details>
+
+<a id="sdc-ch11-ex-3"></a>**Exercise 11.3** — Use symbolic variables and fplot to graph the following functions: a. sin(x) Sine of argument in radians, asin(x) Inverse sine in radians, sinh(x) Hyperbolic sine of argument in radians. b. cosd(x) Cosine of argument in degrees, tand(x) Tangent of argument in degrees, secd(x) Secant of argument in degrees.
+
+<details><summary>Solution</summary>
+
+a.
+
+```matlab
+syms x
+fplot(sin(x))
+hold on
+fplot(asin(x))
+fplot(sinh(x))
+hold off
+legend('sin(x)','asin(x)','sinh(x)')
+```
+
+- Default range -5 to 5. `asin(x)` is real only for -1 to 1, so only that piece is drawn. `sinh(x)` grows fast ($\approx$ 74 at x = 5).
+
+b.
+
+```matlab
+fplot(@(x) cosd(x), [-360 360])
+hold on
+fplot(@(x) tand(x), [-360 360])
+fplot(@(x) secd(x), [-360 360])
+hold off
+ylim([-5 5])
+legend('cosd(x)','tand(x)','secd(x)')
+```
+
+- x in degrees $\rightarrow$ period 360, so range -360 to 360 shows two cycles.
+- `tand` and `secd` blow up at x = 90 + 180n, so limit the y axis.
+
+</details>
+
+<a id="sdc-ch11-ex-4"></a>**Exercise 11.4** — Read about simplifying symbolic expressions in the MATLAB help. Example: `syms x`, `simplify(sin(x)^2 + cos(x)^2)`. Use symbolic variables and simplify the following expressions: a. 1/x + x/x-7 + (x+6)/x^2  b. sqrt (4y/x^2)
+
+<details><summary>Solution</summary>
+
+```matlab
+syms x y
+simplify(sin(x)^2 + cos(x)^2)
+simplify(1/x + x/x-7 + (x+6)/x^2)
+simplify(sqrt(4*y/x^2))
+```
+
+- Example: result is `1`.
+- a. Typed as printed, `x/x - 7` = 1 - 7 = -6, so the expression is $-6 + \dfrac{2}{x} + \dfrac{6}{x^2} = \dfrac{-6x^2 + 2x + 6}{x^2}$.
+- a. If the intent is `x/(x-7)`: $\dfrac{x^3 + 2x^2 - 8x - 42}{x^2 (x-7)}$.
+- b. $\dfrac{2\sqrt{y}}{\sqrt{x^2}}$. With `syms x y positive` it reduces to `2*sqrt(y)/x`.
+
+</details>
+
+<a id="sdc-ch11-ex-5"></a>**Exercise 11.5** — Research the physics problem below and use the Live Editor to write a brief (1-2 page) paper explaining it. Use MATLAB code within the Live Editor to provide the solution. Add illustrations of the free-body diagram if you have sufficient graphics tools available. A 5 g box is on the surface of a frictionless plane inclined at 30 degrees from horizontal. What is the acceleration a of the box down the plane?
+
+<details><summary>Solution</summary>
+
+- Forces on the box: weight $mg$ (down), normal force $N$ (perpendicular to the plane). No friction.
+- Along the plane: $ma = mg\sin\theta$, so $a = g\sin\theta$. Mass cancels.
+
+```matlab
+syms g theta
+a = g*sin(theta)
+a_cgs = subs(a, [g theta], [981 pi/6])
+double(a_cgs)
+
+a =
+
+g*sin(theta)
+
+
+a_cgs =
+
+981/2
+
+
+ans =
+
+  490.5000
+```
+
+- $a$ = 490.5 cm/s^2 = **4.905 m/s^2** down the plane, same for any mass (5 g does not matter).
+- Live Editor layout: Text (problem), Image (free-body diagram), Text + equation $a = g\sin\theta$, Code (above), Text (result).
+
+</details>
+
+---
+
+## HO — Trend Analysis and Forecasting (Week 9)
+
+> **Sources:** `Trend Analysis.docx` (Lincoln University BA 301, Ch. 6), `FORECASTING.docx`, `Stats Sheet.docx`, `Linear Regression2.xlsx` (my sheet), `Cause&Effect.pdf` (Data 8, Berkeley).
+### Goals
+
+1. Project a trend and make a forecast.
+2. Fit a regression line by least squares, by hand and in MATLAB.
+3. Estimate forecast error.
+4. Mean, std dev, covariance, correlation: hand, Excel, MATLAB.
+5. Tell association from causation.
+
+### Summary of functions used in this chapter
+
+| MATLAB | Excel | What it does |
+|---|---|---|
+| `numel(v)` | `COUNT` | n |
+| `mean(v)` | `AVERAGE` | average |
+| `std(v)` | `STDEV.S` | sample std dev (n-1) |
+| `cov(X,Y)` | `COVARIANCE.S` | 2x2 matrix, $S_{XY}$ = `C(1,2)` |
+| `corrcoef(X,Y)` | `CORREL` | 2x2 matrix, $r_{XY}$ = `R(1,2)` |
+| `polyfit(x,y,1)` | `SLOPE`, `INTERCEPT` | `[b a]` of best-fit line |
+| `polyval(p,x)` | `FORECAST.LINEAR` | evaluate line at x |
+| `sum`, `sqrt` | `SUM`, `SQRT` | totals, root |
+| `plot`, `hold on`, `legend`, `xlabel`, `title` | chart | scatter + line |
+| `fprintf` | | print with own format |
+
+---
+### H.1 Forecasting and Trend Projection
+- Forecasting objective = predict demand (and product mix). Key management activity.
+- **Data sources:** expert opinions, surveys, market experiments (real consumer behavior), **trend projection** (future follows historical pattern).
+
+> **Note:** no single source is perfect. Combine them.
+
+Sample quarterly sales (millions), periods 1 to 12 = 2017:I to 2019:IV:
+
+| Period | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Sales | 300 | 305 | 315 | 340 | 346 | 352 | 364 | 390 | 397 | 404 | 418 | 445 |
+
+```matlab
+t = 1:12;
+S = [300 305 315 340 346 352 364 390 397 404 418 445];
+p = polyfit(t,S,1);
+plot(t,S,'o')
+hold on
+plot(t,polyval(p,t),'-')
+plot(13:14,polyval(p,13:14),'--')
+hold off
+xlabel('Period number')
+ylabel('Sales per quarter (millions)')
+title('Trend projection')
+```
+
+![Figure H.1 — Quarterly sales, trend line, dashed projection](media/trnd_projection_1.png)
+
+- **Curve fitting:** graphic (by eye) or statistical:
+  - constant rate of change (linear): $S_t = S_0 + b \cdot t$
+  - constant percentage rate (exponential): $S_t = S_0 (1+g)^t$
+
+### H.2 Least-Squares Regression
+- Regression line $\hat{Y} = a + bX$. Squared error $SqrError = \sum (Y_k - \hat{Y}_k)^2$.
+- Set $\partial/\partial a = 0$ and $\partial/\partial b = 0$ $\rightarrow$
+
+$$b = \frac{\sum (X_k - \bar{X})(Y_k - \bar{Y})}{\sum (X_k - \bar{X})^2} \qquad a = \bar{Y} - b\bar{X}$$
+
+- Shortcuts: $\sum (X_k - \bar{X})^2 = \sum X_k^2 - n\bar{X}^2$, $\sum (X_k - \bar{X})(Y_k - \bar{Y}) = \sum X_k Y_k - n\bar{X}\bar{Y}$
+- **Forecast error** and **forecast**:
+
+$$\varepsilon = \sqrt{\frac{SqrError}{n-1}} \qquad Y = \hat{Y} \pm \varepsilon$$
+
+### H.3 Worked Example: Johnson's Engine Plant
+
+- Forecast 2020 sales from 7 years of sales, assuming linear growth.
+
+| Year X | Sales Y ($M) | $X_k - \bar{X}$ | $Y_k - \bar{Y}$ | $(X_k - \bar{X})^2$ | product | $\hat{Y}_k$ | $(Y_k - \hat{Y}_k)^2$ |
+|---|---|---|---|---|---|---|---|
+| 2013 | 23 | -3 | -10.71 | 9 | 32.14 | 21.29 | 2.94 |
+| 2014 | 18 | -2 | -15.71 | 4 | 31.43 | 25.43 | 55.18 |
+| 2015 | 35 | -1 | 1.29 | 1 | -1.29 | 29.57 | 29.47 |
+| 2016 | 39 | 0 | 5.29 | 0 | 0.00 | 33.71 | 27.94 |
+| 2017 | 35 | 1 | 1.29 | 1 | 1.29 | 37.86 | 8.16 |
+| 2018 | 37 | 2 | 3.29 | 4 | 6.57 | 42.00 | 25 |
+| 2019 | 49 | 3 | 15.29 | 9 | 45.88 | 46.14 | 8.16 |
+| 2020 | forecast | | | | | 50.29 | |
+| Sum: 14,112 | 236 | 0 | 0 | 28 | 116 | | 156.86 |
+| Mean: 2016 | 33.71 | 0 | 0 | 4 | 16.57 | | |
+
+- $b = 116/28 = 4.14$, $a = 33.71 - 4.14 \cdot 2016 = -8318$
+- $\hat{Y}_{2020} = -8318 + 4.14 \cdot 2020 = 50.29$
+- $\varepsilon = \sqrt{156.86/6} = 5.11$
+- **Forecast:** $Y_{2020} = 50.29 \pm 5.11$ ($M)
+```matlab
+x = 2013:2019;
+y = [23 18 35 39 35 37 49];
+n = numel(x);
+Xbar = mean(x)
+Ybar = mean(y)
+b = sum((x-Xbar).*(y-Ybar))/sum((x-Xbar).^2)
+a = Ybar - b*Xbar
+
+Xbar =
+
+        2016
+
+
+Ybar =
+
+   33.7143
+
+
+b =
+
+    4.1429
+
+
+a =
+
+  -8.3183e+03
+```
+
+```matlab
+yhat = a + b*x
+SSE = sum((y - yhat).^2)
+err = sqrt(SSE/(n-1))
+y2020 = a + b*2020
+
+yhat =
+
+   21.2857   25.4286   29.5714   33.7143   37.8571   42.0000   46.1429
+
+
+SSE =
+
+  156.8571
+
+
+err =
+
+    5.1130
+
+
+y2020 =
+
+   50.2857
+```
+**Shortcut (linreg = first degree polyfit ):**
+
+```matlab
+p = polyfit(x,y,1)
+
+p =
+
+   1.0e+03 *
+
+    0.0041   -8.3183
+```
+
+**Plot with error band:**
+
+```matlab
+xx = 2013:2021;
+yline = a + b*xx;
+
+plot(x, y, 'd')
+hold on
+plot(xx, yline, 'r-')
+plot(xx, yline + err, 'g--')
+plot(xx, yline - err, 'g--')
+plot(2020, y2020, 'r^')
+hold off
+xlabel('Year')
+ylabel('Sales, $M')
+title('Sales Forecast')
+legend('Data', 'Regression line', '+/- error', '', 'Forecast 2020', 'Location', 'northwest')
+grid on
+```
+![Figure H.2 — Sales forecast: points, regression line (red), error band (green dashed), 2020 forecast (red triangle)](media/trnd_sales_forecast.png) 
+ 
+### H.4 Stats by Hand and by Excel
+#### Key Terms
+
+regression line, least squares, forecast error, forecasted value
+
+---
+
+### H.4 Stats by Hand and by Excel
+
+n = 7, n - 1 = 6.
+
+| # | X | Y | X-MeanX | (X-MeanX)^2 | Y-MeanY | (Y-MeanY)^2 | product |
+|---|---|---|---|---|---|---|---|
+| 1 | 30.8 | 60.4 | -0.386 | 0.149 | -8.87 | 78.702 | 3.42 |
+| 2 | 31.7 | 75.2 | 0.514 | 0.264 | 5.93 | 35.148 | 3.05 |
+| 3 | 30.1 | 60.0 | -1.086 | 1.179 | -9.27 | 85.959 | 10.07 |
+| 4 | 31.6 | 72.8 | 0.414 | 0.172 | 3.53 | 12.451 | 1.46 |
+| 5 | 30.3 | 61.2 | -0.886 | 0.784 | -8.07 | 65.148 | 7.15 |
+| 6 | 31.7 | 74.1 | 0.514 | 0.264 | 4.83 | 23.315 | 2.48 |
+| 7 | 32.1 | 81.2 | 0.914 | 0.836 | 11.93 | 142.291 | 10.91 |
+| Sum | 218.3 | 484.9 | 0 | 3.65 | 0 | 443.01 | 38.54 |
+
+- By hand: $\bar{X}$ = 31.186, $\bar{Y}$ = 69.3, $S_X = \sqrt{3.65/6} = 0.780$, $S_Y = \sqrt{443.01/6} = 8.59$, $S_{XY} = 38.54/6 = 6.42$, $r_{XY} = S_{XY}/(S_X S_Y) = 0.959$.
+- Excel (X in A5:A11, Y in B5:B11): `=COUNT(A5:A11)`, `=AVERAGE(A5:A11)`, `=STDEV.S(A5:A11)`, `=COVARIANCE.S(A5:A11,B5:B11)`, `=CORREL(A5:A11,B5:B11)` $\rightarrow$ 7, 31.2, 0.78, 6.42, 0.96.
+
+```matlab
+X = [30.8 31.7 30.1 31.6 30.3 31.7 32.1];
+Y = [60.4 75.2 60.0 72.8 61.2 74.1 81.2];
+mean(X)
+mean(Y)
+std(X)
+std(Y)
+C = cov(X,Y)
+R = corrcoef(X,Y)
+
+ans =
+
+   31.1857
+
+
+ans =
+
+   69.2714
+
+
+ans =
+
+    0.7798
+
+
+ans =
+
+    8.5928
+
+
+C =
+
+    0.6081    6.4229
+    6.4229   73.8357
+
+
+R =
+
+    1.0000    0.9585
+    0.9585    1.0000
+```
+
+### H.5 My Linear Regression Spreadsheet
+- Row 6 formulas, rows 6 to 12 = 2013 to 2019, `B16` = mean X, `C16` = mean Y: D `=B6-$B$16`, E `=C6-$C$16`, F `=D6^2`, G `=D6*E6`, b (I) `=$G$15/$F$15`, a (H) `=$C$16-($I$15*$B$16)`, $\hat{Y}$ (J) `=H6+I6*B6`, error (K) `=(C6-J6)^2`. Row 15 `=SUM`, row 16 `=AVERAGE`, row 13 = 2020 forecast.
+- **Block 2** (5 points): 2013 to 2017 sales 23, 27, 27, 32, 30 $\rightarrow$ b = 1.9, a = -3800.7, 2018 forecast = 33.5. Squared errors sum 10.7, divide by n-1 = 4 gives 2.675, root 1.6355. **Forecast:** $33.5 \pm 1.64$. Column L = `Y+Err` (upper band).
+
+```matlab
+x = 2013:2017;
+y = [23 27 27 32 30];
+p = polyfit(x,y,1);
+fprintf('b = %.4f, a = %.2f\n', p(1), p(2))
+SSE = sum((y - polyval(p,x)).^2)
+err = sqrt(SSE/(numel(x)-1))
+f2018 = polyval(p,2018)
+
+b = 1.9000, a = -3800.70
+
+SSE =
+
+   10.7000
+
+
+err =
+
+    1.6355
+
+
+f2018 =
+
+   33.5000
+```
+
+### H.6 Cause and Effect
+
+- **Key to causality:** groups similar apart from the treatment $\rightarrow$ outcome difference is due to the treatment.
+- **Confounding factors** = systematic differences other than the treatment (common in observational studies).
+- **Randomize:** assign to treatment/control at random $\rightarrow$ **randomized controlled experiment**. Random is not haphazard.
+
+---
+
 ## HO — Trend Analysis and Forecasting (Week 9)
 
 > **Sources:** `Trend Analysis.docx` (Lincoln University BA 301, Ch. 6), `FORECASTING.docx`, `Stats Sheet.docx`, `Linear Regression2.xlsx` (my sheet), `Cause&Effect.pdf` (Data 8, Berkeley).
