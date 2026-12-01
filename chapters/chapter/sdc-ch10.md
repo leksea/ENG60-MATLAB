@@ -138,9 +138,7 @@ RMSE: 1351
 | **Adjusted R-square** | R-square refined by the number of predictors in the model. Range similar to R-square. | closer to 1 |
 | **RMSE** (root mean squared error) | difference between actual and predicted values (**residuals**): square residuals, average, square root. | closer to 0 |
 
-![Figure 10.5 — Sum of Squares Deviations Illustrated](../../media/ch10_fig_10_5.png)
 
-- Figure 10.5: error deviation shown as squares between the data points and the line.
 - R-square closer to 1 $\rightarrow$ fits data better, but does NOT mean it is a correct model for predicting future values.
 - Psychology / medicine: lower R-square can be acceptable. Human behavior is harder to predict than mechanical systems.
 - Changing the fit to get a better R-square may not improve the accuracy of predictions.
@@ -151,7 +149,7 @@ RMSE: 1351
 - Tip: no menu bar if the tool is docked in the Command Window area. Press **CTRL + Shift + U**, or click the small arrow at upper right and choose **Undock**.
 - Tip: click and drag the legend to a better place. Use the corner grips to resize it.
 
-![Figure 10.6 — Residuals Plot](../../media/ch10_fig_10_6.png)
+![Figure 10.5 — Sum of Squares Deviations Illustrated](../../media/ch10_fig_10_5.png)
 
 #### Key Terms
 
