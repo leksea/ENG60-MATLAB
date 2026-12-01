@@ -1142,8 +1142,11 @@ view(-40,20);
 
 - `lighting flat`: each patch has constant reflectance, so individual patches show.
 
-![Figure 6.17 — halves of the cylinder: right (coffee), left (golden, two lights), bottom (lighting flat)](../../media/pratap_ch06_fig6_17_cylinder_halves.png)
+![Figure 6.17 — halves of the cylinder: right (coffee), left (golden, two lights), bottom (lighting flat)](../../media/pratap_ch06_fig6_17a_right_half.png)
 
+![Figure 6.17 — halves of the cylinder: right (coffee), left (golden, two lights), bottom (lighting flat)](../../media/pratap_ch06_fig6_17b_left_half.png)
+
+![Figure 6.17 — halves of the cylinder: right (coffee), left (golden, two lights), bottom (lighting flat)](../../media/pratap_ch06_fig6_17c_bottom_half.png)
 *Fig. 6.17 (p. 218): (a) right half, coffee color, opaque; (b) left half, golden, two lights; (c) bottom half, `lighting flat`.*
 
 #### 6.5.4 A word about choosing colors
