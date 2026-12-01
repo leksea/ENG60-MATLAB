@@ -208,100 +208,46 @@ SDC *MATLAB Programming for Engineers* - Pratap *Getting Started with MATLAB*
   - [2.11 Lesson 11: Publishing Reports](#211-lesson-11-publishing-reports)
 - [Pratap Chapter 2 — Exercises](#pratap-chapter-2--exercises)
   - [Tutorial 1 Exercises: A Minimum MATLAB Session](#tutorial-1-exercises-a-minimum-matlab-session)
-    - [Exercise 1.1: Arithmetic operations](#ex-1-1)
-    - [Exercise 1.2: Exponential and logarithms](#ex-1-2)
-    - [Exercise 1.3: Trigonometry](#ex-1-3)
-    - [Exercise 1.4: Complex numbers](#ex-1-4)
   - [Tutorial 2 Exercises: Arrays of Numbers](#tutorial-2-exercises-arrays-of-numbers)
-    - [Exercise 2.1: Equation of a straight line](#ex-2-1)
-    - [Exercise 2.2: Multiply, divide, and exponentiate vectors](#ex-2-2)
-    - [Exercise 2.3: Points on a circle](#ex-2-3)
-    - [Exercise 2.4: The geometric series](#ex-2-4)
-    - [Exercise 2.5: Matrices and vectors](#ex-2-5)
   - [Tutorial 3 Exercises: Simple Plots](#tutorial-3-exercises-simple-plots)
-    - [Exercise 3.1: A simple sine plot](#ex-3-1)
-    - [Exercise 3.2: Line styles](#ex-3-2)
-    - [Exercise 3.3: An exponentially decaying sine plot](#ex-3-3)
-    - [Exercise 3.4: Space curve](#ex-3-4)
-    - [Exercise 3.5: On-line help](#ex-3-5)
-    - [Exercise 3.6: Log-scale plots](#ex-3-6)
-    - [Exercise 3.7: Overlay plots](#ex-3-7)
-    - [Exercise 3.8: Fancy plots](#ex-3-8)
-    - [Exercise 3.9: A very difficult plot](#ex-3-9)
   - [Tutorial 4 Exercises: Script Files](#tutorial-4-exercises-script-files)
-    - [Exercise 4.1: Show the center of the circle](#ex-4-1)
-    - [Exercise 4.2: Change the radius of the circle](#ex-4-2)
-    - [Exercise 4.3: Variables in the workspace](#ex-4-3)
-    - [Exercise 4.4: Contents of the file](#ex-4-4)
-    - [Exercise 4.5: H1 line](#ex-4-5)
-    - [Exercise 4.6: Just for fun](#ex-4-6)
   - [Tutorial 5 Exercises: Function Files](#tutorial-5-exercises-function-files)
-    - [Exercise 5.1: On-line help](#ex-5-1)
-    - [Exercise 5.2: Convert temperature](#ex-5-2)
-    - [Exercise 5.3: Calculate factorials](#ex-5-3)
-    - [Exercise 5.4: Compute the cross product](#ex-5-4)
-    - [Exercise 5.5: Sum a geometric series](#ex-5-5)
-    - [Exercise 5.6: Calculate the interest on your money](#ex-5-6)
 - [HO — Week 10](#ho--week-10)
 - [Pratap Chapter 3 — Interactive Computation](#pratap-chapter-3--interactive-computation)
   - [3.1 Matrices and Vectors](#31-matrices-and-vectors)
-    - [3.1.1 Input](#311-input)
-    - [3.1.2 Indexing](#312-indexing)
-    - [3.1.3 Manipulation](#313-manipulation)
-    - [Utility matrices](#utility-matrices)
-    - [3.1.4 Creating Vectors](#314-creating-vectors)
   - [3.2 Matrix and Array Operations](#32-matrix-and-array-operations)
-    - [3.2.1 Arithmetic operations](#321-arithmetic-operations)
-    - [3.2.2 Relational operations](#322-relational-operations)
-    - [3.2.3 Logical operations](#323-logical-operations)
-    - [3.2.4 Elementary math functions](#324-elementary-math-functions)
-    - [3.2.5 Matrix functions](#325-matrix-functions)
-    - [3.2.6 Character strings](#326-character-strings)
   - [3.3 Using Built-in Functions and On-line Help](#33-using-built-in-functions-and-on-line-help)
   - [3.4 Saving and Loading Data](#34-saving-and-loading-data)
   - [3.5 Plotting simple graphs](#35-plotting-simple-graphs)
 - [Pratap Chapter 3 — Exercises](#pratap-chapter-3--exercises)
 - [Pratap Chapter 4 — Programming in MATLAB: Scripts and Functions](#pratap-chapter-4--programming-in-matlab-scripts-and-functions)
   - [4.1 Script Files](#41-script-files)
-    - [Cautions](#cautions)
   - [4.2 Function Files](#42-function-files)
-    - [4.2.1 Executing a function](#421-executing-a-function)
-    - [4.2.2 More on functions](#422-more-on-functions)
-    - [Writing good functions](#writing-good-functions)
   - [4.3 Language-Specific Features](#43-language-specific-features)
-    - [4.3.1 Comments and on-line help](#431-comments-and-on-line-help)
-    - [4.3.2 Continuation](#432-continuation)
-    - [4.3.3 Global variables](#433-global-variables)
-    - [4.3.4 Loops, branches, and control flow](#434-loops-branches-and-control-flow)
-    - [4.3.5 Interactive input](#435-interactive-input)
-    - [4.3.6 Recursion](#436-recursion)
-    - [4.3.7 Input/output](#437-inputoutput)
   - [4.4 Advanced Data Objects](#44-advanced-data-objects)
-    - [4.4.1 Multidimensional matrices](#441-multidimensional-matrices)
-    - [4.4.2 Structures](#442-structures)
-    - [4.4.3 Cell arrays](#443-cell-arrays)
-- [Pratap Chapter 4 — Grey Scans](#pratap-chapter-4--grey-scans)
+- [HO — Pratap Grey Scans (Ch. 2 and 3 Book Pages)](#ho--pratap-grey-scans-ch-2-and-3-book-pages)
+  - [Page 18 — Fig. 2.1](#page-18--fig-21)
+  - [Page 22 — Fig. 2.2](#page-22--fig-22)
+  - [Page 26 — Fig. 2.3](#page-26--fig-23)
+  - [Page 40 — Fig. 2.6](#page-40--fig-26)
+  - [Page 41 — Fig. 2.7](#page-41--fig-27)
+  - [Page 44 — Fig. 2.8](#page-44--fig-28)
+  - [Page 45 — Fig. 2.9](#page-45--fig-29)
+  - [Page 48 — Fig. 2.10](#page-48--fig-210)
+  - [Page 49 — Fig. 2.11](#page-49--fig-211)
+  - [Page 52 — Fig. 2.12](#page-52--fig-212)
+  - [Page 53 — Fig. 2.13](#page-53--fig-213)
+  - [Page 56 — Fig. 2.14](#page-56--fig-214)
+  - [Page 67 — Fig. 3.1](#page-67--fig-31)
+  - [Page 71 — Fig. 3.2](#page-71--fig-32)
+  - [Page 78 — Fig. 3.3](#page-78--fig-33)
 - [Pratap Chapter 5 — Applications](#pratap-chapter-5--applications)
   - [5.1 Linear Algebra](#51-linear-algebra)
-    - [5.1.1 Solving a linear system](#511-solving-a-linear-system)
-    - [5.1.2 Gaussian elimination](#512-gaussian-elimination)
-    - [5.1.3 Eigenvalues and eigenvectors](#513-eigenvalues-and-eigenvectors)
-    - [5.1.4 Other factorizations and 5.1.5 Sparse matrices](#514-other-factorizations-and-515-sparse-matrices)
   - [5.2 Curve Fitting and Interpolation](#52-curve-fitting-and-interpolation)
-    - [5.2.1 Polynomial curve fitting on the fly (Basic Fitting)](#521-polynomial-curve-fitting-on-the-fly-basic-fitting)
-    - [5.2.2 Do it yourself: polynomial fits](#522-do-it-yourself-polynomial-fits)
-    - [5.2.3 Least squares curve fitting](#523-least-squares-curve-fitting)
-    - [5.2.4 General nonlinear fits](#524-general-nonlinear-fits)
-    - [5.2.5 Interpolation](#525-interpolation)
   - [5.3 Data Analysis and Statistics](#53-data-analysis-and-statistics)
   - [5.4 Numerical Integration (Quadrature)](#54-numerical-integration-quadrature)
   - [5.5 Ordinary Differential Equations](#55-ordinary-differential-equations)
-    - [5.5.1 Example 1: xdot = x + t, x(0) = 0, 0 <= t <= 2](#551-example-1-xdot--x--t-x0--0-0--t--2)
-    - [5.5.2 Example 2: nonlinear pendulum](#552-example-2-nonlinear-pendulum)
-    - [5.5.3 ode23 versus ode45](#553-ode23-versus-ode45)
-    - [5.5.4 Specifying tolerance](#554-specifying-tolerance)
   - [5.6 Nonlinear Algebraic Equations](#56-nonlinear-algebraic-equations)
-    - [5.6.1 Roots of polynomials](#561-roots-of-polynomials)
   - [5.7 Advanced Topics](#57-advanced-topics)
 - [Pratap Chapter 5 — Exercises](#pratap-chapter-5--exercises)
 - [HO — Sample Final: Infectious World War Z and Bacteria Growth](#ho--sample-final-infectious-world-war-z-and-bacteria-growth)
@@ -415,7 +361,7 @@ Topics: SDC Ch1 - Intro Load; Load Bearing data  Save; Running the Script Vt; Co
 | Item | Pts | SDC Book | Notebook link |
 |---|---|---|---|
 | `>>126+328` | 5 | P.2 | [1.2 Entering Commands](#12-entering-commands) |
-| `>> 532*33.9123456` | 5 | P.2 | [1.2 Entering Commands](#12-entering-commands) |
+| `>> 532 - 33.9123456` | 5 | P.2 | [1.2 Entering Commands](#12-entering-commands) |
 | `>>1/3` | 5 | P.3 | [1.3 Preferences & Number Format](#13-preferences--number-format) |
 | `>> help` | 5 | P.4 | [1.4 Using Help](#14-using-help) |
 | matlab/general (in help) | 5 | P.5 | [1.4 Using Help](#14-using-help) |
@@ -423,8 +369,8 @@ Topics: SDC Ch1 - Intro Load; Load Bearing data  Save; Running the Script Vt; Co
 | `>>clear` | 5 | P.5 | [1.5 Clearing the Command Window & Workspace](#15-clearing-the-command-window--workspace) |
 | Load ('filename.ext') | 5 | P.7 | [1.6 Unit Conversion Example: Loading a File](#16-unit-conversion-example-loading-a-file) |
 | `>>load ('bearingdata.mat')` | 5 | P.6 | [1.6 Unit Conversion Example: Loading a File](#16-unit-conversion-example-loading-a-file) |
-| `>>data` | 5 | P.7 | [1.6 Unit Conversion Example: Loading a File](#16-unit-conversion-example-loading-a-file) |
-| `>>data_grams = data*28.35` | 5 | P.7 | [1.6 Unit Conversion Example: Loading a File](#16-unit-conversion-example-loading-a-file) |
+| `>>data` | 5 | P.7 | [1.7 A First Look at Variables](#17-a-first-look-at-variables) |
+| `>>data_grams = data*28.35` | 5 | P.7 | [1.7 A First Look at Variables](#17-a-first-look-at-variables) |
 | `>>save ('bearingdata_grams', 'data_grams')` | 5 |  | [1.8 Saving a Variable & Command History](#18-saving-a-variable--command-history) |
 | up arrow | 5 | P.8 | [1.8 Saving a Variable & Command History](#18-saving-a-variable--command-history) |
 | `>>min (data_grams)` | 5 | P.9 | [1.9 Built-in Statistical Functions](#19-built-in-statistical-functions) |
@@ -784,35 +730,35 @@ Topics: ls mkdir * path; importing - exporting
 
 | Item | Pts | Pratap Book | Notebook link |
 |---|---|---|---|
-| 3.1.1 Input & Continuation | 5 | p45 Fig 3.1 | - |
-| 3.1.2 Indexing/Subscript | 5 | p.44 | - |
-| 3.1.2 Dimension | 5 | p46 (66) | - |
-| 3.1.3 Matrix manipulation | 5 | p47 | - |
-| Transpose - Initiialization | 5 | p.48 (69) | - |
-| Appending - Deleting | 5 | p.49 (70) | - |
-| Utility - Special | 5 | p.50 | - |
-| Utility Matrix example | 5 | p.51 Fig 3.2 | - |
-| 3.1.4 Creating Vecors | 5 | p52 (72) | - |
-| 3.2.1 Matrix  & Array Op | 5 | p53 (73) | - |
-| 3.2.2 Relational Ops | 5 | p54 (74) | - |
-| `Matrix transpose, .*  .^` | 5 | p55 Fig 3.3 | - |
-| 3.2.3 Logical Ops | 5 | p56  (74) | - |
-| 3.2.4 Trig Functions | 5 | p57 (75) | - |
-| exponent & complex func | 5 | p58 (76) | - |
-| round off functions | 5 | p59 (77) | - |
-| 3.2.5 Matrix functions | 5 | p59 (77) | - |
-| 3.2.6 Character strings | 5 | p59 (77) | - |
-| Matrix function vs Array | 5 | p60 Fig 3.4 | - |
-| Manipulating char strings | 5 | p61 (79) | - |
-| 3.3.2 Eval function | 5 | p.62-63(80) | - |
-| 3.3 Functions and Help | 5 | p64 | - |
-| determinant help,  eig | 5 | p66-69 | - |
-| 3.4 Saving Loading Data | 5 |  | - |
-| 3.4.1 Loading mat files | 5 |  | - |
-| 3.4.2 Recording w/diary | 5 | p70 | - |
-| 3.5 Plotting | 5 | p71-73 | - |
-| Pratap Ch. 4 | 5 |  | - |
-| Pratap Ch. 5 | 5 |  | - |
+| 3.1.1 Input & Continuation | 5 | p45 Fig 3.1 | [3.1.1 Input](#311-input) |
+| 3.1.2 Indexing/Subscript | 5 | p.44 | [3.1.2 Indexing](#312-indexing) |
+| 3.1.2 Dimension | 5 | p46 (66) | [3.1.2 Indexing](#312-indexing) |
+| 3.1.3 Matrix manipulation | 5 | p47 | [3.1.3 Manipulation](#313-manipulation) |
+| Transpose - Initiialization | 5 | p.48 (69) | [3.1.3 Manipulation](#313-manipulation) |
+| Appending - Deleting | 5 | p.49 (70) | [3.1.3 Manipulation](#313-manipulation) |
+| Utility - Special | 5 | p.50 | [Utility matrices](#utility-matrices) |
+| Utility Matrix example | 5 | p.51 Fig 3.2 | [Utility matrices](#utility-matrices) |
+| 3.1.4 Creating Vecors | 5 | p52 (72) | [3.1.4 Creating Vectors](#314-creating-vectors) |
+| 3.2.1 Matrix  & Array Op | 5 | p53 (73) | [3.2.1 Arithmetic operations](#321-arithmetic-operations) |
+| 3.2.2 Relational Ops | 5 | p54 (74) | [3.2.2 Relational operations](#322-relational-operations) |
+| `Matrix transpose, .*  .^` | 5 | p55 Fig 3.3 | [3.2.1 Arithmetic operations](#321-arithmetic-operations) |
+| 3.2.3 Logical Ops | 5 | p56  (74) | [3.2.3 Logical operations](#323-logical-operations) |
+| 3.2.4 Trig Functions | 5 | p57 (75) | [3.2.4 Elementary math functions](#324-elementary-math-functions) |
+| exponent & complex func | 5 | p58 (76) | [3.2.4 Elementary math functions](#324-elementary-math-functions) |
+| round off functions | 5 | p59 (77) | [3.2.4 Elementary math functions](#324-elementary-math-functions) |
+| 3.2.5 Matrix functions | 5 | p59 (77) | [3.2.5 Matrix functions](#325-matrix-functions) |
+| 3.2.6 Character strings | 5 | p59 (77) | [3.2.6 Character strings](#326-character-strings) |
+| Matrix function vs Array | 5 | p60 Fig 3.4 | [3.2.5 Matrix functions](#325-matrix-functions) |
+| Manipulating char strings | 5 | p61 (79) | [3.2.6 Character strings](#326-character-strings) |
+| 3.3.2 Eval function | 5 | p.62-63(80) | [3.3 Using Built-in Functions and On-line Help](#33-using-built-in-functions-and-on-line-help) |
+| 3.3 Functions and Help | 5 | p64 | [3.3 Using Built-in Functions and On-line Help](#33-using-built-in-functions-and-on-line-help) |
+| determinant help,  eig | 5 | p66-69 | [3.3 Using Built-in Functions and On-line Help](#33-using-built-in-functions-and-on-line-help) |
+| 3.4 Saving Loading Data | 5 |  | [3.4 Saving and Loading Data](#34-saving-and-loading-data) |
+| 3.4.1 Loading mat files | 5 |  | [3.4 Saving and Loading Data](#34-saving-and-loading-data) |
+| 3.4.2 Recording w/diary | 5 | p70 | [3.4 Saving and Loading Data](#34-saving-and-loading-data) |
+| 3.5 Plotting | 5 | p71-73 | [3.5 Plotting simple graphs](#35-plotting-simple-graphs) |
+| Pratap Ch. 4 | 5 |  | [Pratap Chapter 4 — Programming in MATLAB: Scripts and Functions](#pratap-chapter-4--programming-in-matlab-scripts-and-functions) |
+| Pratap Ch. 5 | 5 |  | [Pratap Chapter 5 — Applications](#pratap-chapter-5--applications) |
 
 **Pratap Ch. 6 (extra credit)**
 
@@ -825,6 +771,31 @@ Topics: ls mkdir * path; importing - exporting
 | Column Three | 300 |
 | **Grand Total** | **2365** |
 
+
+
+
+\newpage
+
+
+## Contents
+
+- [Lesson 1 Slides: About MATLAB](#lesson-1-slides-about-matlab)
+  - [Textbooks](#textbooks)
+  - [Purchasing MATLAB Software](#purchasing-matlab-software)
+  - [Outline](#outline)
+  - [About MATLAB](#about-matlab)
+  - [Basics: Basic Operations](#basics-basic-operations)
+  - [Basics: Rules of Precedence](#basics-rules-of-precedence)
+
+## Grading Rubric - Week 0
+
+| Item | Pts | Notebook link |
+|---|---|---|
+| Week 0 |  |  |
+| Procure Book - SDC - Pratap |  | [Lesson 1 Slides: About MATLAB](#lesson-1-slides-about-matlab) |
+| Procure Software - Matlab - GNU Octave |  | [Lesson 1 Slides: About MATLAB](#lesson-1-slides-about-matlab) |
+| Access Remote - Download Horizon |  | [Lesson 1 Slides: About MATLAB](#lesson-1-slides-about-matlab) |
+| Pg: GS-1- GS-6    Getting Started (SDC) |  |  |
 
 ## Lesson 1 Slides: About MATLAB
 
@@ -920,7 +891,16 @@ ans =
 
 *Text reference: page 10*
 
----
+
+
+
+\newpage
+
+
+## Contents
+
+- [Week 1 — Lab 1](#week-1--lab-1)
+  - [T1-1 — Use MATLAB to compute the following](#t1-1--use-matlab-to-compute-the-following)
 
 ## Week 1 — Lab 1
 
@@ -976,7 +956,63 @@ ans =
    17.1123
 ```
 
----
+
+
+
+\newpage
+
+
+## Contents
+
+- [SDC Chapter 1 — Intro MATLAB](#sdc-chapter-1--intro-matlab)
+  - [Objectives](#objectives)
+  - [Summary of functions used in this chapter](#summary-of-functions-used-in-this-chapter)
+  - [1.1 The MATLAB Screen](#11-the-matlab-screen)
+  - [1.2 Entering Commands](#12-entering-commands)
+  - [1.3 Preferences & Number Format](#13-preferences--number-format)
+  - [1.4 Using Help](#14-using-help)
+  - [1.5 Clearing the Command Window & Workspace](#15-clearing-the-command-window--workspace)
+  - [1.6 Unit Conversion Example: Loading a File](#16-unit-conversion-example-loading-a-file)
+  - [1.7 A First Look at Variables](#17-a-first-look-at-variables)
+  - [1.8 Saving a Variable & Command History](#18-saving-a-variable--command-history)
+  - [1.9 Built-in Statistical Functions](#19-built-in-statistical-functions)
+  - [1.10 Terminal Velocity Example: Creating a Script](#110-terminal-velocity-example-creating-a-script)
+  - [1.11 Running a Script, Saving & Closing](#111-running-a-script-saving--closing)
+- [SDC Chapter 1 — Exercises](#sdc-chapter-1--exercises)
+
+## Grading Rubric - SDC Chapter 1 (20 pts)
+
+**Chapter 1 - Introduction - Inputs** (Ch.1 -20 input - 4 exercises)
+
+Topics: SDC Ch1 - Intro Load; Load Bearing data  Save; Running the Script Vt; Converting Values
+
+| Item | Pts | SDC Book | Notebook link |
+|---|---|---|---|
+| `>>126+328` | 5 | P.2 | [1.2 Entering Commands](#12-entering-commands) |
+| `>> 532 - 33.9123456` | 5 | P.2 | [1.2 Entering Commands](#12-entering-commands) |
+| `>>1/3` | 5 | P.3 | [1.3 Preferences & Number Format](#13-preferences--number-format) |
+| `>> help` | 5 | P.4 | [1.4 Using Help](#14-using-help) |
+| matlab/general (in help) | 5 | P.5 | [1.4 Using Help](#14-using-help) |
+| `>>clc` | 5 | P.5 | [1.5 Clearing the Command Window & Workspace](#15-clearing-the-command-window--workspace) |
+| `>>clear` | 5 | P.5 | [1.5 Clearing the Command Window & Workspace](#15-clearing-the-command-window--workspace) |
+| Load ('filename.ext') | 5 | P.7 | [1.6 Unit Conversion Example: Loading a File](#16-unit-conversion-example-loading-a-file) |
+| `>>load ('bearingdata.mat')` | 5 | P.6 | [1.6 Unit Conversion Example: Loading a File](#16-unit-conversion-example-loading-a-file) |
+| `>>data` | 5 | P.7 | [1.7 A First Look at Variables](#17-a-first-look-at-variables) |
+| `>>data_grams = data*28.35` | 5 | P.7 | [1.7 A First Look at Variables](#17-a-first-look-at-variables) |
+| `>>save ('bearingdata_grams', 'data_grams')` | 5 |  | [1.8 Saving a Variable & Command History](#18-saving-a-variable--command-history) |
+| up arrow | 5 | P.8 | [1.8 Saving a Variable & Command History](#18-saving-a-variable--command-history) |
+| `>>min (data_grams)` | 5 | P.9 | [1.9 Built-in Statistical Functions](#19-built-in-statistical-functions) |
+| `>>edit terminal_velocity` | 5 | P.10 | [1.10 Terminal Velocity Example: Creating a Script](#110-terminal-velocity-example-creating-a-script) |
+| `>> airDensity = 0.001225` | 5 | P.11 | [1.10 Terminal Velocity Example: Creating a Script](#110-terminal-velocity-example-creating-a-script) |
+| save script file | 5 | P.12 | [1.10 Terminal Velocity Example: Creating a Script](#110-terminal-velocity-example-creating-a-script) |
+| Run or Type script name | 5 | P.13 | [1.11 Running a Script, Saving & Closing](#111-running-a-script-saving--closing) |
+| `Vt = 67.4174` | 5 | P.13 | [1.11 Running a Script, Saving & Closing](#111-running-a-script-saving--closing) |
+| **SDC End of Chapter Exercises1 #1 - 4** |  | P.14 |  |
+| #1 Carabiner conversion | 5 | P.14 | [Ex 1.1](#sdc-ch1-ex-1) |
+| #2 16 significant digits | 5 | P.14 | [Ex 1.2](#sdc-ch1-ex-2) |
+| #3 Calculation | 5 | P.14 | [Ex 1.3](#sdc-ch1-ex-3) |
+| #4 Vt\_(Mars) modified | 5 | P.14 | [Ex 1.4](#sdc-ch1-ex-4) |
+
 ## SDC Chapter 1 — Intro MATLAB
 
 ### Objectives
@@ -1396,7 +1432,9 @@ disp 'cm/s units'
 
 6. Click **Save**.
 
-**Code Analyzer:** context menu at the upper right of the Editor $\rightarrow$ **Show Code Analyzer Report** #### Key Terms
+**Code Analyzer:** context menu at the upper right of the Editor $\rightarrow$ **Show Code Analyzer Report**
+
+#### Key Terms
 
 comment, script, suppress display
 
@@ -1427,8 +1465,6 @@ cm/s units
 #### Key Commands (book list)
 
 `clear`, `clc`, `format style`, `help`
-
----
 
 ## SDC Chapter 1 — Exercises
 
@@ -1545,7 +1581,28 @@ cm/s units
 
 </details>
 
----
+
+
+
+\newpage
+
+
+## Contents
+
+- [Week 2 — Lab 2](#week-2--lab-2)
+  - [T1-1 (repeated, parts c & d)](#t1-1-repeated-parts-c--d)
+  - [Cylinder Problem](#cylinder-problem)
+  - [T1-2: Test Your Understanding](#t1-2-test-your-understanding)
+  - [Arrays (Chapter 2)](#arrays-chapter-2)
+  - [T3-1: 25th Element](#t3-1-25th-element)
+  - [Polynomial Roots](#polynomial-roots)
+  - [T3-2: Polynomial 290 − 11x + 6x² + x³](#t3-2-polynomial-290--11x--6x²--x³)
+  - [Plotting with MATLAB (Chapter 5)](#plotting-with-matlab-chapter-5)
+  - [T3-3: Plot $s = 2sin(3t+2) + \sqrt {(5t+1)}$ for $0 \le t \le 5$](#t3-3-plot-s--2sin3t2--sqrt-5t1-for-0-le-t-le-5)
+  - [T3-4: $y = 4* \sqrt {6x+1}$ and $z = 5e^{0.3x} − 2x$ for $0 \le x \le 1.5$](#t3-4-y--4-sqrt-6x1-and-z--5e03x--2x-for-0-le-x-le-15)
+  - [Script Files](#script-files)
+  - [Narrative — Projectile Motion](#narrative--projectile-motion)
+
 ## Week 2 — Lab 2
 
 ### T1-1 (repeated, parts c & d)
@@ -1917,7 +1974,90 @@ HorizontalDistance =
 
 *(EOF)*
 
----
+
+
+
+\newpage
+
+
+## Contents
+
+- [SDC Chapter 2 — Operators, Variables & Data Types](#sdc-chapter-2--operators-variables--data-types)
+  - [Chapter 2 Objectives](#chapter-2-objectives)
+  - [2.1 Operators](#21-operators)
+  - [2.2 Variables & Precedence](#22-variables--precedence)
+  - [2.3 Variable Naming & Classes](#23-variable-naming--classes)
+  - [2.4 Integer & Floating-Point Types](#24-integer--floating-point-types)
+  - [2.5 Numerical Functions & Rounding](#25-numerical-functions--rounding)
+  - [2.6 Strings & Character Arrays](#26-strings--character-arrays)
+  - [2.7 Importing Data (VCF Files)](#27-importing-data-vcf-files)
+- [SDC Chapter 2 — Exercises](#sdc-chapter-2--exercises)
+  - [2.1](#21)
+  - [2.2](#22)
+  - [2.3](#23)
+  - [2.4](#24)
+  - [2.5](#25)
+  - [2.6](#26)
+  - [2.7](#27)
+  - [2.8](#28)
+
+## Grading Rubric - SDC Chapter 2 (20 pts)
+
+**Chapter 2 - Operators & Variables** (Ch.2 - 24 inputs - 8 exercises)
+
+Topics: Arithmetic/Relational; Logical-Variable Naming; Storing Numeric Values; Constants/Numerical Func; Strings/Char; Import Genetic Data
+
+| Item | Pts | SDC Book | Notebook link |
+|---|---|---|---|
+| `>> x = 3; x==3;` | 5 | P.16 | [2.1 Operators](#21-operators) |
+| `>>-(x==3)` | 5 | P17 | [2.1 Operators](#21-operators) |
+| `>>x=1;y=logial(1); class(x)` | 5 | P.18 | [2.2 Variables & Precedence](#22-variables--precedence) |
+| `>>islogical(x) islogical(y)` | 5 | P.18 | [2.2 Variables & Precedence](#22-variables--precedence) |
+| `>>3+2*6   (3+2)*6` | 5 | P.19 | [2.2 Variables & Precedence](#22-variables--precedence) |
+| `>>a=5 A=15 a+3 A+3` | 5 | P.20 | [2.2 Variables & Precedence](#22-variables--precedence) |
+| `>>x=666  class(x)` | 5 | P.21 | [2.3 Variable Naming & Classes](#23-variable-naming--classes) |
+| `>>x=int8(666);  class(x)` | 5 | P.21 | [2.3 Variable Naming & Classes](#23-variable-naming--classes) |
+| `>> 3/0  inf-inflkll` | 5 | P.22 | [2.4 Integer & Floating-Point Types](#24-integer--floating-point-types) |
+| `>>format long  pi  pi+7` | 5 | P.22 | [2.4 Integer & Floating-Point Types](#24-integer--floating-point-types) |
+| `>>x=128+2; y=int8(128)+2` | 5 | P.22 | [2.4 Integer & Floating-Point Types](#24-integer--floating-point-types) |
+| `>>ceil(3,4) . . .` | 5 | P.23 | [2.5 Numerical Functions & Rounding](#25-numerical-functions--rounding) |
+| `>>x=win8(255)` | 5 | P.24 | [2.4 Integer & Floating-Point Types](#24-integer--floating-point-types) |
+| Array Basics explained | 5 | P.24 | [2.4 Integer & Floating-Point Types](#24-integer--floating-point-types) |
+| `>>st = 'Carpe diem'` | 5 | P.25 | [2.6 Strings & Character Arrays](#26-strings--character-arrays) |
+| `>>sc = 'This is a char'` | 5 | P. 26 | [2.6 Strings & Character Arrays](#26-strings--character-arrays) |
+| `>>charArray = 'This is...` | 5 | P.27 | [2.6 Strings & Character Arrays](#26-strings--character-arrays) |
+| `>>lsletter(charArray)` | 5 | P.28 | [2.6 Strings & Character Arrays](#26-strings--character-arrays) |
+| `>>upper(stringArray)` | 5 | P.28 | [2.6 Strings & Character Arrays](#26-strings--character-arrays) |
+| `>>insertBefore(text1, strfind(text1, 'seven'), 'fifty-'` |  |  | [2.6 Strings & Character Arrays](#26-strings--character-arrays) |
+| `index = strfind(text1,'seven')` | 5 | P.29 | [2.6 Strings & Character Arrays](#26-strings--character-arrays) |
+| `>>x=3  >>class(x)` | 5 | P.29 | [2.6 Strings & Character Arrays](#26-strings--character-arrays) |
+| data types conflict | 5 | P.30 | [2.6 Strings & Character Arrays](#26-strings--character-arrays) |
+|  | 5 | P.31 | [2.7 Importing Data (VCF Files)](#27-importing-data-vcf-files) |
+|  | 5 | P.35 | [2.7 Importing Data (VCF Files)](#27-importing-data-vcf-files) |
+| **Exercises2 #1 - 8** |  | P.36 |  |
+| `#1 5+2*8/2-(3*2*10)/-1` | 5 | P.36 | [Ex 2.1](#sdc-ch2-ex-1) |
+| `#2 z=-(x<y\|\|-(y<x)&&islogical(x))` | 5 | P.37 | [Ex 2.2](#sdc-ch2-ex-2) |
+| `#3 x=55+uint32(-22)+pi` | 5 | P.37 | [Ex 2.3](#sdc-ch2-ex-3) |
+| #4 int8(ceil(1271)) | 5 | P.37 | [Ex 2.4](#sdc-ch2-ex-4) |
+| `#5  x = 'small kittens'` | 5 | P.37 | [Ex 2.5](#sdc-ch2-ex-5) |
+| #6 A thru H Datatypes | 5 | P.38 | [Ex 2.6](#sdc-ch2-ex-6) |
+| #7  8' x 11' | 5 | P.38 | [Ex 2.7](#sdc-ch2-ex-7) |
+| #8  Garbage Calculations | 5 | P.38 | [Ex 2.8](#sdc-ch2-ex-8) |
+| **Lab #1-2** |  |  |  |
+| T1-1 (a,b) | 5 |  | [T1-1](#t1-1--use-matlab-to-compute-the-following) |
+| Cylinder 20% increase | 5 |  | [Cylinder](#cylinder-problem) |
+| T1-2 (x+y; xy; x/y) | 5 |  | [T1-2](#t1-2-test-your-understanding) |
+| 5 sin(u) u(7) length(w) | 5 |  | [5 sin](#t1-2-test-your-understanding) |
+| T3-1 25th Element | 5 |  | [T3-1](#t3-1-25th-element) |
+| Polynomial Roots | 5 |  | [Polynomial Roots](#polynomial-roots) |
+| T3-2 Polynomia x^3..290 | 5 |  | [T3-2](#t3-2-polynomial-290--11x--6x²--x³) |
+| `Plot y=sin(2*x)` | 5 |  | [Plot y=sin](#plotting-with-matlab-chapter-5) |
+| `T3-3 Plot s=2sin(3t+2)` | 5 |  | [T3-3](#t3-3-plot-s--2sin3t2--sqrt-5t1-for-0-le-t-le-5) |
+| `T3-4 y=4sqrt(6x_1)` | 5 |  | [T3-4](#t3-4-y--4-sqrt-6x1-and-z--5e03x--2x-for-0-le-x-le-15) |
+| Plot Rocket Height | 5 |  | [Plot Rocket](#narrative--projectile-motion) |
+| Script SampleSQRT | 5 |  | [Script](#script-files) |
+| Script PopTable | 5 |  | [Script](#script-files) |
+| Script A/g per Game | 5 |  | [Script](#script-files) |
 
 ## SDC Chapter 2 — Operators, Variables & Data Types
 
@@ -2556,8 +2696,6 @@ tblIDs =
 
 The new variable `tblIDs` appears in the Workspace alongside `ChromeExport2`. The sorted data was saved to the `datafiles-matlab` folder as `Chrome22data.mat`.
 
----
-
 ## SDC Chapter 2 — Exercises
 
 *(p.36-38) Exercises 2.1 – 2.8*
@@ -2819,7 +2957,21 @@ V_yd3 =
 - b. **2.9138 × 10⁶ pieces per square mile**
 - c. **8.6107 × 10⁴ cubic yards**
 
----
+
+
+
+\newpage
+
+
+## Contents
+
+- [HO — Home Loan Assignment](#ho--home-loan-assignment)
+
+## Grading Rubric - Handout (100 pts)
+
+| Handout | Pts | Source | Notebook link |
+|---|---|---|---|
+| Home Mortgage (Lab #3) | 100 | Canvas HO | [HO — Home Loan Assignment](#ho--home-loan-assignment) |
 
 ## HO — Home Loan Assignment
 
@@ -2827,7 +2979,110 @@ This week you will do some Engineering Economic Analysis and see how computers i
 
 ![Table data](media/housing_assignment.png)
 
----
+**#1 — Enter your house information** (Santa Clara, CA)
+
+| Field | Value |
+|---|---|
+| Style | 1 |
+| County | Santa Clara, CA |
+| Sq. Feet | 1,096 |
+| BD (bedrooms) | 2 |
+| TB (bathrooms) | 2 |
+| Acrq (acreage) | 0 |
+
+**#2 — Loan details (bank options)**
+
+| | 15-Year Mortgage | 30-Year Mortgage |
+|---|---|---|
+| Select a Bank Option | Bank 1 | Bank 1 |
+| Closing Costs Fees | $41,800.00 | $41,800.00 |
+| Closing Costs Points | 5.0 | 5.0 |
+| Loan Interest Rate | 6.652% | 7.13% |
+
+**#3 — Mortgage calculations**
+
+| | 15-Year Mortgage | 30-Year Mortgage |
+|---|---|---|
+| House Listing Price | $1,045,000.00 | $1,045,000.00 |
+| Down Payment | $200,000.00 | $200,000.00 |
+| Closing Costs | $43,650.00 | $84,050.00 |
+| Total Loan Amount | $888,650.00 | $929,050.00 |
+| APR | 6.65% | 7.13% |
+| Loan Term (months) | 180 | 360 |
+| Monthly Payment | $7,815.54 | $6,259.18 |
+| Total Payments | $1,406,797.95 | $2,253,305.50 |
+| Total Interest | $518,147.95 | $1,324,255.50 |
+
+**#5 — 15-year vs. 30-year mortgage comparison**
+
+| Question | Answer |
+|---|---|
+| Which loan has the higher monthly payment? | 15-year Mortgage |
+| How much higher per month is the payment? | $1,556.36 |
+| Which loan has more total interest paid? | 30-year Mortgage |
+| How much more total interest is paid? | $806,107.55 |
+| 15-year loan ending balance at year 10? | $397,992.34 |
+| 30-year loan ending balance at year 10? | $799,568.66 |
+| 15-year loan equity at year 10? | $856,007.66 |
+| 30-year loan equity at year 10? | $454,431.34 |
+
+*Equity = the sale price at year 10 ($1,254,000) minus the remaining loan balance.*
+
+
+
+
+\newpage
+
+
+## Contents
+
+- [SDC Chapter 3 — Programming Basics: Arrays, Structures & Tables](#sdc-chapter-3--programming-basics-arrays-structures--tables)
+  - [Objectives](#objectives)
+  - [Summary of functions used in this chapter](#summary-of-functions-used-in-this-chapter)
+  - [3.1 Arrays, Matrices, Vectors & Scalars](#31-arrays-matrices-vectors--scalars)
+  - [3.2 Growing Arrays & the Empty Array](#32-growing-arrays--the-empty-array)
+  - [3.3 Matrix Basics & Size](#33-matrix-basics--size)
+  - [3.4 Strings as Matrices](#34-strings-as-matrices)
+  - [3.5 The Colon Operator](#35-the-colon-operator)
+  - [3.6 Indexing with Colon & End](#36-indexing-with-colon--end)
+  - [3.7 Reshaping & Array Functions](#37-reshaping--array-functions)
+  - [3.8 Cell Arrays](#38-cell-arrays)
+  - [3.9 Structures](#39-structures)
+  - [3.10 Structure Arrays](#310-structure-arrays)
+  - [3.11 Creating Tables](#311-creating-tables)
+  - [3.12 Table Properties](#312-table-properties)
+  - [3.13 Accessing & Adding Table Data](#313-accessing--adding-table-data)
+  - [3.14 Table Conversion Functions](#314-table-conversion-functions)
+- [SDC Chapter 3 — Exercises](#sdc-chapter-3--exercises)
+
+## Grading Rubric - SDC Chapter 3 (20 pts)
+
+**Chapter 3 - Arrays, Structures & Tables** (Ch. 3 - 127 inputs-6 exercises)
+
+Topics: Array Types; Strings as Matrices; : ; randi() magic(); Cell Arrays - Structures; Tables
+
+| Item | Pts | SDC Book | Notebook link |
+|---|---|---|---|
+| `>> isscalar(57)` | 5 | P. 39 | [3.1 Arrays, Matrices, Vectors & Scalars](#31-arrays-matrices-vectors--scalars) |
+| `>> A=randi(10,2)` | 5 | P. 40 | [3.2 Growing Arrays & the Empty Array](#32-growing-arrays--the-empty-array) |
+| `>> A=[]   >>isempty(A)` | 5 | P. 40 | [3.2 Growing Arrays & the Empty Array](#32-growing-arrays--the-empty-array) |
+| `>> size(aScalar)  string; vector;` | 5 | P. 41 | [3.3 Matrix Basics & Size](#33-matrix-basics--size) |
+| `>> string2 == 'b'` | 5 | P.42 | [3.4 Strings as Matrices](#34-strings-as-matrices) |
+| `>> 1:5  >> 1:2:5  >>1:2:6` | 5 | P. 43-46 | [3.5 The Colon Operator](#35-the-colon-operator) |
+| `>> a=cell(4)  >>b=cell(4,5)` | 5 | P.47-48 | [3.8 Cell Arrays](#38-cell-arrays) |
+| `>>rocket = struct` | 5 | P.49-50 | [3.9 Structures](#39-structures) |
+| `>>table([1;2;3],[4,5,6],[7,8,9])` | 5 | P.52 | [3.11 Creating Tables](#311-creating-tables) |
+| `>>Var1 = [1;2;3];` | 5 | P.53-54 | [3.12 Table Properties](#312-table-properties) |
+| `>>planets={'Mercury';'Venus'; . . .` | 5 | P.55 | [3.13 Accessing & Adding Table Data](#313-accessing--adding-table-data) |
+| `>>mars-planetary_data(4,:)` | 5 | P.57 | [3.13 Accessing & Adding Table Data](#313-accessing--adding-table-data) |
+| `>>planet_structure=table2struct.` | 5 | P.58-59 | [3.14 Table Conversion Functions](#314-table-conversion-functions) |
+| **Exercises3 #1 - 6** |  |  |  |
+| #1 1x10 array first 5 odd | 5 | P.60 | [Ex 3.1](#sdc-ch3-ex-1) |
+| #2  6x6 array with randi() | 5 | P.60 | [Ex 3.2](#sdc-ch3-ex-2) |
+| #3 8x8 array w/new arrays | 5 | P.60 | [Ex 3.3](#sdc-ch3-ex-3) |
+| #4 structure called 'student' | 5 | P.61 | [Ex 3.4](#sdc-ch3-ex-4) |
+| #5 structure callled 'house' | 5 | P.61 | [Ex 3.5](#sdc-ch3-ex-5) |
+| #6 table of house | 5 | P.61 | [Ex 3.6](#sdc-ch3-ex-6) |
 
 ## SDC Chapter 3 — Programming Basics: Arrays, Structures & Tables
 
@@ -4442,8 +4697,6 @@ ans =
 
 After converting back, reassign the other metadata (description, units and so on) through `.Properties`.
 
----
-
 ## SDC Chapter 3 — Exercises
 
 Each worked solution is collapsed, so you can try the exercise yourself before opening it. The `randi` exercises call `rng('default')` first, so your output should match.
@@ -4697,6 +4950,57 @@ cars_table =
 This solution makes two tables, because rooms and cars have different fields. `struct2table` turns the `cars` struct array straight into a table.
 
 </details>
+
+
+
+\newpage
+
+
+## Contents
+
+- [SDC Chapter 4 — Looping & Conditionals](#sdc-chapter-4--looping--conditionals)
+  - [Objectives](#objectives)
+  - [Summary of functions used in this chapter](#summary-of-functions-used-in-this-chapter)
+  - [4.1 Using the MATLAB Editor](#41-using-the-matlab-editor)
+  - [4.2 Loops & Algorithms](#42-loops--algorithms)
+  - [4.3 while Loops](#43-while-loops)
+  - [4.4 for Loops](#44-for-loops)
+  - [4.5 Step Values & Index Arrays](#45-step-values--index-arrays)
+  - [4.6 if & if-else Statements](#46-if--if-else-statements)
+  - [4.7 if-elseif-else & switch Statements](#47-if-elseif-else--switch-statements)
+  - [4.8 Terminal Velocity with Conditionals](#48-terminal-velocity-with-conditionals)
+  - [4.9 Loops & Conditionals: Make a Negative](#49-loops--conditionals-make-a-negative)
+  - [4.10 Exiting a Loop](#410-exiting-a-loop)
+  - [4.11 Stopping an Infinite Loop](#411-stopping-an-infinite-loop)
+- [SDC Chapter 4 — Exercises](#sdc-chapter-4--exercises)
+
+## Grading Rubric - SDC Chapter 4 (20 pts)
+
+**Chapter 4 - Looping and Conditionals** (Ch.4 - 70 inputs - 5 exercises)
+
+Topics: While Loops - 4 hr Video (Hr 1 Vectors); For Loops; If - Else Conditionals; If - Else - If Swith-Case; Editor TerminalVelocity; Image File - Pretty; 1 hr Hour of Power; Home Loan Assignment; Exiting Stopping a Loop
+
+| Item | Pts | SDC Book | Notebook link |
+|---|---|---|---|
+| `>> edit loops` | 5 | P.64 | [4.3 while Loops](#43-while-loops) |
+| Enter Figure 4.4 | 5 | P.66 | [4.3 while Loops](#43-while-loops) |
+| `>>loops  x=1  x=2  x=3...` | 5 | P.67 | [4.3 while Loops](#43-while-loops) |
+| `while count <1000000` | 5 | P.68 | [4.3 while Loops](#43-while-loops) |
+| `>> index = 1:4` | 5 | P.69 | [4.4 for Loops](#44-for-loops) |
+| `>> edit forloops` | 5 | P.70 | [4.4 for Loops](#44-for-loops) |
+| `>> for i =1 : 0.3 : 3` | 5 | P.71 | [4.5 Step Values & Index Arrays](#45-step-values--index-arrays) |
+| `>> edit branches` | 5 | P.73 | [4.6 if & if-else Statements](#46-if--if-else-statements) |
+| switch planet | 5 | P.75 | [4.7 if-elseif-else & switch Statements](#47-if-elseif-else--switch-statements) |
+| Terminal Velocity script | 5 | P.76 | [4.8 Terminal Velocity with Conditionals](#48-terminal-velocity-with-conditionals) |
+| `>> edit negative` | 5 | P.77-78 | [4.9 Loops & Conditionals: Make a Negative](#49-loops--conditionals-make-a-negative) |
+| `if x ==6 break` | 5 | P.79 | [4.10 Exiting a Loop](#410-exiting-a-loop) |
+| `if x ==6 continue` | 5 | P.80 | [4.10 Exiting a Loop](#410-exiting-a-loop) |
+| **Exercises4  #1 - 5** |  |  |  |
+| `#1 x = 1: -2: 10` | 5 | P.82 | [Ex 4.1](#sdc-ch4-ex-1) |
+| `#2 while x <=10` | 5 | P82 | [Ex 4.2](#sdc-ch4-ex-2) |
+| `#3 else villain = 'Dracula'` | 5 | P.82 | [Ex 4.3](#sdc-ch4-ex-3) |
+| #4 script for factorial | 5 | P.82 | [Ex 4.4](#sdc-ch4-ex-4) |
+| #5 code an infinite loop | 5 | P.82 | [Ex 4.5](#sdc-ch4-ex-5) |
 
 ## SDC Chapter 4 — Looping & Conditionals
 
@@ -5531,8 +5835,6 @@ branching, condition, conditionals, firstValue, function, infinite loop, lastVal
 
 `for`, `if`, `imread`, `imwrite`, `otherwise`, `switch`, `while`
 
----
-
 ## SDC Chapter 4 — Exercises
 
 <a id="sdc-ch4-ex-1"></a>**Exercise 4.1** — Explain why this loop will never execute, in terms of an array declaration and the resulting array.
@@ -5699,6 +6001,60 @@ x =
 ```
 
 </details>
+
+
+
+\newpage
+
+
+## Contents
+
+- [SDC Chapter 5 — Matrices](#sdc-chapter-5--matrices)
+  - [Objectives](#objectives)
+  - [Summary of functions used in this chapter](#summary-of-functions-used-in-this-chapter)
+  - [5.1 What Is a Matrix?](#51-what-is-a-matrix)
+  - [5.2 Special Matrices: Diagonal, Identity, Magic](#52-special-matrices-diagonal-identity-magic)
+  - [5.3 Creating Test Matrices & Random Numbers](#53-creating-test-matrices--random-numbers)
+  - [5.4 Array Math: Addition & Subtraction](#54-array-math-addition--subtraction)
+  - [5.5 Element-wise (Dot) Operators](#55-element-wise-dot-operators)
+  - [5.6 Scalar Math Operations](#56-scalar-math-operations)
+  - [5.7 Transposition](#57-transposition)
+  - [5.8 Powers & Logical Operations](#58-powers--logical-operations)
+  - [5.9 Matrix Multiplication](#59-matrix-multiplication)
+  - [5.10 Matrix Division & Inverse Matrices](#510-matrix-division--inverse-matrices)
+  - [5.11 Examples: Solving Linear Systems](#511-examples-solving-linear-systems)
+- [SDC Chapter 5 — Exercises](#sdc-chapter-5--exercises)
+
+## Grading Rubric - SDC Chapter 5 (20 pts)
+
+**Chapter 5- Matrices** (Ch.5 - 41 inputs - 10 exercises)
+
+Topics: Size, diag, eye, magic; Scalar math -  .*   ./; Randi(i,i,i) & Transposition; Exponents, Logical ops; Sample Midterm Problem
+
+| Item | Pts | SDC Book | Notebook link |
+|---|---|---|---|
+| `>> A = [1 2 3; 4 5 6]` | 5 | P.84 | [5.2 Special Matrices: Diagonal, Identity, Magic](#52-special-matrices-diagonal-identity-magic) |
+| `>> magic(5)` | 5 | P.85 | [5.2 Special Matrices: Diagonal, Identity, Magic](#52-special-matrices-diagonal-identity-magic) |
+| `>>randi (10,1,10)` | 5 | P.86 | [5.3 Creating Test Matrices & Random Numbers](#53-creating-test-matrices--random-numbers) |
+| `>>A = randi(10,3,5)` | 5 | P.87 | [5.4 Array Math: Addition & Subtraction](#54-array-math-addition--subtraction) |
+| `>> A = ones(5); >> A + 6` | 5 | P.88 | [5.6 Scalar Math Operations](#56-scalar-math-operations) |
+| `>> A = magic(3)  >> n =5  A/n` | 5 | P.89-90 | [5.6 Scalar Math Operations](#56-scalar-math-operations) |
+| `>> A=[1:2:6; 3:5:15; 10:10:30]` | 5 | P.91 | [5.7 Transposition](#57-transposition) |
+| `>> A'  >> A.'  not the same` | 5 | P.92 | [5.7 Transposition](#57-transposition) |
+| `>> B = A <=5` | 5 | P.93 | [5.8 Powers & Logical Operations](#58-powers--logical-operations) |
+| `>> C = inv(A)` | 5 | P.99 | [5.10 Matrix Division & Inverse Matrices](#510-matrix-division--inverse-matrices) |
+| heroes, sidekick, villain example | 5 | P.100 | [5.11 Examples: Solving Linear Systems](#511-examples-solving-linear-systems) |
+| **Exercises5  #1 - 10** |  | P.102 |  |
+| `#1 A.*A` | 5 | P.102 | [Ex 5.1](#sdc-ch5-ex-1) |
+| #2 heroes, sidekick, villain | 5 | P.102 | [Ex 5.2](#sdc-ch5-ex-2) |
+| `#3  3x3 matrix A*A^-1` | 5 | P.102 | [Ex 5.3](#sdc-ch5-ex-3) |
+| #4 doctor; lawyer; engineer | 5 | P.102 | [Ex 5.4](#sdc-ch5-ex-4) |
+| #5 fees charged in cities | 5 | P.102 | [Ex 5.5](#sdc-ch5-ex-5) |
+| #6 sum function | 5 | P.103 | [Ex 5.6](#sdc-ch5-ex-6) |
+| #7 sum columns | 5 | P.103 | [Ex 5.7](#sdc-ch5-ex-7) |
+| #8 reduce by half | 5 | P.103 | [Ex 5.8](#sdc-ch5-ex-8) |
+| #9 after tax income | 5 | P.103 | [Ex 5.9](#sdc-ch5-ex-9) |
+| #10 potatoe, beet, asparagus | 5 |  | [Ex 5.10](#sdc-ch5-ex-10) |
 
 ## SDC Chapter 5 — Matrices
 
@@ -6450,8 +6806,6 @@ array division, array multiplication, commutative, diagonal matrix, element-by-e
 
 `'`, `.*`, `.^`, `./`, `diag`, `eye`, `magic`, `ones`, `rand`, `randi`, `randn`, `rng`, `size`, `transpose`, `zeros`
 
----
-
 ## SDC Chapter 5 — Exercises
 
 <a id="sdc-ch5-ex-1"></a>**Exercise 5.1** — A.\*A results in the square of each value in matrix A. A\*A, however, which gives an entirely different answer, can only be performed if what condition is true?
@@ -6713,7 +7067,57 @@ Potatoes **$1/lb**, beets **$2/lb**, asparagus **$5/lb**. Check Monday: 8 + 6 + 
 
 </details>
 
----
+
+
+
+\newpage
+
+
+## Contents
+
+- [SDC Chapter 6 — Functions & Scripts](#sdc-chapter-6--functions--scripts)
+  - [Objectives](#objectives)
+  - [Summary of functions used in this chapter](#summary-of-functions-used-in-this-chapter)
+  - [6.1 Comment Statements](#61-comment-statements)
+  - [6.2 Scripts](#62-scripts)
+  - [6.3 Creating & Editing a Script](#63-creating--editing-a-script)
+  - [6.4 Making a Script Interactive](#64-making-a-script-interactive)
+  - [6.5 Functions: Built-in & Custom](#65-functions-built-in--custom)
+  - [6.6 Function File Format](#66-function-file-format)
+  - [6.7 From Algorithm to Code](#67-from-algorithm-to-code)
+  - [6.8 Return Values](#68-return-values)
+  - [6.9 Local Functions](#69-local-functions)
+  - [6.10 Variable Scope](#610-variable-scope)
+  - [6.11 Recursion](#611-recursion)
+  - [6.12 Persistent Variables](#612-persistent-variables)
+- [SDC Chapter 6 — Exercises](#sdc-chapter-6--exercises)
+
+## Grading Rubric - SDC Chapter 6 (20 pts)
+
+**Chapter 6 - Functions and Scripts** (Ch.6 - 52 inputs - 5 exercises)
+
+Topics: Functions Built-in; Function - Format; Function Algorithm Code; Scope - Recursion
+
+| Item | Pts | SDC Book | Notebook link |
+|---|---|---|---|
+| Script - Interactive |  | XXXXXX | [SDC Chapter 6 — Functions & Scripts](#sdc-chapter-6--functions--scripts) |
+| `>>tau=f*d*sind(theta)` | 5 | P.106 | [6.2 Scripts](#62-scripts) |
+| `>>f=12.5 ft=4  rads=.52` | 5 | P.107 | [6.2 Scripts](#62-scripts) |
+| `>> f=input('Enter F Newtons')` | 5 | P.108 | [6.4 Making a Script Interactive](#64-making-a-script-interactive) |
+| `>> edit matrixMax` | 5 | P.112 | [6.6 Function File Format](#66-function-file-format) |
+| write function biggie | 5 | P.113-14 | [6.7 From Algorithm to Code](#67-from-algorithm-to-code) |
+| matrix\_facts.m | 5 | P.116-18 | [6.8 Return Values](#68-return-values) |
+| `maxval = myMax(A);` | 5 | P.119 | [6.9 Local Functions](#69-local-functions) |
+| write local function | 5 | P.120 | [6.9 Local Functions](#69-local-functions) |
+| `>>local_var = 1000` | 5 | P.121 | [6.10 Variable Scope](#610-variable-scope) |
+|  |  | P.124-5 | [6.11 Recursion](#611-recursion) |
+| **Exercises6  #1 - 5** |  |  |  |
+| #1 Terminal velocity | 5 | P.126 | [Ex 6.1](#sdc-ch6-ex-1) |
+| #2 Modify matrixMax | 5 | P.126 | [Ex 6.2](#sdc-ch6-ex-2) |
+| #3 function torque1 | 5 | P.126 | [Ex 6.3](#sdc-ch6-ex-3) |
+| #4 function torque2 | 5 | P.127 | [Ex 6.4](#sdc-ch6-ex-4) |
+| #5 write recursive funct. | 5 | P.127 | [Ex 6.5](#sdc-ch6-ex-5) |
+
 ## SDC Chapter 6 — Functions & Scripts
 
 ### Objectives
@@ -7524,8 +7928,6 @@ algorithm, function definition, functions, global scope, initialize, input value
 
 `%`, `disp`, `edit`, `end`, `function`, `input`, `size`, `which`
 
----
-
 ## SDC Chapter 6 — Exercises
 
 <a id="sdc-ch6-ex-1"></a>**Exercise 6.1** — Rewrite the terminal velocity script, first seen in the Introduction and last modified in the loops and conditionals tutorial, as a function which accepts a planet name (as a character array string) as its input parameter and returns the terminal velocity for that planet. Hint: To avoid case-sensitivity issues, you can use the lower or upper function to convert the input string into a standard form that your function expects.
@@ -7741,7 +8143,30 @@ ans =
 
 </details>
 
----
+
+
+
+\newpage
+
+
+## Contents
+
+- [HO — Midterm Example](#ho--midterm-example)
+  - [Part 1 — Keep a log](#part-1--keep-a-log)
+  - [Part 2 — Run the function, save the data as `spacebee1`](#part-2--run-the-function-save-the-data-as-spacebee1)
+  - [Part 3 — Forecast 4 more points (linear fit)](#part-3--forecast-4-more-points-linear-fit)
+  - [3ab. Slope and intercept](#3ab-slope-and-intercept)
+  - [3c. Anonymous function for the next 4 points](#3c-anonymous-function-for-the-next-4-points)
+  - [Part 4 — Add a Kelvin column](#part-4--add-a-kelvin-column)
+  - [4a. Build the Kelvin column (273.15 to 373.15)](#4a-build-the-kelvin-column-27315-to-37315)
+  - [4b. Combine with spacebee1](#4b-combine-with-spacebee1)
+  - [4c. Plot](#4c-plot)
+
+## Grading Rubric - Handout (100 pts)
+
+| Handout | Pts | Source | Notebook link |
+|---|---|---|---|
+| Sample Midterm | 100 | Canvas HO | [HO — Midterm Example](#ho--midterm-example) |
 
 ## HO — Midterm Example
 An ambitious boss wants to be a Nobel Laureate for all of the prizes (chemistry, physics, peace, literature, economics and physiology or medicine). His start-up company, Kudos, is hosting job interviews and testing YOU for data-handling skills. It's time to qualify your half-semester skills of MATLAB.
@@ -7831,7 +8256,22 @@ axis equal
 ```
 ![C vs F vs K plot](media/midterm_spacebee_plot.png)
 
----
+
+
+
+\newpage
+
+
+## Contents
+
+- [HO — Numerical Integration](#ho--numerical-integration)
+
+## Grading Rubric - Handout (100 pts)
+
+| Handout | Pts | Source | Notebook link |
+|---|---|---|---|
+| Numerical Integration | 100 | Canvas HO | [HO — Numerical Integration](#ho--numerical-integration) |
+
 ## HO — Numerical Integration
 
 **Assignment: "Distance planet travels in an orbit"** (last 3 pages of the PDF)
@@ -7909,7 +8349,34 @@ numIntegrate =
 
    1.8074e+10
 ```
----
+
+
+
+\newpage
+
+
+## Contents
+
+- [HO — Object-Oriented Programming in Matlab](#ho--object-oriented-programming-in-matlab)
+  - [Objectives](#objectives)
+  - [Summary of functions used in this chapter](#summary-of-functions-used-in-this-chapter)
+  - [1.1 Objects: Introduction](#11-objects-introduction)
+  - [1.2 Classes: Using a Class](#12-classes-using-a-class)
+  - [1.3 Defining a Class](#13-defining-a-class)
+  - [1.4 Class Properties](#14-class-properties)
+  - [1.5 Class Methods](#15-class-methods)
+  - [1.6 Class Example: Seat Reservation System](#16-class-example-seat-reservation-system)
+  - [1.7 Operator Overloading](#17-operator-overloading)
+  - [1.8 Mutators, Accessors & Private Helpers](#18-mutators-accessors--private-helpers)
+  - [1.9 Handle Classes](#19-handle-classes)
+  - [1.10 Handle Class Example: Ball Drop](#110-handle-class-example-ball-drop)
+- [HO — Object-Oriented Programming in Matlab — Exercises](#ho--object-oriented-programming-in-matlab--exercises)
+
+## Grading Rubric - Handout (100 pts)
+
+| Handout | Pts | Source | Notebook link |
+|---|---|---|---|
+| Object-Oriented Prog | 100 | Canvas HO | [HO — Object-Oriented Programming in Matlab](#ho--object-oriented-programming-in-matlab) |
 
 ## HO — Object-Oriented Programming in Matlab
 ### Objectives
@@ -8869,7 +9336,9 @@ for j = 1:200
 end
 ```
 
----
+![Section 1.10 — ball drop simulation (MATLAB output)](media/ho_oop_1_10_fig1.png)
+
+
 ## HO — Object-Oriented Programming in Matlab — Exercises
 
 <a id="oop-ex-1"></a>**Exercise 1.1** — carOnLot is an object in a used-car inventory program. Which of the following variables and functions should be included in carOnLot? A lowercase first letter indicates a variable name, while uppercase and an ending () indicate a function.
@@ -9299,6 +9768,30 @@ c =
 </details>
 
 <a name="midterm"></a>
+
+
+
+\newpage
+
+
+## Contents
+
+- [HO — Midterm](#ho--midterm)
+  - [Scenario](#scenario)
+  - [(1) Log History](#1-log-history)
+  - [(2) Third Sensor $\rightarrow$ MATLAB](#2-third-sensor-rightarrow-matlab)
+  - [(3) Altitude Vector D](#3-altitude-vector-d)
+  - [(4) falt Function File](#4-falt-function-file)
+  - [(5) Stats on Fahrenheit Column](#5-stats-on-fahrenheit-column)
+  - [(6) Add Celsius Column](#6-add-celsius-column)
+  - [(7) Plot](#7-plot)
+
+## Grading Rubric - Handout (100 pts)
+
+| Handout | Pts | Source | Notebook link |
+|---|---|---|---|
+| Midterm | 5 | Canvas HO | [HO — Midterm](#ho--midterm) |
+
 ## HO — Midterm
 
 > **Status:** completed, `midterm_ay.m` -- all 7 parts run and verified below.
@@ -9588,7 +10081,52 @@ $\boxtimes$ Check (7)
 diary off
 ```
 
----
+
+
+
+\newpage
+
+
+## Contents
+
+- [SDC Chapter 7 — Debugging & Error Handling](#sdc-chapter-7--debugging--error-handling)
+  - [Objectives](#objectives)
+  - [Summary of functions used in this chapter](#summary-of-functions-used-in-this-chapter)
+  - [7.1 Syntactic Errors](#71-syntactic-errors)
+  - [7.2 Semantic Errors](#72-semantic-errors)
+  - [7.3 Using the Debugger: Fixing the Obvious Errors](#73-using-the-debugger-fixing-the-obvious-errors)
+  - [7.4 Breakpoints](#74-breakpoints)
+  - [7.5 Debug Mode & the Debug Toolbar](#75-debug-mode--the-debug-toolbar)
+  - [7.6 Walking a Function](#76-walking-a-function)
+  - [7.7 Error Handling: Standardizing & Verifying Input](#77-error-handling-standardizing--verifying-input)
+  - [7.8 Try/Catch Blocks](#78-trycatch-blocks)
+  - [7.9 Manual Debugging Techniques](#79-manual-debugging-techniques)
+  - [7.10 Testing Your Code](#710-testing-your-code)
+- [SDC Chapter 7 — Exercises](#sdc-chapter-7--exercises)
+
+## Grading Rubric - SDC Chapter 7 (20 pts)
+
+**Chapter 7- Debugging and Error Handling** (Ch.7 - 9 inputs - 3 exercises)
+
+Topics: Break Points; Error Handle - Comments
+
+| Item | Pts | SDC Book | Notebook link |
+|---|---|---|---|
+| Debugger |  | XXXXXX | [SDC Chapter 7 — Debugging & Error Handling](#sdc-chapter-7--debugging--error-handling) |
+| `>> cos(sin(0.45)` | 5 | P.129 | [7.1 Syntactic Errors](#71-syntactic-errors) |
+| `>>terminalVelocityDegug('Mars')` | 5 | P.132 | [7.3 Using the Debugger: Fixing the Obvious Errors](#73-using-the-debugger-fixing-the-obvious-errors) |
+| `>>terminalVelocityDegug('Pluto')` | 5 | P.134 | [7.4 Breakpoints](#74-breakpoints) |
+| `set breakpoint at line 8(dia=25)` | 5 | P.136 | [7.5 Debug Mode & the Debug Toolbar](#75-debug-mode--the-debug-toolbar) |
+| Click Step Button | 5 | P.137-8 | [7.6 Walking a Function](#76-walking-a-function) |
+| `planet = lower(planet)` | 5 | P.139 | [7.7 Error Handling: Standardizing & Verifying Input](#77-error-handling-standardizing--verifying-input) |
+| `case 'Uranus'    gravity = . . .` | 5 | P.140 | [7.7 Error Handling: Standardizing & Verifying Input](#77-error-handling-standardizing--verifying-input) |
+| `Vt = sqrt((2*...)  disp("Error...` | 5 | P.141 | [7.8 Try/Catch Blocks](#78-trycatch-blocks) |
+| `while 1   x = 1` | 5 | P.142 | [7.9 Manual Debugging Techniques](#79-manual-debugging-techniques) |
+| **Exercises7  #1 - 3** |  |  |  |
+| #1 function w/ 12 zodiac signs | 5 | P.144 | [Ex 7.1](#sdc-ch7-ex-1) |
+| #2 debug terminalDebugging.m | 5 | P. 144 | [Ex 7.2](#sdc-ch7-ex-2) |
+| #3 secretMessage.m | 5 | P.144 | [Ex 7.3](#sdc-ch7-ex-3) |
+
 ## SDC Chapter 7 — Debugging & Error Handling
 
 ### Objectives
@@ -10082,8 +10620,6 @@ debug $\cdot$ debugger $\cdot$ error handling $\cdot$ semantic error $\cdot$ syn
 
 `%%` $\cdot$ `%{ %}` $\cdot$ `[Ctrl]+[R]` $\cdot$ `[Ctrl]+[T]` $\cdot$ `dbquit` $\cdot$ `dbstep` $\cdot$ `dbstep in` $\cdot$ `dbstep out` $\cdot$ `lower` $\cdot$ `return` $\cdot$ `try/catch` $\cdot$ `upper`
 
----
-
 ## SDC Chapter 7 — Exercises
 
 <a id="sdc-ch7-ex-1"></a>**Exercise 7.1** — Write a function with a single input parameter that is a 3 x 4 matrix that contains either the twelve signs of the Chinese zodiac, the twelve signs of the western zodiac, or a mix of the two, as strings (double-quotes). Write code in the function that verifies that the matrix doesn't contain any strings outside of the expected set and that it contains no duplicate elements.
@@ -10192,6 +10728,63 @@ Files not present$\rightarrow$ approach only:
 - Remove `;` on the suspicious lines temporarily $\rightarrow$ see partial output each pass.
 
 </details>
+
+
+
+\newpage
+
+
+## Contents
+
+- [SDC Chapter 8 — Importing & Exporting Data](#sdc-chapter-8--importing--exporting-data)
+  - [Objectives](#objectives)
+  - [Summary of functions used in this chapter](#summary-of-functions-used-in-this-chapter)
+  - [8.1 Navigating the File System](#81-navigating-the-file-system)
+  - [8.2 File System Functions](#82-file-system-functions)
+  - [8.3 Working with .mat Files](#83-working-with-mat-files)
+  - [8.4 Importing Delimited Text: readmatrix](#84-importing-delimited-text-readmatrix)
+  - [8.5 Import Options: detectImportOptions](#85-import-options-detectimportoptions)
+  - [8.6 readmatrix with Excel Spreadsheets](#86-readmatrix-with-excel-spreadsheets)
+  - [8.7 Name/Value Pairs](#87-namevalue-pairs)
+  - [8.8 readvars & readcell](#88-readvars--readcell)
+  - [8.9 The Import Data Tool](#89-the-import-data-tool)
+  - [8.10 Exporting: writematrix & writecell](#810-exporting-writematrix--writecell)
+  - [8.11 Exporting Formatted Text: fopen, fprintf, fclose](#811-exporting-formatted-text-fopen-fprintf-fclose)
+- [SDC Chapter 8 — Exercises](#sdc-chapter-8--exercises)
+
+## Grading Rubric - SDC Chapter 8 (20 pts)
+
+**Chapter 8 - Importing and Exporting Data** (Ch.8 - 100 inputs - 7 exercises)
+
+Topics: ls mkdir * path; importing - exporting
+
+| Item | Pts | SDC Book | Notebook link |
+|---|---|---|---|
+| `>>curr_dir = pwd` | 5 | P.145 | [8.1 Navigating the File System](#81-navigating-the-file-system) |
+| `>> path` | 5 | P.146 | [8.1 Navigating the File System](#81-navigating-the-file-system) |
+| `>> cd\users\public` | 5 | P.147 | [8.1 Navigating the File System](#81-navigating-the-file-system) |
+| `files = ls` | 5 | P.148 | [8.2 File System Functions](#82-file-system-functions) |
+| `>>[status, msg, error' = mkdir('..` | 5 | P.149 | [8.2 File System Functions](#82-file-system-functions) |
+| `>>cd(home)` | 5 | P.150-1 | [8.2 File System Functions](#82-file-system-functions) |
+| `>>which pathdef.m` | 5 | P.151 | [8.2 File System Functions](#82-file-system-functions) |
+| `>> clear    >>load` | 5 | P.152-4 | [8.3 Working with .mat Files](#83-working-with-mat-files) |
+| `>> readmatrix ImportExample1` | 5 | P.155 | [8.4 Importing Delimited Text: readmatrix](#84-importing-delimited-text-readmatrix) |
+| `>>readmatrix('Import...)` | 5 | P.156 | [8.4 Importing Delimited Text: readmatrix](#84-importing-delimited-text-readmatrix) |
+| `>>M=readmatrix('Import...)` | 5 | P.157-8 | [8.5 Import Options: detectImportOptions](#85-import-options-detectimportoptions) |
+| `>>readmatrix('IOExample.xlsx')` | 5 | P.164-5 | [8.6 readmatrix with Excel Spreadsheets](#86-readmatrix-with-excel-spreadsheets) |
+| `>> [items, Store2, Store4]=` | 5 | P.166-7 | [8.8 readvars & readcell](#88-readvars--readcell) |
+| `>>c=readcell('MixedDataExa..` | 5 | P.168 | [8.8 readvars & readcell](#88-readvars--readcell) |
+| `>>writematrix(Goals)` | 5 | P.171-2 | [8.10 Exporting: writematrix & writecell](#810-exporting-writematrix--writecell) |
+| `>> fprintf('My name is %s.\n',` | 5 | P.174-5 | [8.11 Exporting Formatted Text: fopen, fprintf, fclose](#811-exporting-formatted-text-fopen-fprintf-fclose) |
+| `>>fclose('all')` | 5 | P.175-6 | [8.11 Exporting Formatted Text: fopen, fprintf, fclose](#811-exporting-formatted-text-fopen-fprintf-fclose) |
+| **Exercises8  #1 - 7** |  |  |  |
+| #1 split to separate folders | 5 | P.177 | [Ex 8.1](#sdc-ch8-ex-1) |
+| #2 Export/Import | 5 | P.177 | [Ex 8.2](#sdc-ch8-ex-2) |
+| #3 script to list files | 5 | P.177 | [Ex 8.3](#sdc-ch8-ex-3) |
+| #4 import HeatTreatData | 5 | P.177 | [Ex 8.4](#sdc-ch8-ex-4) |
+| #5 Export M to spreadsht | 5 | P.177 | [Ex 8.5](#sdc-ch8-ex-5) |
+| #6 Export V1, V2 | 5 | P.177 | [Ex 8.6](#sdc-ch8-ex-6) |
+| #7 Import Mortality-1.xlsx | 5 | P.177 | [Ex 8.7](#sdc-ch8-ex-7) |
 
 ## SDC Chapter 8 — Importing & Exporting Data
 
@@ -11218,8 +11811,6 @@ path, absolute path, relative path, file, folder, directory, working directory, 
 
 `cd`, `copyfile`, `delete`, `detectImportOptions`, `dir`, `fclose`, `fopen`, `fprintf`, `load`, `ls`, `mkdir`, `movefile`, `path`, `pwd`, `range`, `readcell`, `readmatrix`, `readvars`, `rmdir`, `type`, `uigetdir`, `uigetfile`, `which`, `whos`, `writecell`, `writematrix`
 
----
-
 ## SDC Chapter 8 — Exercises
 
 <a id="sdc-ch8-ex-1"></a>**Exercise 8.1** — Use any function that retrieves a path, then split that path into separate individual folder names using MATLAB string functions.
@@ -11362,7 +11953,46 @@ writecell(out, 'MortalityClean.xlsx')
 ```
 </details>
 
----
+
+
+
+\newpage
+
+
+## Contents
+
+- [SDC Chapter 9 — Plotting and Data Visualization](#sdc-chapter-9--plotting-and-data-visualization)
+  - [Objectives](#objectives)
+  - [Summary of functions used in this chapter](#summary-of-functions-used-in-this-chapter)
+  - [9.1 2D Plots and the Plot Window](#91-2d-plots-and-the-plot-window)
+  - [9.2 Data Cursor, Arrows, Titles](#92-data-cursor-arrows-titles)
+  - [9.3 Saving Figures and Graphics Help](#93-saving-figures-and-graphics-help)
+  - [9.4 Plots Tab, Multiple Series, Generate Code](#94-plots-tab-multiple-series-generate-code)
+  - [9.5 Bar Charts](#95-bar-charts)
+  - [9.6 Pie Charts](#96-pie-charts)
+  - [9.7 3D Surface, Colormap, Viewpoint, Colorbar](#97-3d-surface-colormap-viewpoint-colorbar)
+- [SDC Chapter 9 — Exercises](#sdc-chapter-9--exercises)
+
+## Grading Rubric - SDC Chapter 9 (20 pts)
+
+**Chapter 9 - Plotting and Data Visualization** (Ch.9 - 8 inputs - 5 exercises)
+
+| Item | Pts | SDC Book | Notebook link |
+|---|---|---|---|
+| `>> x=1:10; y=x/2;  plot(x,y)` | 5 | P.179 | [9.1 2D Plots and the Plot Window](#91-2d-plots-and-the-plot-window) |
+| `>> x=0:10;              plot(x,y)` | 5 | P.180 | [9.1 2D Plots and the Plot Window](#91-2d-plots-and-the-plot-window) |
+| `>> label(x)` | 5 | P.183 | [9.2 Data Cursor, Arrows, Titles](#92-data-cursor-arrows-titles) |
+| `>> x=1:0.01:10; y=sin(x) z=cos(x)` | 5 | P.187 | [9.4 Plots Tab, Multiple Series, Generate Code](#94-plots-tab-multiple-series-generate-code) |
+| set(plot1(1),DisplayName','y'); | 5 | P.188 | [9.4 Plots Tab, Multiple Series, Generate Code](#94-plots-tab-multiple-series-generate-code) |
+|  |  | P.188-92 | [9.4 Plots Tab, Multiple Series, Generate Code](#94-plots-tab-multiple-series-generate-code) |
+| `>>pie(Percentages, explode, Labels)` | 5 | P.193-95 | [9.6 Pie Charts](#96-pie-charts) |
+| VolcanoSpectralData | 5 | P.195 | [9.6 Pie Charts](#96-pie-charts) |
+| **Exercises9 #1 - 5** |  |  |  |
+| `#1 Graph y=X^2 from X=-3 to 3` | 5 | P.202 | [Ex 9.1](#sdc-ch9-ex-1) |
+| `#2 Graph y=2X-X^2` | 5 | P.202 | [Ex 9.2](#sdc-ch9-ex-2) |
+| `#3 Graph y=sqrt(x-1)` | 5 | P.202 | [Ex 9.3](#sdc-ch9-ex-3) |
+| `#4 Graph y=x^3-12x` | 5 | P.202 | [Ex 9.4](#sdc-ch9-ex-4) |
+| `#5 Graph Mortality-1.xlsx` | 5 | P202 | [Ex 9.5](#sdc-ch9-ex-5) |
 
 ## SDC Chapter 9 — Plotting and Data Visualization
 
@@ -11496,6 +12126,9 @@ z = cos(x);
 plot(x,y,'DisplayName','y'); hold on; plot(x,z,'DisplayName','z'); hold off;
 ```
 
+![Section 9.4 — multiple series with legend (MATLAB output)](media/sdc_ch09_9_4_fig1.png)
+
+
 > **Tip:** `hold on` adds plots instead of overwriting. `hold off` goes back to overwrite.
 
 **Generate Code:** **Insert Legend**, then **File > Generate Code...** $\rightarrow$ code in Editor:
@@ -11598,8 +12231,6 @@ pie charts, exploded pie chart
 
 ![Figure 9.8 — Finished 3D_graph with labels](media/ch9_3d_plot.png)
 
----
-
 ## SDC Chapter 9 — Exercises
 
 ![Figure 9.9 — Exercises](media/ch9_e.png)
@@ -11615,6 +12246,9 @@ y = x.^2;
 plot(x,y)
 ```
 
+![Exercise 9.1 — y = x^2 (MATLAB output)](media/sdc_ch09_Exercise9_1_fig1.png)
+
+
 - `.^` = elementwise square. Parabola, vertex (0,0), y = 9 at both ends.
 
 </details>
@@ -11628,6 +12262,9 @@ x = -2:0.01:4;
 y = 2*x - x.^2;
 plot(x,y)
 ```
+
+![Exercise 9.2 — y = 2x - x^2 (MATLAB output)](media/sdc_ch09_Exercise9_2_fig1.png)
+
 
 - Step 0.01 looks smooth. 0.1 is already OK, 1 is jagged.
 - Peak (1,1), y = -8 at both ends.
@@ -11644,6 +12281,9 @@ y = sqrt(x - 1);
 plot(x,y)
 ```
 
+![Exercise 9.3 — y = sqrt(x - 1) (MATLAB output)](media/sdc_ch09_Exercise9_3_fig1.png)
+
+
 - Start at x = 1: for x < 1 `sqrt` is complex and `plot` draws only the real part. Interval is my choice.
 
 </details>
@@ -11658,27 +12298,78 @@ y = x.^3 - 12*x;
 plot(x,y)
 ```
 
+![Exercise 9.4 — y = x^3 - 12x (MATLAB output)](media/sdc_ch09_Exercise9_4_fig1.png)
+
+
 </details>
 
 <a id="sdc-ch9-ex-5"></a>**Exercise 9.5** — Create a graph of the mortality data for Finland for the years in the data set provided in *Mortality-1.xlsx*
 <details><summary>Solution</summary>
 
 File not available. Solution: 
-1. Home, **Import Data**, open `Mortality-1.xlsx`.
-2. Select only the 16 numeric cells in the Finland row, **Import Selection**.
+1. Download data from https://pxdata.stat.fi/PxWeb/pxweb/en/StatFin/StatFin__kuol/12ag.px/chart/chartViewLine/
+2. Import data into Matlab.
 
 ```matlab
-years = 2000:2015;
-finland = finland(:)';        % name from the Import Tool, make it a row
-plot(years, finland)
-title('Mortality data for Finland')
-xlabel('Year')
-ylabel('Value from Mortality-1.xlsx')
+T = readmatrix('12ag_20261201-045448.xlsx', 'Range', 'D3:AW4');
+Year   = T(1,:)';          % 1980 ... 2025
+Deaths = T(2,:)';
+
+scatter(Year, Deaths), hold on
+for deg = 2:6
+    [p, S, mu] = polyfit(Year, Deaths, deg);          % centered and scaled
+    fit = polyval(p, Year, S, mu);
+    SSE = sum((Deaths - fit).^2);
+    R2  = 1 - SSE/sum((Deaths - mean(Deaths)).^2);
+    fprintf('deg %d: SSE = %.4g, R-square = %.4f\n', deg, SSE, R2)
+    if ismember(deg, [2 3 6])
+        tt = linspace(1980, 2025, 300);
+        plot(tt, polyval(p, tt, S, mu), 'LineWidth', 2, 'DisplayName', sprintf('Degree %d', deg))
+    end
+end
+hold off
+xlabel('Year'), ylabel('Deaths per year')
+legend('Box', 'off')
 ```
+![Exercise 9.4 — y = x^3 - 12x (MATLAB output)](media/sdc_ch09_Exercise9_5_fig1.png)
 
 </details>
 
----
+
+
+
+\newpage
+
+
+## Contents
+
+- [SDC Chapter 10 — MATLAB Toolboxes: Curve Fitting](#sdc-chapter-10--matlab-toolboxes-curve-fitting)
+  - [Objectives](#objectives)
+  - [Summary of functions used in this chapter](#summary-of-functions-used-in-this-chapter)
+  - [10.1 Introduction: Toolboxes and the Help Screen](#101-introduction-toolboxes-and-the-help-screen)
+  - [10.2 Apps Tab](#102-apps-tab)
+  - [10.3 Curve Fitting: Computer Use Example](#103-curve-fitting-computer-use-example)
+  - [10.4 Goodness of Fit](#104-goodness-of-fit)
+  - [10.5 Fitting Methods](#105-fitting-methods)
+  - [10.6 Heat-Treatment Curve Fitting Example](#106-heat-treatment-curve-fitting-example)
+  - [10.7 Checking Projections: curve4 and curve5](#107-checking-projections-curve4-and-curve5)
+  - [10.8 Rate of Change: Where This Goes Next](#108-rate-of-change-where-this-goes-next)
+- [SDC Chapter 10 — Exercises](#sdc-chapter-10--exercises)
+
+## Grading Rubric - SDC Chapter 10 (20 pts)
+
+**Chapter 10 - Matlab Toolboxes: Curve Fitting** (Ch.10 - 2 projects - 5 exercises)
+
+| Item | Pts | SDC Book | Notebook link |
+|---|---|---|---|
+| If using Octave - Do in Excel |  | P.203-18 | [HO — Trend Analysis and Forecasting (Week 9)](#ho--trend-analysis-and-forecasting-week-9) |
+| Also do Canvas HO "Forcasting" |  |  | [HO — Trend Analysis and Forecasting (Week 9)](#ho--trend-analysis-and-forecasting-week-9) |
+| **Exercises10  #1 - 5** |  |  |  |
+| #1  USPopulationData.xlsx | 5 | P.219 | [Ex 10.1](#sdc-ch10-ex-1) |
+| #2 Curve fit equation for growth | 5 | P.219 | [Ex 10.2](#sdc-ch10-ex-2) |
+| #3 Compare Equation for 2016 | 5 | P.219 | [Ex 10.3](#sdc-ch10-ex-3) |
+| #4 Projected 2043 population | 5 | P.219 | [Ex 10.4](#sdc-ch10-ex-4) |
+| #5 HeatTreatData.xlsx | 5 | P.219 | [Ex 10.5](#sdc-ch10-ex-5) |
 
 ## SDC Chapter 10 — MATLAB Toolboxes: Curve Fitting
 
@@ -11706,6 +12397,16 @@ ylabel('Value from Mortality-1.xlsx')
 - Add-ons $\rightarrow$ you may or may not have them licensed.
 - Main help screen shows toolboxes you have: click **Help** (?), look under **My Products**.
 
+![Figure 10.1 — Help Screen Showing My Products](media/ch10_fig_10_1.png)
+
+- Left side of help screen = products you have licenses for. Your list may differ.
+- No Curve Fitting Toolbox license $\rightarrow$ cannot complete this tutorial. Add-on toolboxes can be purchased any time.
+
+#### Key Terms
+
+toolboxes
+
+
 ### 10.2 Apps Tab
 
 - **Apps tab** (Applications) = GUI to browse apps for your add-on toolboxes.
@@ -11713,6 +12414,10 @@ ylabel('Value from Mortality-1.xlsx')
 - **Install App** $\rightarrow$ install an app.
 - **Package App** $\rightarrow$ package your own apps / toolboxes so others can use them.
 - Buttons at right depend on which apps you have licensed and installed.
+
+![Figure 10.2 — The Apps Tab](media/ch10_fig_10_2.png)
+
+
 ### 10.3 Curve Fitting: Computer Use Example
 
 - **Curve fitting** = generate an equation / function from given data points. Equation then predicts or extrapolates beyond measured data.
@@ -11728,6 +12433,9 @@ scatter(Year,ComputerUseinthousands)
 
 - Workspace shows two variables: `Year`, `ComputerUseinthousands`.
 - Same plot with **PLOTS** tab: select both variables, click **Scatter**.
+
+![Figure 10.3 — Scatter Plot of Year v. Computer Use](media/ch10_fig_10_3.png)
+
 Fit a curve:
 
 1. **Apps** tab $\rightarrow$ **Curve Fitting**. Curve Fitting Tool opens.
@@ -11735,15 +12443,19 @@ Fit a curve:
 3. Y data: `ComputerUseinthousands`.
 4. Fit type: **Polynomial** (central area), Degree 1.
 
+![Figure 10.4 — Curve Fitting Tool](media/ch10_fig_10_4.png)
+
 Results panel, upper portion:
 
-```text
-Linear model Poly1:
-f(x) = p1*x + p2
-Coefficients (with 95% confidence bounds):
-p1 = 1252 (1153, 1351)
-p2 = -2.396e+06 (-2.595e+06, -2.198e+06)
-```
+
+- 1st degree polynomial fit: f(x) = 446*x-2.783e+06
+- Goodness of Fit (lower part of Results panel) $\rightarrow$ next section.
+
+#### Key Terms
+
+curve fitting
+
+
 ### 10.4 Goodness of Fit
 
 - Results area shows how well the curve matches the data points. Use the statistics to compare fits from different fit algorithms.
@@ -11767,10 +12479,25 @@ RMSE: 1351
 | **Adjusted R-square** | R-square refined by the number of predictors in the model. Range similar to R-square. | closer to 1 |
 | **RMSE** (root mean squared error) | difference between actual and predicted values (**residuals**): square residuals, average, square root. | closer to 0 |
 
+![Figure 10.5 — Sum of Squares Deviations Illustrated](media/ch10_fig_10_5.png)
+
+- Figure 10.5: error deviation shown as squares between the data points and the line.
+- R-square closer to 1 $\rightarrow$ fits data better, but does NOT mean it is a correct model for predicting future values.
+- Psychology / medicine: lower R-square can be acceptable. Human behavior is harder to predict than mechanical systems.
+- Changing the fit to get a better R-square may not improve the accuracy of predictions.
+- Computer use: many factors at play (price of computer technology, population, cell phones supplanting computers, availability of high speed internet, market saturation). Small number of data points is also a big concern.
+
 **Residuals plot:** click **Residuals plot** button on the Curve Fitting Tool menu.
 
 - Tip: no menu bar if the tool is docked in the Command Window area. Press **CTRL + Shift + U**, or click the small arrow at upper right and choose **Undock**.
 - Tip: click and drag the legend to a better place. Use the corner grips to resize it.
+
+![Figure 10.6 — Residuals Plot](media/ch10_fig_10_6.png)
+
+#### Key Terms
+
+R-square value, SSE value
+
 
 ### 10.5 Fitting Methods
 
@@ -11789,10 +12516,27 @@ Try degree 7:
 1. Select Degree: **7** (below Polynomial).
 2. Click **Center and scale** (so it appears checked).
 
+- Tip: warning that the curve is badly conditioned $\rightarrow$ Center and Scale should resolve it. Otherwise the warning is information you would not ignore.
+- With Center and scale on, x in the equation is the normalized year (centered and scaled), not the raw year.
+
+![Figure 10.7 — Degree 7 Polynomial Fit for Computer Use Data](media/ch10_fig_10_7.png)
+
+> **Book typo:** the caption of Figure 10.7 says "Exponential Growth Fit for Computer Use Data" but the figure shows the degree 7 polynomial fit. Exponential is Figure 10.9.
+
+- R-square = 0.9979. Fit equation:
+
+f(x) = -83.31$x^7$ + 3173$x^6$ + 7351$x^5$ - 6261$x^4$ - 16370$x^3$ + 2738$x^2$ + 19650$x$ + 109200
+
+- Does it fit the data best? Yes if "match the data points best". NO if asking "most useful for predictions". Probably not a good choice even though correlation is high.
+
 #### Exponential Growth
 
 - Click to expand the fitting options in the central panel of the Curve Fitting Tool. On your own: scroll down and examine the full list.
 - Types in the list: Polynomial, Custom Equation, Exponential, Fourier, Gaussian, Interpolant, Linear Fitting, Polynomial, Power.
+
+
+- Click **Exponential**.
+
 
 - Model form f(x) = a*exp(b*x). R-square = 0.9842.
 - Still a pretty good fit statistically. But it reflects a belief that the rate of change in households with computers keeps increasing. In fact we would expect market saturation to slow the rate over time.
@@ -11803,6 +12547,12 @@ Try degree 7:
 - Enter your own general equation type with the **Custom** selection. Very useful when you know the general form that should fit your data.
 - Custom Equation box: `y = f(x)` = `a*x+c`.
 - Tip: good overview of curve fitting at http://physics.info/curve-fitting/.
+
+#### Key Terms
+
+polynomial order
+
+
 ### 10.6 Heat-Treatment Curve Fitting Example
 
 - Heat-treated materials: stronger, more resistant to bending and to abrasion and rust.
@@ -11840,6 +12590,9 @@ scatter(Time,Temperature)
 
 - Tip: plot not similar to the figure $\rightarrow$ use the **Swap** button in the Import tool to switch the variable order.
 - Tip: rule of thumb, max degree of the polynomial = one less than the number of points. Seven points $\rightarrow$ degree at most six.
+
+![Figure 10.13 — Scatter Plot of Temperature (T) at Time (t)](media/ch10_fig_10_13.png)
+
 Curve Fitting app: X data = **Time**, Y data = **Temperature**, **Degree 2**.
 
 ```text
@@ -11856,6 +12609,9 @@ R-square: 0.847
 Adjusted R-square: 0.8165
 RMSE: 0.3437
 ```
+
+![Figure 10.14 — Second Order Polynomial Fit of Temperature (T) at Time (t)](media/ch10_fig_10_14.png)
+
 Name this fit, then compare it with a third order fit:
 
 1. Fit Name: **Heat Treat Poly 2**.
@@ -11874,8 +12630,22 @@ p2 = -0.1064 (-0.2403, 0.0275)
 p3 = 0.9818 (0.232, 1.732)
 p4 = -0.9597 (-2.171, 0.2514)
 ```
+
+![Figure 10.15 — Third Order Polynomial Fit of Temperature (T) at Time (t)](media/ch10_fig_10_15.png)
+
 - R-square improved (0.847 $\rightarrow$ 0.8721) and visually the 3rd order fit matches the points better.
-- **On your own:** add the fits for the fourth, fifth and sixth order polynomials. Table of Fits (Figure 10.xx):
+- **On your own:** add the fits for the fourth, fifth and sixth order polynomials. Table of Fits (Figure 10.16):
+
+| Fit | Fit type | Equation | SSE | R-square | DFE | Adj R-sq | RMSE | # Coeff |
+|---|---|---|---|---|---|---|---|---|
+| Heat Treat Poly 2 | poly2 | y = -0.02871x² + 0.5729x - 0.4151 | 1.181 | 0.8470 | 10 | 0.8165 | 0.3437 | 3 |
+| Heat Treat Poly 3 | poly3 | y = 0.004065x³ - 0.1064x² + 0.9818x - 0.9597 | 0.9878 | 0.8721 | 9 | 0.8295 | 0.3313 | 4 |
+| Heat Treat Poly 4 | poly4 | y = 0.0008579x⁴ - 0.01787x³ + 0.07824x² + 0.4089x - 0.4577 | 0.9168 | 0.8813 | 8 | 0.8220 | 0.3385 | 5 |
+| Heat Treat Poly 5 | poly5 | y = -0.0007062x⁵ + 0.02394x⁴ - 0.2925x³ + 1.52x² - 2.774x + 1.703 | 0.5668 | 0.9266 | 7 | 0.8742 | 0.2846 | 6 |
+| Heat Treat Poly 6 | poly6 | y = -0.000235x⁶ + 0.008337x⁵ - 0.1103x⁴ + 0.6743x³ - 1.958x² + 2.956x - 1.474 | 0.3284 | 0.9575 | 6 | 0.9150 | 0.2340 | 7 |
+
+![Figure 10.16 — Sixth Order Polynomial Fit of Temperature (T) at Time (t)](media/ch10_fig_10_16.png)
+
 Fit equations, 2nd to 6th:
 
 ```text
@@ -11934,14 +12704,6 @@ y4 =
 - Tip: more or fewer decimals in the Command Window with the `format` command.
 
 
-| Fit | Fit type | SSE | R-square | DFE | Adj R-sq | RMSE | # Coeff |
-|---|---|---|---|---|---|---|---|
-| Heat Treat Poly 2 | poly2 | 1.181 | 0.8470 | 10 | 0.8165 | 0.3437 | 3 |
-| Heat Treat Poly 3 | poly3 | 0.9878 | 0.8721 | 9 | 0.8295 | 0.3313 | 4 |
-| Heat Treat Poly 4 | poly4 | 0.9168 | 0.8813 | 8 | 0.8220 | 0.3385 | 5 |
-| Heat Treat Poly 5 | poly5 | 0.5668 | 0.9266 | 7 | 0.8742 | 0.2846 | 6 |
-| Heat Treat Poly 6 | poly6 | 0.3284 | 0.9575 | 6 | 0.9150 | 0.2340 | 7 |
-
 **On your own:** change x to 5, run `curve4` again: y4 = 1.845237500000000. Try x = 1: y4 = 0.012427900000000.
 
 - Compare with the data. No value was given for x = 13, but for x = 1 and x = 5 the data values are:
@@ -11982,6 +12744,8 @@ y5 =
 
    1.441723399999984
 ```
+
+
 - x = 13: y5 = 1.441723399999984 vs curve4 y4 = 3.322651899999999. Data is in thousands of degrees, so this difference is very significant for predictions.
 - Try `curve5` with x = 1 then x = 5:
 
@@ -12008,12 +12772,19 @@ f'(x) = 4*p1*x^3 + 3*p2*x^2 + 2*p3*x + p4
 - Plot the rate curves $\rightarrow$ better picture of the restrictions on heating / cooling rates.
 - Symbolic math for derivatives and plotting symbolic functions = next chapter. Return to this heat-treating question there.
 
+#### Key Terms (book list)
 
----
+curve fitting, polynomial order, R-square value, SSE value, toolboxes
+
+#### Key Commands (book list)
+
+none listed
+
 
 ## SDC Chapter 10 — Exercises
 
 Using the data file `USPopulationData.xlsx`, where the population of the USA in 1920 was 106,461,000 and the population in 2010 was 310,232,863, answer the following questions.
+**Note: file not available, using the provided model.**
 
 <a id="sdc-ch10-ex-1"></a>**Exercise 10.1** — Projecting exponential growth, what will be the projected population of the USA in 2020?
 
@@ -12127,6 +12898,9 @@ p3 =
     0.0041   -0.1064    0.9818   -0.9597
 ```
 
+![Exercise 10.5 — data with cubic fit (MATLAB output)](media/sdc_ch10_Exercise10_5_fig1.png)
+
+
 - Degree 3 fit (kiloFahrenheit, t in hours):
 
 $T(t) = 0.004065\,t^3 - 0.1064\,t^2 + 0.9818\,t - 0.9597$, R-square 0.8721.
@@ -12136,7 +12910,47 @@ $T(t) = 0.004065\,t^3 - 0.1064\,t^2 + 0.9818\,t - 0.9597$, R-square 0.8721.
 
 </details>
 
----
+
+
+
+\newpage
+
+
+## Contents
+
+- [SDC Chapter 11 — Symbolic Math](#sdc-chapter-11--symbolic-math)
+  - [Objectives](#objectives)
+  - [Summary of functions used in this chapter](#summary-of-functions-used-in-this-chapter)
+  - [11.1 Introduction](#111-introduction)
+  - [11.2 Getting Started with Sym Variables](#112-getting-started-with-sym-variables)
+  - [11.3 The Live Editor: Velocity Formula](#113-the-live-editor-velocity-formula)
+  - [11.4 Entering Code in the Live Editor](#114-entering-code-in-the-live-editor)
+  - [11.5 Adding Text in the Live Editor](#115-adding-text-in-the-live-editor)
+  - [11.6 Embedding Images in the Live Editor](#116-embedding-images-in-the-live-editor)
+  - [11.7 Rate of Change Curves: ratecurve.m](#117-rate-of-change-curves-ratecurvem)
+  - [11.8 Symbolic, Variable-Precision and Double Arithmetic](#118-symbolic-variable-precision-and-double-arithmetic)
+  - [11.9 Using Symbolic Math with Units](#119-using-symbolic-math-with-units)
+  - [11.10 terminal_velocitySymUnits](#1110-terminal_velocitysymunits)
+- [SDC Chapter 11 — Exercises](#sdc-chapter-11--exercises)
+
+## Grading Rubric - SDC Chapter 11 (20 pts)
+
+**Chapter 11 - Symbolic Math** (Ch.11 - 6 inputs - 5 exercises)
+
+| Item | Pts | SDC Book | Notebook link |
+|---|---|---|---|
+| `>> syms x; f(x) = sin(x); fplot(f)` | 5 | P.221 | [11.2 Getting Started with Sym Variables](#112-getting-started-with-sym-variables) |
+| `>> fplot (sin(x), '-.b')` | 5 | P.222 | [11.2 Line style: fplot (sin(x), '-.b')](#sdc-ch11-linespec) |
+| Live Editor | 5 | P.223-30 | [11.3 The Live Editor: Velocity Formula](#113-the-live-editor-velocity-formula) |
+| `>>syms x;  p1 = .0008579` | 5 | P.230-31 | [11.7 Typing the coefficients by hand](#sdc-ch11-p1-poly) |
+| load ratecurve.m | 5 | P.232-33 | [11.7 Rate of Change Curves: ratecurve.m](#117-rate-of-change-curves-ratecurvem) |
+| `>> terminal_velocitySymUnits` | 5 | P.233-36 | [11.10 terminal_velocitySymUnits](#1110-terminal_velocitysymunits) |
+| **Exercises11  #1 - 5** |  |  |  |
+| #1 GT 585/hr or 350/hr? | 5 | P.238 | [Ex 11.1](#sdc-ch11-ex-1) |
+| #2 script to convert density | 5 | P.238 | [Ex 11.2](#sdc-ch11-ex-2) |
+| #3  sin(x) asin(x) sin(h) | 5 | P.239 | [Ex 11.3](#sdc-ch11-ex-3) |
+| #4 simplify expressions | 5 | P.239 | [Ex 11.4](#sdc-ch11-ex-4) |
+| #5 Explain w/sketch | 5 | P.239 | [Ex 11.5](#sdc-ch11-ex-5) |
 
 ## SDC Chapter 11 — Symbolic Math
 
@@ -12189,6 +13003,23 @@ syms x
 f(x) = sin (x)
 fplot (f)
 ```
+
+- Plot window appears (Figure 11.1).
+
+![Figure 11.1 — Plot of f(x) = sin x](media/ch11_fig_11_1.png)
+
+<a id="sdc-ch11-linespec"></a>**Line style:** add a line specification as the second argument of `fplot`. Here `'-.b'` gives a dash-dot blue line.
+
+```matlab
+syms x
+fplot (sin(x), '-.b')
+```
+
+#### Key Commands
+
+`syms`, `fplot`
+
+
 ### 11.3 The Live Editor: Velocity Formula
 
 - Formula for velocity as a function of time, V(t), of an object falling through air:
@@ -12238,8 +13069,7 @@ for n = 1:numv0
 end
 ```
 
-
-- Plot window appears (Figure xx).
+![Figure 11.10 — Code Input in the Live Editor](media/ch11_fig_11_10.png)
 
 - Four initial velocities (0, 200000, 500000, 800000). Loop runs four times, each pass plots velocity as a function of time. What results do you expect?
 - Click **Run**.
@@ -12289,6 +13119,9 @@ t =
 
 t
 ```
+
+![Figure 11.11 — Results in the Live Editor](media/ch11_fig_11_11.png)
+
 - For each initial velocity, as time increases velocity approaches the asymptote = **terminal velocity**.
 - Try negative values for `v0`, similar range, e.g. -200000, 0, 300000, 600000 so the lines have some separation. What is the result? What does a negative `v0` represent?
 
@@ -12297,6 +13130,12 @@ t
 - Open the plot results in a new window and save to other formats: click the graph image to show the tools (Figure 11.12).
 - Click **Open in figure window** button. Figure window opens: annotations, save to other formats.
 - Click **File, Save As**. **On your own:** file type `.jpg`, name `TerminalVelocityLaunchedObj.jpg`. Close the Figure window.
+
+![Figure 11.12 — Plot Tools](media/ch11_fig_11_12.png)
+
+![Figure 11.13 — Save As Dialog Box](media/ch11_fig_11_13.png)
+
+
 
 ### 11.5 Adding Text in the Live Editor
 
@@ -12309,7 +13148,10 @@ t
 
 > "where m is the mass of the falling object, g is gravitational attraction, k is a constant which is dependent on air density and the shape of the object (essentially the drag constant times the cross sectional area), v0 is the object's initial velocity, and e the constant which has the natural log equal to one."
 
-- Document should look like Figure xx.
+- Document should look like Figure 11.14.
+
+![Figure 11.14 — Text Added in Live Editor](media/ch11_fig_11_14.png)
+
 
 ### 11.6 Embedding Images in the Live Editor
 
@@ -12322,6 +13164,22 @@ t
 ### 11.7 Rate of Change Curves: ratecurve.m
 
 - Figure 11.16: differential curve for the 4th order polynomial (default `fplot` range -5 to 5).
+
+![Figure 11.16 — Differential Curve for 4th Order Polynomial](media/ch11_fig_11_16.png)
+
+<a id="sdc-ch11-p1-poly"></a>**Typing the coefficients by hand** (from the 4th-order fit in Chapter 10, `curve4.m`), then taking the derivative:
+
+```matlab
+syms x
+p1 = .0008579;
+p2 = -.01787;
+p3 = .07824;
+p4 = .4089;
+p5 = -.4577;
+f = p1*x^4 + p2*x^3 + p3*x^2 + p4*x + p5;
+g = diff(f, x)
+fplot(g)
+```
 
 - Problems: typing all the coefficients each time, and the default plot starts at -5 = before the heat-treating process even started. Set the `fplot` range.
 - Script `ratecurve.m` = starting point for generating the rate of change curves. **On your own:** load `ratecurve.m`.
@@ -12360,10 +13218,12 @@ end
 hold off
 ```
 
+![Figure 11.17 — ratecurve.m in the Editor](media/ch11_fig_11_17.png)
 
 - `rowNum` starts at 2 = 2nd order polynomial. Each row of `HeatTreatCoef` = coefficients of one fit. `diff(F,x)` = rate curve.
 - **On your own:** run `ratecurve.m` (path adjustments if needed). Figure window opens like Figure 11.18. Click **Insert Legend** button, drag / resize the legend to a better place.
 
+![Figure 11.18 — Differential Curves for 2nd through 6th Order](media/ch11_fig_11_18.png)
 
 - Reading the rate curves = rate of change of the polynomial fit equations for the heat-treatment data.
 - Higher order polynomial had the best fit to the data, but its rate of change fluctuates radically. Keep this in mind when selecting the best fit curve.
@@ -12383,6 +13243,10 @@ hold off
 | Result | `a = pi`, `ans = 0` | `b = 3.14159265358979323846264338327950`, `ans = -3.2101083013100396069547145883568e-40` | `ans = 3.1416`, `ans = 1.2246e-16` |
 | Functions used | `sym` | `vpa` | `digits`, `double` |
 | Round-off errors | No, exact results | Yes, depends on precision used | Yes, 16 digits of precision |
+
+#### Key Terms
+
+variable precision, double precision
 
 
 ### 11.9 Using Symbolic Math with Units
@@ -12524,8 +13388,6 @@ Symbolic Math Toolbox, Live Editor, variable precision, double precision
 `syms`, `fplot`, `symunit`, `rewrite`, `separateUnits`
 
 
----
-
 ## SDC Chapter 11 — Exercises
 
 <a id="sdc-ch11-ex-1"></a>**Exercise 11.1** — The following variation of furnace temperature is recorded during the heat-treatment of a part:
@@ -12657,6 +13519,9 @@ hold off
 legend('sin(x)','asin(x)','sinh(x)')
 ```
 
+![Exercise 11.3 — cosd, tand, secd with asymptotes (MATLAB output)](media/sdc_ch11_Exercise11_3_fig1.png)
+
+
 - Default range -5 to 5. `asin(x)` is real only for -1 to 1, so only that piece is drawn. `sinh(x)` grows fast ($\approx$ 74 at x = 5).
 
 b.
@@ -12727,7 +13592,31 @@ ans =
 
 </details>
 
----
+
+
+
+\newpage
+
+
+## Contents
+
+- [HO — Trend Analysis and Forecasting (Week 9)](#ho--trend-analysis-and-forecasting-week-9)
+  - [Goals](#goals)
+  - [Summary of functions used in this chapter](#summary-of-functions-used-in-this-chapter)
+  - [H.1 Forecasting and Trend Projection](#h1-forecasting-and-trend-projection)
+  - [H.2 Least-Squares Regression](#h2-least-squares-regression)
+  - [H.3 Worked Example: Johnson's Engine Plant](#h3-worked-example-johnsons-engine-plant)
+  - [H.4 Stats by Hand and by Excel](#h4-stats-by-hand-and-by-excel)
+  - [H.4 Stats by Hand and by Excel](#h4-stats-by-hand-and-by-excel-1)
+  - [H.5 My Linear Regression Spreadsheet](#h5-my-linear-regression-spreadsheet)
+  - [H.6 Cause and Effect](#h6-cause-and-effect)
+- [HO — Trend Analysis and Forecasting — Exercises](#ho--trend-analysis-and-forecasting--exercises)
+
+## Grading Rubric - Handout (100 pts)
+
+| Handout | Pts | Source | Notebook link |
+|---|---|---|---|
+| Forecasting - Trend Line HO | 100 | Canvas HO | [HO — Trend Analysis and Forecasting (Week 9)](#ho--trend-analysis-and-forecasting-week-9) |
 
 ## HO — Trend Analysis and Forecasting (Week 9)
 
@@ -12975,291 +13864,39 @@ R =
 ```
 
 ### H.5 My Linear Regression Spreadsheet
-- Row 6 formulas, rows 6 to 12 = 2013 to 2019, `B16` = mean X, `C16` = mean Y: D `=B6-$B$16`, E `=C6-$C$16`, F `=D6^2`, G `=D6*E6`, b (I) `=$G$15/$F$15`, a (H) `=$C$16-($I$15*$B$16)`, $\hat{Y}$ (J) `=H6+I6*B6`, error (K) `=(C6-J6)^2`. Row 15 `=SUM`, row 16 `=AVERAGE`, row 13 = 2020 forecast.
-- **Block 2** (5 points): 2013 to 2017 sales 23, 27, 27, 32, 30 $\rightarrow$ b = 1.9, a = -3800.7, 2018 forecast = 33.5. Squared errors sum 10.7, divide by n-1 = 4 gives 2.675, root 1.6355. **Forecast:** $33.5 \pm 1.64$. Column L = `Y+Err` (upper band).
 
-```matlab
-x = 2013:2017;
-y = [23 27 27 32 30];
-p = polyfit(x,y,1);
-fprintf('b = %.4f, a = %.2f\n', p(1), p(2))
-SSE = sum((y - polyval(p,x)).^2)
-err = sqrt(SSE/(numel(x)-1))
-f2018 = polyval(p,2018)
+**Block 1 — 7 points, 2013 to 2019 (rows 6–12), forecast 2020 (row 13):**
 
-b = 1.9000, a = -3800.70
-
-SSE =
-
-   10.7000
-
-
-err =
-
-    1.6355
-
-
-f2018 =
-
-   33.5000
-```
-
-### H.6 Cause and Effect
-
-- **Key to causality:** groups similar apart from the treatment $\rightarrow$ outcome difference is due to the treatment.
-- **Confounding factors** = systematic differences other than the treatment (common in observational studies).
-- **Randomize:** assign to treatment/control at random $\rightarrow$ **randomized controlled experiment**. Random is not haphazard.
-
----
-
-## HO — Trend Analysis and Forecasting (Week 9)
-
-> **Sources:** `Trend Analysis.docx` (Lincoln University BA 301, Ch. 6), `FORECASTING.docx`, `Stats Sheet.docx`, `Linear Regression2.xlsx` (my sheet), `Cause&Effect.pdf` (Data 8, Berkeley).
-### Goals
-
-1. Project a trend and make a forecast.
-2. Fit a regression line by least squares, by hand and in MATLAB.
-3. Estimate forecast error.
-4. Mean, std dev, covariance, correlation: hand, Excel, MATLAB.
-5. Tell association from causation.
-
-### Summary of functions used in this chapter
-
-| MATLAB | Excel | What it does |
-|---|---|---|
-| `numel(v)` | `COUNT` | n |
-| `mean(v)` | `AVERAGE` | average |
-| `std(v)` | `STDEV.S` | sample std dev (n-1) |
-| `cov(X,Y)` | `COVARIANCE.S` | 2x2 matrix, $S_{XY}$ = `C(1,2)` |
-| `corrcoef(X,Y)` | `CORREL` | 2x2 matrix, $r_{XY}$ = `R(1,2)` |
-| `polyfit(x,y,1)` | `SLOPE`, `INTERCEPT` | `[b a]` of best-fit line |
-| `polyval(p,x)` | `FORECAST.LINEAR` | evaluate line at x |
-| `sum`, `sqrt` | `SUM`, `SQRT` | totals, root |
-| `plot`, `hold on`, `legend`, `xlabel`, `title` | chart | scatter + line |
-| `fprintf` | | print with own format |
-
----
-### H.1 Forecasting and Trend Projection
-- Forecasting objective = predict demand (and product mix). Key management activity.
-- **Data sources:** expert opinions, surveys, market experiments (real consumer behavior), **trend projection** (future follows historical pattern).
-
-> **Note:** no single source is perfect. Combine them.
-
-Sample quarterly sales (millions), periods 1 to 12 = 2017:I to 2019:IV:
-
-| Period | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Sales | 300 | 305 | 315 | 340 | 346 | 352 | 364 | 390 | 397 | 404 | 418 | 445 |
-
-```matlab
-t = 1:12;
-S = [300 305 315 340 346 352 364 390 397 404 418 445];
-p = polyfit(t,S,1);
-plot(t,S,'o')
-hold on
-plot(t,polyval(p,t),'-')
-plot(13:14,polyval(p,13:14),'--')
-hold off
-xlabel('Period number')
-ylabel('Sales per quarter (millions)')
-title('Trend projection')
-```
-
-![Figure H.1 — Quarterly sales, trend line, dashed projection](media/trnd_projection_1.png)
-
-- **Curve fitting:** graphic (by eye) or statistical:
-  - constant rate of change (linear): $S_t = S_0 + b \cdot t$
-  - constant percentage rate (exponential): $S_t = S_0 (1+g)^t$
-
-### H.2 Least-Squares Regression
-- Regression line $\hat{Y} = a + bX$. Squared error $SqrError = \sum (Y_k - \hat{Y}_k)^2$.
-- Set $\partial/\partial a = 0$ and $\partial/\partial b = 0$ $\rightarrow$
-
-$$b = \frac{\sum (X_k - \bar{X})(Y_k - \bar{Y})}{\sum (X_k - \bar{X})^2} \qquad a = \bar{Y} - b\bar{X}$$
-
-- Shortcuts: $\sum (X_k - \bar{X})^2 = \sum X_k^2 - n\bar{X}^2$, $\sum (X_k - \bar{X})(Y_k - \bar{Y}) = \sum X_k Y_k - n\bar{X}\bar{Y}$
-- **Forecast error** and **forecast**:
-
-$$\varepsilon = \sqrt{\frac{SqrError}{n-1}} \qquad Y = \hat{Y} \pm \varepsilon$$
-
-### H.3 Worked Example: Johnson's Engine Plant
-
-- Forecast 2020 sales from 7 years of sales, assuming linear growth.
-
-| Year X | Sales Y ($M) | $X_k - \bar{X}$ | $Y_k - \bar{Y}$ | $(X_k - \bar{X})^2$ | product | $\hat{Y}_k$ | $(Y_k - \hat{Y}_k)^2$ |
+| Year (X) | Sales $M (Y) | Xk − X̄ | Yk − Ȳ | (Xk − X̄)² | (Xk − X̄)(Yk − Ȳ) | Y′ = a + bX | (Y − Y′)² |
 |---|---|---|---|---|---|---|---|
-| 2013 | 23 | -3 | -10.71 | 9 | 32.14 | 21.29 | 2.94 |
-| 2014 | 18 | -2 | -15.71 | 4 | 31.43 | 25.43 | 55.18 |
-| 2015 | 35 | -1 | 1.29 | 1 | -1.29 | 29.57 | 29.47 |
-| 2016 | 39 | 0 | 5.29 | 0 | 0.00 | 33.71 | 27.94 |
-| 2017 | 35 | 1 | 1.29 | 1 | 1.29 | 37.86 | 8.16 |
-| 2018 | 37 | 2 | 3.29 | 4 | 6.57 | 42.00 | 25 |
-| 2019 | 49 | 3 | 15.29 | 9 | 45.88 | 46.14 | 8.16 |
-| 2020 | forecast | | | | | 50.29 | |
-| Sum: 14,112 | 236 | 0 | 0 | 28 | 116 | | 156.86 |
-| Mean: 2016 | 33.71 | 0 | 0 | 4 | 16.57 | | |
+| 2013 | 23 | -3 | -10.7143 | 9 | 32.1429 | 21.2857 | 2.9388 |
+| 2014 | 18 | -2 | -15.7143 | 4 | 31.4286 | 25.4286 | 55.1837 |
+| 2015 | 35 | -1 | 1.2857 | 1 | -1.2857 | 29.5714 | 29.4694 |
+| 2016 | 39 | 0 | 5.2857 | 0 | 0 | 33.7143 | 27.9388 |
+| 2017 | 35 | 1 | 1.2857 | 1 | 1.2857 | 37.8571 | 8.1633 |
+| 2018 | 37 | 2 | 3.2857 | 4 | 6.5714 | 42 | 25 |
+| 2019 | 49 | 3 | 15.2857 | 9 | 45.8571 | 46.1429 | 8.1633 |
+| **2020 forecast** | | | | | | **50.2857** | |
+| **Sum** | 236 | 0 | 0 | 28 | 116 | | 156.8571 |
+| **Mean** | 33.7143 | | | | | | |
 
-- $b = 116/28 = 4.14$, $a = 33.71 - 4.14 \cdot 2016 = -8318$
-- $\hat{Y}_{2020} = -8318 + 4.14 \cdot 2020 = 50.29$
-- $\varepsilon = \sqrt{156.86/6} = 5.11$
-- **Forecast:** $Y_{2020} = 50.29 \pm 5.11$ ($M)
-```matlab
-x = 2013:2019;
-y = [23 18 35 39 35 37 49];
-n = numel(x);
-Xbar = mean(x)
-Ybar = mean(y)
-b = sum((x-Xbar).*(y-Ybar))/sum((x-Xbar).^2)
-a = Ybar - b*Xbar
+$\bar{X}$ = 2016, $\bar{Y}$ = 33.7143, **b** = ΣG / ΣF = 116 / 28 = 4.1429, **a** = Ȳ − b·X̄ = -8318.2857.
 
-Xbar =
+**Block 2 — 5 points, 2013 to 2017, forecast 2018:**
 
-        2016
+| Year (X) | Sales $M (Y) | Xk − X̄ | Yk − Ȳ | (Xk − X̄)² | (Xk − X̄)(Yk − Ȳ) | Y′ = a + bX | (Y − Y′)² | Y′ + Err |
+|---|---|---|---|---|---|---|---|---|
+| 2013 | 23 | -2 | -4.8 | 4 | 9.6 | 24 | 1 | 25.6355 |
+| 2014 | 27 | -1 | -0.8 | 1 | 0.8 | 25.9 | 1.21 | 27.5355 |
+| 2015 | 27 | 0 | -0.8 | 0 | 0 | 27.8 | 0.64 | 29.4355 |
+| 2016 | 32 | 1 | 4.2 | 1 | 4.2 | 29.7 | 5.29 | 31.3355 |
+| 2017 | 30 | 2 | 2.2 | 4 | 4.4 | 31.6 | 2.56 | 33.2355 |
+| **2018 forecast** | | | | | | **33.5** | | **35.1355** |
+| **Sum** | 139 | 0 | 0 | 10 | 19 | | 10.7 | |
 
+$\bar{X}$ = 2015, $\bar{Y}$ = 27.8, **b** = 19 / 10 = 1.9, **a** = -3800.7.
 
-Ybar =
-
-   33.7143
-
-
-b =
-
-    4.1429
-
-
-a =
-
-  -8.3183e+03
-```
-
-```matlab
-yhat = a + b*x
-SSE = sum((y - yhat).^2)
-err = sqrt(SSE/(n-1))
-y2020 = a + b*2020
-
-yhat =
-
-   21.2857   25.4286   29.5714   33.7143   37.8571   42.0000   46.1429
-
-
-SSE =
-
-  156.8571
-
-
-err =
-
-    5.1130
-
-
-y2020 =
-
-   50.2857
-```
-**Shortcut (linreg = first degree polyfit ):**
-
-```matlab
-p = polyfit(x,y,1)
-
-p =
-
-   1.0e+03 *
-
-    0.0041   -8.3183
-```
-
-**Plot with error band:**
-
-```matlab
-xx = 2013:2021;
-yline = a + b*xx;
-
-plot(x, y, 'd')
-hold on
-plot(xx, yline, 'r-')
-plot(xx, yline + err, 'g--')
-plot(xx, yline - err, 'g--')
-plot(2020, y2020, 'r^')
-hold off
-xlabel('Year')
-ylabel('Sales, $M')
-title('Sales Forecast')
-legend('Data', 'Regression line', '+/- error', '', 'Forecast 2020', 'Location', 'northwest')
-grid on
-```
-![Figure H.2 — Sales forecast: points, regression line (red), error band (green dashed), 2020 forecast (red triangle)](media/trnd_sales_forecast.png) 
- 
-### H.4 Stats by Hand and by Excel
-#### Key Terms
-
-regression line, least squares, forecast error, forecasted value
-
----
-
-### H.4 Stats by Hand and by Excel
-
-n = 7, n - 1 = 6.
-
-| # | X | Y | X-MeanX | (X-MeanX)^2 | Y-MeanY | (Y-MeanY)^2 | product |
-|---|---|---|---|---|---|---|---|
-| 1 | 30.8 | 60.4 | -0.386 | 0.149 | -8.87 | 78.702 | 3.42 |
-| 2 | 31.7 | 75.2 | 0.514 | 0.264 | 5.93 | 35.148 | 3.05 |
-| 3 | 30.1 | 60.0 | -1.086 | 1.179 | -9.27 | 85.959 | 10.07 |
-| 4 | 31.6 | 72.8 | 0.414 | 0.172 | 3.53 | 12.451 | 1.46 |
-| 5 | 30.3 | 61.2 | -0.886 | 0.784 | -8.07 | 65.148 | 7.15 |
-| 6 | 31.7 | 74.1 | 0.514 | 0.264 | 4.83 | 23.315 | 2.48 |
-| 7 | 32.1 | 81.2 | 0.914 | 0.836 | 11.93 | 142.291 | 10.91 |
-| Sum | 218.3 | 484.9 | 0 | 3.65 | 0 | 443.01 | 38.54 |
-
-- By hand: $\bar{X}$ = 31.186, $\bar{Y}$ = 69.3, $S_X = \sqrt{3.65/6} = 0.780$, $S_Y = \sqrt{443.01/6} = 8.59$, $S_{XY} = 38.54/6 = 6.42$, $r_{XY} = S_{XY}/(S_X S_Y) = 0.959$.
-- Excel (X in A5:A11, Y in B5:B11): `=COUNT(A5:A11)`, `=AVERAGE(A5:A11)`, `=STDEV.S(A5:A11)`, `=COVARIANCE.S(A5:A11,B5:B11)`, `=CORREL(A5:A11,B5:B11)` $\rightarrow$ 7, 31.2, 0.78, 6.42, 0.96.
-
-```matlab
-X = [30.8 31.7 30.1 31.6 30.3 31.7 32.1];
-Y = [60.4 75.2 60.0 72.8 61.2 74.1 81.2];
-mean(X)
-mean(Y)
-std(X)
-std(Y)
-C = cov(X,Y)
-R = corrcoef(X,Y)
-
-ans =
-
-   31.1857
-
-
-ans =
-
-   69.2714
-
-
-ans =
-
-    0.7798
-
-
-ans =
-
-    8.5928
-
-
-C =
-
-    0.6081    6.4229
-    6.4229   73.8357
-
-
-R =
-
-    1.0000    0.9585
-    0.9585    1.0000
-```
-
-### H.5 My Linear Regression Spreadsheet
-- Row 6 formulas, rows 6 to 12 = 2013 to 2019, `B16` = mean X, `C16` = mean Y: D `=B6-$B$16`, E `=C6-$C$16`, F `=D6^2`, G `=D6*E6`, b (I) `=$G$15/$F$15`, a (H) `=$C$16-($I$15*$B$16)`, $\hat{Y}$ (J) `=H6+I6*B6`, error (K) `=(C6-J6)^2`. Row 15 `=SUM`, row 16 `=AVERAGE`, row 13 = 2020 forecast.
-- **Block 2** (5 points): 2013 to 2017 sales 23, 27, 27, 32, 30 $\rightarrow$ b = 1.9, a = -3800.7, 2018 forecast = 33.5. Squared errors sum 10.7, divide by n-1 = 4 gives 2.675, root 1.6355. **Forecast:** $33.5 \pm 1.64$. Column L = `Y+Err` (upper band).
+Error: Σ(Y − Y′)² = 10.7, divided by n − 1 = 4 gives 2.675, square root = **1.6355**. Forecast for 2018: **33.5 ± 1.64**.
 
 ```matlab
 x = 2013:2017;
@@ -13294,7 +13931,6 @@ f2018 =
 - **Randomize:** assign to treatment/control at random $\rightarrow$ **randomized controlled experiment**. Random is not haphazard.
 
 
----
 ## HO — Trend Analysis and Forecasting — Exercises
 
 **Home Task 1 — Clothing Store Sales Forecast**
@@ -13423,7 +14059,22 @@ grid on
 
 </details>
 
----
+
+
+
+\newpage
+
+
+## Contents
+
+- [Pratap Chapter 1 — Introduction](#pratap-chapter-1--introduction)
+  - [Summary of functions used in this chapter](#summary-of-functions-used-in-this-chapter)
+  - [1.1 What MATLAB Is, Symbolic Math, Platforms](#11-what-matlab-is-symbolic-math-platforms)
+  - [1.2 Using This Book and the MATLAB Windows](#12-using-this-book-and-the-matlab-windows)
+  - [1.3 Help, Input-Output, Output Formats](#13-help-input-output-output-formats)
+  - [1.4 File Types and Platform Dependence](#14-file-types-and-platform-dependence)
+  - [1.5 General Commands to Remember](#15-general-commands-to-remember)
+  - [1.6 Visit This Again: Common Beginner Problems](#16-visit-this-again-common-beginner-problems)
 
 ## Pratap Chapter 1 — Introduction
 > **Source:** Rudra Pratap, *Getting Started with MATLAB*, Ch. 1
@@ -13544,7 +14195,92 @@ grid on
 
 
 
----
+
+
+
+\newpage
+
+
+## Contents
+
+- [Pratap Chapter 2 — Tutorial Lessons](#pratap-chapter-2--tutorial-lessons)
+  - [Objectives](#objectives)
+  - [Summary of functions used in this chapter](#summary-of-functions-used-in-this-chapter)
+  - [2.1 Lesson 1: A Minimum MATLAB Session](#21-lesson-1-a-minimum-matlab-session)
+  - [2.2 Lesson 2: Arrays of Numbers](#22-lesson-2-arrays-of-numbers)
+  - [2.3 Lesson 3: Simple Plots](#23-lesson-3-simple-plots)
+  - [2.4 Lesson 4: Script Files](#24-lesson-4-script-files)
+  - [2.5 Lesson 5: Function Files](#25-lesson-5-function-files)
+  - [2.6 Lesson 6: Arrays and Matrices](#26-lesson-6-arrays-and-matrices)
+  - [2.7 Lesson 7: Anonymous Functions](#27-lesson-7-anonymous-functions)
+  - [2.8 Lesson 8: Symbolic Computation](#28-lesson-8-symbolic-computation)
+  - [2.9 Lesson 9: Importing and Exporting Data](#29-lesson-9-importing-and-exporting-data)
+  - [2.10 Lesson 10: Files and Directories](#210-lesson-10-files-and-directories)
+  - [2.11 Lesson 11: Publishing Reports](#211-lesson-11-publishing-reports)
+- [Pratap Chapter 2 — Exercises](#pratap-chapter-2--exercises)
+  - [Tutorial 1 Exercises: A Minimum MATLAB Session](#tutorial-1-exercises-a-minimum-matlab-session)
+  - [Tutorial 2 Exercises: Arrays of Numbers](#tutorial-2-exercises-arrays-of-numbers)
+  - [Tutorial 3 Exercises: Simple Plots](#tutorial-3-exercises-simple-plots)
+  - [Tutorial 4 Exercises: Script Files](#tutorial-4-exercises-script-files)
+  - [Tutorial 5 Exercises: Function Files](#tutorial-5-exercises-function-files)
+
+## Grading Rubric - Pratap Chapter 2 Tutorials
+
+**Pratap  Tutorial 1**
+
+| Item | Pts | Pratap Book | Notebook link |
+|---|---|---|---|
+| 1. compare; sqrt; pi | 5 |  | [Exercise 1.1](#ex-1-1) |
+| 2. Exponents & Log (a,b,c) | 5 |  | [Exercise 1.2](#ex-1-2) |
+| 3. Trig (a, b, c) | 5 |  | [Exercise 1.3](#ex-1-3) |
+| 4. Complex No. (a,b,c) | 5 |  | [Exercise 1.4](#ex-1-4) |
+
+**Pratap  Tutorial 2** - pg 25
+
+| Item | Pts | Pratap Book | Notebook link |
+|---|---|---|---|
+| 1. Equation of Line | 5 |  | [Exercise 2.1](#ex-2-1) |
+| 2. Vectors (a,b,c) | 5 |  | [Exercise 2.2](#ex-2-2) |
+| 3. Points on Circle | 5 |  | [Exercise 2.3](#ex-2-3) |
+| 4. Geometric Series | 5 |  | [Exercise 2.4](#ex-2-4) |
+| 5. Matrices & Vectors | 5 |  | [Exercise 2.5](#ex-2-5) |
+
+**Pratap Tutorial 3** - pg 29
+
+| Item | Pts | Pratap Book | Notebook link |
+|---|---|---|---|
+| 1. Simple Sin Plot | 5 |  | [Exercise 3.1](#ex-3-1) |
+| 2. Line Styles | 5 |  | [Exercise 3.2](#ex-3-2) |
+| 3. Decay Sin Plot | 5 |  | [Exercise 3.3](#ex-3-3) |
+| 4 Space Curve | 5 |  | [Exercise 3.4](#ex-3-4) |
+| 5. On-line Help | 5 |  | [Exercise 3.5](#ex-3-5) |
+| 6. Log scale Plots | 5 |  | [Exercise 3.6](#ex-3-6) |
+| 7. Overlay Plots | 5 |  | [Exercise 3.7](#ex-3-7) |
+| 8. 9. Own Plots | 5 |  | [Exercises 3.8](#ex-3-8), [3.9](#ex-3-9) |
+
+**Pratap Tutorial 4** - pg 33
+
+| Item | Pts | Pratap Book | Notebook link |
+|---|---|---|---|
+| 1. Center of Circle | 5 |  | [Exercise 4.1](#ex-4-1) |
+| 2. Change radius of Circle | 5 |  | [Exercise 4.2](#ex-4-2) |
+| 3. Variables in workspace | 5 |  | [Exercise 4.3](#ex-4-3) |
+| 4. Contents of file "type" | 5 |  | [Exercise 4.4](#ex-4-4) |
+| 5. H1 line | 5 |  | [Exercise 4.5](#ex-4-5) |
+| 6. Just for Fun script file | 5 |  | [Exercise 4.6](#ex-4-6) |
+| Bearing.mat CANVAS | 5 |  | [2.4 Lesson 4: Script Files](#24-lesson-4-script-files) |
+| Your Own Project | 5 |  | [2.4 Lesson 4: Script Files](#24-lesson-4-script-files) |
+
+**Pratap Tutorial 5** - end of Ch2
+
+| Item | Pts | Pratap Book | Notebook link |
+|---|---|---|---|
+| 1. On-line help | 5 | prob pg 37 | [Exercise 5.1](#ex-5-1) |
+| 2. Convert temperature | 5 | ans pg 38 | [Exercise 5.2](#ex-5-2) |
+| 3.Calculate Factorials | 5 |  | [Exercise 5.3](#ex-5-3) |
+| 4. Cross-Product | 5 |  | [Exercise 5.4](#ex-5-4) |
+| 5.Sum Geo series | 5 |  | [Exercise 5.5](#ex-5-5) |
+| 6. Interest Calculation | 5 |  | [Exercise 5.6](#ex-5-6) |
 
 ## Pratap Chapter 2 — Tutorial Lessons
 
@@ -13733,6 +14469,9 @@ plot(x,y);                      % plot the circle
 axis('equal');                  % set equal scale on axes
 title('Circle of unit radius')  % put a title
 ```
+
+![Section 2.4 — circle script output (MATLAB output)](media/pratap_ch02_2_4_fig1.png)
+
 
 ```matlab
 help circle
@@ -13930,6 +14669,9 @@ fplot(g(a),[-2 2])
 Not enough input arguments.
 ```
 
+![Section 2.7 — fplot of an anonymous function (MATLAB output)](media/pratap_ch02_2_7_fig1.png)
+
+
 ```matlab
 g = @(x) a(4)*x.^3 + a(3)*x.^2 + a(2)*x + a(1);
 fplot(g,[-2 2])
@@ -14054,6 +14796,9 @@ ans =
      1   201
 ```
 
+![Section 2.9 — plot of imported data (MATLAB output)](media/pratap_ch02_2_9_fig1.png)
+
+
 - `save xydata x y f` writes a binary Mat-file `xydata.mat`. `load xydata` reads all variables back, `load xydata x y` only those. Or select the file in the Current Directory pane and double-click a variable in the data browser to load it.
 - `f = char('...')` stores the formula as text.
 
@@ -14114,6 +14859,9 @@ r = exp(-theta/10);              % compute r
 polar(theta,r)
 ```
 
+![Section 2.11 — polar plot (MATLAB output)](media/pratap_ch02_2_11_fig1.png)
+
+
 - Save as `spiralplot.m` in the current directory.
 
 ```matlab
@@ -14124,8 +14872,6 @@ cd html; open spiralplot.html
 - `publish` to HTML, then open the file. Gives a colorful HTML page with the code and the spiral. Also `publish` to Word (on a PC, see on-line help).
 - From the Editor: **File > Publish**, or the publish icon next to the printer icon.
 - Cell buttons in the editor toolbar: show cell titles, insert cell divider, cell execution buttons.
-
----
 
 ## Pratap Chapter 2 — Exercises
 ### Tutorial 1 Exercises: A Minimum MATLAB Session
@@ -14498,6 +15244,9 @@ xlabel('x'), ylabel('sin(x)')
 title('Plot created by Alexandra Yakovleva')
 ```
 
+![Exercise 3.1 — simple sine plot (MATLAB output)](media/pratap_ch02_Exercise3_1_fig1.png)
+
+
 - Plot: one full sine period, from 0 up to 1, down to -1, back to 0.
 
 </details>
@@ -14507,6 +15256,12 @@ title('Plot created by Alexandra Yakovleva')
 <details><summary>Solution</summary>
 
 ```matlab
+
+![Exercise 3.2 — line and markers (MATLAB output)](media/pratap_ch02_Exercise3_2_fig2.png)
+
+
+![Exercise 3.2 — markers only (MATLAB output)](media/pratap_ch02_Exercise3_2_fig1.png)
+
 x = linspace(0,2*pi,100);
 y = sin(x);
 plot(x,y,'o')
@@ -14534,6 +15289,13 @@ for N = [10 50 100]
 end
 ```
 
+![Exercise 3.3 — N = 10 points (MATLAB output)](media/pratap_ch02_Exercise3_3_fig1.png)
+
+![Exercise 3.3 — N = 50 points (MATLAB output)](media/pratap_ch02_Exercise3_3_fig2.png)
+
+![Exercise 3.3 — N = 100 points (MATLAB output)](media/pratap_ch02_Exercise3_3_fig3.png)
+
+
 - Plot: three damped waves. 10 points look jagged and miss the peaks, 50 and 100 look smooth and almost identical.
 
 </details>
@@ -14543,6 +15305,9 @@ end
 <details><summary>Solution</summary>
 
 ```matlab
+
+![Exercise 3.4 — space curve (MATLAB output)](media/pratap_ch02_Exercise3_4_fig1.png)
+
 t = linspace(0,20,100);
 plot3(sin(t),cos(t),t)
 grid on
@@ -14571,6 +15336,13 @@ help plot
 <details><summary>Solution</summary>
 
 ```matlab
+
+![Exercise 3.6 — semilogx (MATLAB output)](media/pratap_ch02_Exercise3_6_fig1.png)
+
+![Exercise 3.6 — semilogy (MATLAB output)](media/pratap_ch02_Exercise3_6_fig2.png)
+
+![Exercise 3.6 — loglog (MATLAB output)](media/pratap_ch02_Exercise3_6_fig3.png)
+
 x = 0:10:1000;
 y = x.^3;
 semilogx(x,y)
@@ -14588,6 +15360,9 @@ figure, loglog(x,y)
 <details><summary>Solution</summary>
 
 ```matlab
+
+![Exercise 3.7 — overlay with legend names (MATLAB output)](media/pratap_ch02_Exercise3_7_fig1.png)
+
 x = linspace(0,pi,100);
 y = cos(x);
 z = 1 - x.^2/2 + x.^4/24;
@@ -14601,6 +15376,9 @@ hold on
 plot(x,z,'--')
 hold off
 ```
+
+![Exercise 3.7 — overlay with default legend (MATLAB output)](media/pratap_ch02_Exercise3_7_fig2.png)
+
 
 - Plot: $z$ is the Taylor polynomial of $\cos x$. The curves coincide near 0 and drift apart toward $\pi$ ($\cos\pi = -1$, $z(\pi) = 0.1239$).
 - Legend can be dragged with the mouse (page 147).
@@ -14620,6 +15398,9 @@ subplot(2,2,3), stem(x,h), title('stem')
 subplot(2,2,4), pie(h), title('pie')
 ```
 
+![Exercise 3.8 — bar, stairs, stem and pie (MATLAB output)](media/pratap_ch02_Exercise3_8_fig1.png)
+
+
 - Plot: four panels, same data shown as bars, steps, stems, pie slices.
 
 </details>
@@ -14636,6 +15417,9 @@ tt = linspace(1,numel(px),400);
 plot(spline(t,px,tt), spline(t,py,tt))
 axis equal
 ```
+
+![Exercise 3.9 — spline outline (MATLAB output)](media/pratap_ch02_Exercise3_9_fig1.png)
+
 
 - Optional (just kidding). `ginput` collects the clicked control points, `spline` interpolates a smooth curve through them (cubic spline for each coordinate against the point index).
 
@@ -15020,6 +15804,22 @@ ans =
 
 </details>
 
+
+
+\newpage
+
+
+## Contents
+
+- [HO — Week 10](#ho--week-10)
+
+## Grading Rubric - Handout (100 pts)
+
+| Handout | Pts | Source | Notebook link |
+|---|---|---|---|
+| Great Bike Race HO | 100 | Canvas HO | [HO — Week 10 (Great Bike Race)](#ho--week-10) |
+| B737 Max 8 HO | 100 | Canvas HO | [HO — Week 10](#ho--week-10) |
+
 ## HO — Week 10
 
 **B737 Intercept**
@@ -15113,6 +15913,56 @@ grid on
   Kim passes Elizabeth at t = 140/11 = 12.73 s, d = 9.64 m.
   
 </details>
+
+
+
+\newpage
+
+
+## Contents
+
+- [Pratap Chapter 3 — Interactive Computation](#pratap-chapter-3--interactive-computation)
+  - [Summary of functions used in this chapter](#summary-of-functions-used-in-this-chapter)
+  - [3.1 Matrices and Vectors](#31-matrices-and-vectors)
+  - [3.2 Matrix and Array Operations](#32-matrix-and-array-operations)
+  - [3.3 Using Built-in Functions and On-line Help](#33-using-built-in-functions-and-on-line-help)
+  - [3.4 Saving and Loading Data](#34-saving-and-loading-data)
+  - [3.5 Plotting simple graphs](#35-plotting-simple-graphs)
+- [Pratap Chapter 3 — Exercises](#pratap-chapter-3--exercises)
+
+## Grading Rubric - Pratap Chapter 3
+
+**Ch. 3 Matrix Input** - Matrix  manipulation - p41 (65)
+
+| Item | Pts | Pratap Book | Notebook link |
+|---|---|---|---|
+| 3.1.1 Input & Continuation | 5 | p45 Fig 3.1 | [3.1.1 Input](#311-input) |
+| 3.1.2 Indexing/Subscript | 5 | p.44 | [3.1.2 Indexing](#312-indexing) |
+| 3.1.2 Dimension | 5 | p46 (66) | [3.1.2 Indexing](#312-indexing) |
+| 3.1.3 Matrix manipulation | 5 | p47 | [3.1.3 Manipulation](#313-manipulation) |
+| Transpose - Initiialization | 5 | p.48 (69) | [3.1.3 Manipulation](#313-manipulation) |
+| Appending - Deleting | 5 | p.49 (70) | [3.1.3 Manipulation](#313-manipulation) |
+| Utility - Special | 5 | p.50 | [Utility matrices](#utility-matrices) |
+| Utility Matrix example | 5 | p.51 Fig 3.2 | [Utility matrices](#utility-matrices) |
+| 3.1.4 Creating Vecors | 5 | p52 (72) | [3.1.4 Creating Vectors](#314-creating-vectors) |
+| 3.2.1 Matrix  & Array Op | 5 | p53 (73) | [3.2.1 Arithmetic operations](#321-arithmetic-operations) |
+| 3.2.2 Relational Ops | 5 | p54 (74) | [3.2.2 Relational operations](#322-relational-operations) |
+| `Matrix transpose, .*  .^` | 5 | p55 Fig 3.3 | [3.2.1 Arithmetic operations](#321-arithmetic-operations) |
+| 3.2.3 Logical Ops | 5 | p56  (74) | [3.2.3 Logical operations](#323-logical-operations) |
+| 3.2.4 Trig Functions | 5 | p57 (75) | [3.2.4 Elementary math functions](#324-elementary-math-functions) |
+| exponent & complex func | 5 | p58 (76) | [3.2.4 Elementary math functions](#324-elementary-math-functions) |
+| round off functions | 5 | p59 (77) | [3.2.4 Elementary math functions](#324-elementary-math-functions) |
+| 3.2.5 Matrix functions | 5 | p59 (77) | [3.2.5 Matrix functions](#325-matrix-functions) |
+| 3.2.6 Character strings | 5 | p59 (77) | [3.2.6 Character strings](#326-character-strings) |
+| Matrix function vs Array | 5 | p60 Fig 3.4 | [3.2.5 Matrix functions](#325-matrix-functions) |
+| Manipulating char strings | 5 | p61 (79) | [3.2.6 Character strings](#326-character-strings) |
+| 3.3.2 Eval function | 5 | p.62-63(80) | [3.3 Using Built-in Functions and On-line Help](#33-using-built-in-functions-and-on-line-help) |
+| 3.3 Functions and Help | 5 | p64 | [3.3 Using Built-in Functions and On-line Help](#33-using-built-in-functions-and-on-line-help) |
+| determinant help,  eig | 5 | p66-69 | [3.3 Using Built-in Functions and On-line Help](#33-using-built-in-functions-and-on-line-help) |
+| 3.4 Saving Loading Data | 5 |  | [3.4 Saving and Loading Data](#34-saving-and-loading-data) |
+| 3.4.1 Loading mat files | 5 |  | [3.4 Saving and Loading Data](#34-saving-and-loading-data) |
+| 3.4.2 Recording w/diary | 5 | p70 | [3.4 Saving and Loading Data](#34-saving-and-loading-data) |
+| 3.5 Plotting | 5 | p71-73 | [3.5 Plotting simple graphs](#35-plotting-simple-graphs) |
 
 ## Pratap Chapter 3 — Interactive Computation
 
@@ -15363,6 +16213,11 @@ eig(A)
 - `print resp_amp.eps -deps` saves the current plot as an encapsulated PostScript file.
 
 ```matlab
+
+![Section 3.5 — fplot (MATLAB output)](media/pratap_ch03_3_5_fig1.png)
+
+![Section 3.5 — ezplot (MATLAB output)](media/pratap_ch03_3_5_fig2.png)
+
 x = 0:0.2:20;
 y = exp(0.1*x).*sin(x);
 plot(x,y)
@@ -15377,8 +16232,6 @@ ezplot('exp(-.1*x).*cos(x)',0,20)
 ```
 
 - Fig. 3.9, 3.10, 3.11 (pages 72 and 73): plot, `fplot`, `ezplot` of the decaying sine.
-
----
 
 ## Pratap Chapter 3 — Exercises
 
@@ -15703,3 +16556,1941 @@ b = A(A >= 30 & A <= 50);
 </details>
 
 
+
+\newpage
+
+
+## Contents
+
+- [Pratap Chapter 4 — Programming in MATLAB: Scripts and Functions](#pratap-chapter-4--programming-in-matlab-scripts-and-functions)
+  - [Summary of functions used in this chapter](#summary-of-functions-used-in-this-chapter)
+  - [4.1 Script Files](#41-script-files)
+  - [4.2 Function Files](#42-function-files)
+  - [4.3 Language-Specific Features](#43-language-specific-features)
+  - [4.4 Advanced Data Objects](#44-advanced-data-objects)
+
+## Grading Rubric - Pratap Chapter 4
+
+| Item | Pts | Pratap Book | Notebook link |
+|---|---|---|---|
+| Pratap Ch. 4 | 5 |  | [Pratap Chapter 4 — Programming in MATLAB: Scripts and Functions](#pratap-chapter-4--programming-in-matlab-scripts-and-functions) |
+
+## Pratap Chapter 4 — Programming in MATLAB: Scripts and Functions
+
+> **Source:** Rudra Pratap, *Getting Started with MATLAB*, Ch. 4 (from p. 77)
+
+### Summary of functions used in this chapter
+
+| Function / keyword | What it does | Example |
+|---|---|---|
+| `function` | first word of a function file | `function [det_A,x] = solvexf(r)` |
+| `exist('name')` | 0 if nothing named `name` exists | `exist('solvex')` |
+| `nargin`, `nargout` | number of input and output arguments of a call | `if nargin ~= 2` |
+| `feval`, `fzero`, `ode23`, `ode45` | call or pass a function by name | `fzero('fr3',5)` |
+| `pcode`, `profile` | save parsed function, time each line | `profile on` |
+| `global` | share variables between script and functions | `global k_value c_value` |
+| `for`, `while`, `if`, `elseif`, `else`, `switch`, `case`, `otherwise`, `end` | control flow | `for m = 1:100` |
+| `break`, `return`, `error` | leave loop, leave function, abort with message | `error('Sorry, need two input vectors')` |
+| `input`, `keyboard`, `menu`, `pause` | interactive input | `n = input('Largest size ')` |
+| `fopen`, `fprintf`, `fclose`, `fscanf` | write and read files | `fid = fopen('Temperature.table','w')` |
+| `zeros(4,4,3)`, `rand(2,4,5,6)` | multidimensional arrays | `A(4,4,2) = 6` |
+| `struct`, `fieldnames`, `isfield`, `rmfield` | structures | `FallSem(2).course = 'phy200'` |
+| `cell`, `C{i,j}`, `cellplot` | cell arrays | `C{1,2} = char('john','raj')` |
+
+### 4.1 Script Files
+
+- M-file = ordinary text file ending in `.m`. Two types: script files and function files.
+- Script = commands saved in a file. Run by typing the file name (no `.m`). Same as typing the commands one by one.
+- Script works on the workspace: it sees existing variables and leaves all its variables behind.
+- Use a script to repeat a set of commands. If you only want a few outputs from a big computation, use a function instead.
+
+```matlab
+% solvex.m - script file. Solves A x = b and finds det(A)
+A = [5 2*r r; 3 6 2*r-1; 2 r-1 3*r];   % create matrix A
+b = [2; 3; 5];                          % create vector b
+det_A = det(A)                          % find the determinant
+x = A\b                                 % find x
+```
+
+```matlab
+r = 1;
+solvex
+
+det_A =
+
+    64
+
+
+x =
+
+   -0.0312
+    0.2344
+    1.6875
+```
+
+- `r` is set outside the script and `solvex` picks it up. `A` and `b` stay in the workspace after the run.
+- Outputs from the book listing.
+
+#### Cautions
+
+- Never name a script like a variable it computes. MATLAB looks for variables first: after `xdot.m` creates `xdot`, running `xdot` again just shows the old variable.
+- Name starts with a letter, then letters, digits, underscore. No other periods. Only the first 19 characters count. `project_23C.m` is fine, `project.23C.m` is not.
+- Avoid names of built-in functions. Check first with `exist('name')`, zero means the name is free.
+- Variables left in the workspace can clash: `clear` them.
+
+### 4.2 Function Files
+
+- Function file = M-file whose variables are local. Without the definition line it is only a script.
+- Definition line: `function [output variables] = function_name(input variables)`. `function_name` must equal the file name.
+- Write `function` in lowercase (`Function` is a common mistake).
+
+| Definition line | File name |
+|---|---|
+| `function [rho,H,F] = motion(x,y,t)` | `motion.m` |
+| `function [theta] = angleTH(x,y)` | `angleTH.m` |
+| `function theta = THETA(x,y,z)` | `THETA.m` |
+| `function [] = circle(r)` | `circle.m` |
+| `function circle(r)` | `circle.m` |
+
+- Single output needs no brackets. Several outputs need `[ ]`. No output: brackets and `=` can go.
+- First comment line after the definition line is the H1 line, the one `lookfor` searches. A blank before the `%` disqualifies it. All comment lines directly after the definition line show up with `help`.
+- Input names are local, so a call can use other names or values.
+- Function name can be passed as input, as a character string in single quotes.
+
+#### 4.2.1 Executing a function
+
+```matlab
+[r,angmom,force] = motion(xt,yt,time);   % full call
+[r,h,f] = motion(rx,ry,[0:100]);         % value given in the call
+[r,h,f] = motion(2,3.5,0.001);
+[radius,h] = motion(rx,ry);              % partial input list, partial output list
+motion(xt,yt,time);                      % no output asked
+```
+
+- Partial input list: the function must give the missing inputs a default. Use `nargin` (number of inputs) and `nargout`. See `type fplot.m`.
+- Without semicolon and without output list, the first output shows as `ans`.
+
+```matlab
+function [det_A, x] = solvexf(r)
+% SOLVEXF solves a 3x3 matrix equation with parameter r
+% This is the function file solvexf.m
+% To call this function, type:  [det_A,x] = solvexf(r);
+% r is the input and det_A and x are output.
+A = [5 2*r r; 3 6 2*r-1; 2 r-1 3*r];   % create matrix A
+b = [2; 3; 5];                          % create vector b
+det_A = det(A);                         % find the determinant
+x = A\b;                                % find x
+```
+
+```matlab
+[detA, y] = solvexf(1);
+detA
+y
+
+detA =
+
+    64
+
+
+y =
+
+   -0.0312
+    0.2344
+    1.6875
+```
+
+- After the call only the output variables are left in the workspace. Better control than a script.
+- Error check inside the function: `if isempty(A), disp('Matrix A is empty'); else x = A\b; end`.
+
+#### 4.2.2 More on functions
+
+- Function inside another function: just call it, built-in or user-written.
+- Function name in the input list must be a string: `fzero('fr3',5)` where `fr3.m` holds f(r) = r^3 - 32.5 r^2 + (r - 22) r + 100 and 5 is the initial guess.
+- Inside the calling function, evaluate it with `feval(fun,x)`. Needed when the name is a variable, for example in `ode23` and `ode45`. `feval(fun,x,y)` equals `eval([fun,'(x,y)'])`.
+- Several functions in one file: only the first is visible from outside. The others are subfunctions, usable only inside that file.
+- `pcode projectile` saves parsed `projectile.p`. Hides your code from others. Little speed gain.
+- Profiler: `profile on`, run the function, `profile report`, `profile off`. Only for M-file functions, not scripts or built-ins.
+
+#### Writing good functions
+
+- Pseudo-code first: plain English, then translate.
+- Readable: sensible names, comments, include the call syntax in the help lines.
+- Modular: small functions, one job each.
+- Robust: check inputs, stop with helpful `error` messages.
+- Expandable: no hard-coded numbers, write scalar code so vectors work later.
+
+### 4.3 Language-Specific Features
+
+#### 4.3.1 Comments and on-line help
+
+- First comment lines (before any executable line) are the on-line help of a script or function. Copy the definition line into the comments to show the call syntax. `lookfor` searches the H1 line.
+
+#### 4.3.2 Continuation
+
+- `...` at the end of a line continues the command. Not allowed inside a quoted string: break the string into pieces and join them with `[ ]`.
+
+```matlab
+A = [1.33 3; 5 10 -2 -20; 35 ...
+     1 2 3];
+x = sin(linspace(1,6*pi,100)) .* cos(linspace(1,6*pi,100)) + ...
+    sin(linspace(1,6*pi,100));
+plot(tube_length,fluid_pressure,':',tube_length,...
+     theoretical_pressure,'-')
+```
+
+![Section 4.3.2 — spy plot (nz = 300) (MATLAB output)](media/pratap_ch04_4_3_2_fig1.png)
+
+![Section 4.3.2 — spy plot (nz = 250) (MATLAB output)](media/pratap_ch04_4_3_2_fig2.png)
+
+
+#### 4.3.3 Global variables
+
+- `global x y z` before any executable line, in every script and function that needs them. Use long names to avoid clashes.
+- Example: solve xdot = k x + c sin t, x(0) = 1 for several k and c.
+
+```matlab
+% scriptfile to solve a 1st-order ODE
+global k_value c_value
+k_value = 5; c_value = 2;
+t0 = 0; tf = 20; x0 = 1.0;
+[t,x] = ode23('ode1',[t0 tf],x0);
+```
+
+```matlab
+function xdot = ode1(t,x)
+% ODE1 - computes the derivative xdot at given t and x
+% Call syntax: xdot = ode1(t,x);
+global k_value c_value
+xdot = k_value*x + c_value*sin(t);
+```
+
+- Change the values in the script and `ode1` sees the new ones.
+
+#### 4.3.4 Loops, branches, and control flow
+
+- `for` repeats a fixed number of times. Counter can step: `for i = m:k:n`. Loops can be nested. Every `for` ends with `end`.
+- `while` repeats until its condition fails.
+- `if`, `elseif`, `else`, `end`. Nested ifs need matching `end`.
+- `switch flag`, `case value1 ... case value2 ... otherwise ... end`. The flag can be a number or a string.
+- `break` ends the innermost `for` or `while`. `return` goes back to the calling function. `error('message')` aborts and shows the message.
+
+```matlab
+for n = 100:-2:0, k = 1/(exp(n)); end
+
+% all powers of 2 below 10000
+p = 1;
+while p < 10000
+    disp(p)
+    p = 2*p;
+end
+
+i = 3; j = 20;
+if i > 5
+    disp('big i')
+elseif (i > 1) & (j == 20)
+    disp('middle')
+else
+    disp('small')
+end
+
+color = 'red';
+switch color
+    case 'red'
+        disp('stop')
+    case 'green'
+        disp('go')
+    otherwise
+        error('invalid choice of color')
+end
+```
+
+```matlab
+function c = crossprod(a,b)
+% crossprod(a,b) calculates the cross product axb.
+if nargin ~= 2                       % if not two input arguments
+    error('Sorry, need two input vectors')
+end
+if length(a) == 2                    % begin calculations
+    a = [a 0]; b = [b 0];
+end
+c = [a(2)*b(3)-a(3)*b(2), a(3)*b(1)-a(1)*b(3), a(1)*b(2)-a(2)*b(1)];
+```
+
+#### 4.3.5 Interactive input
+
+- `n = input('Largest square matrix size ')` waits for a number. `more = input('More? (Y/N) ','s')` stores the typed text as a string.
+- `keyboard` gives control back to the keyboard in the middle of a script. Prompt changes to `K>>`. Type `return` to continue. Handy for debugging.
+- `menu('Circle Plot','Cartesian','Polar')` shows a menu and returns the number of the chosen option.
+- `pause` waits for a key, `pause(n)` waits n seconds.
+
+```matlab
+% Plotting a circle
+r = input('Enter the desired radius ');
+theta = linspace(0,2*pi,100);
+rr = r*ones(size(theta));
+coord = menu('Circle Plot','Cartesian','Polar');
+if coord == 1
+    plot(rr.*cos(theta),rr.*sin(theta))
+else
+    polar(theta,rr)
+end
+```
+
+#### 4.3.6 Recursion
+
+- A function can call itself, so recursive algorithms can be written directly.
+
+```matlab
+function f = fact(n)
+% FACT - n! by recursion
+if n <= 1
+    f = 1;
+else
+    f = n*fact(n-1);
+end
+```
+
+#### 4.3.7 Input/output
+
+- `fopen` opens or creates a file, `fclose` closes it, `fprintf` writes formatted text, `fscanf` reads formatted data, plus `fread`, `fwrite`, `sscanf`, `sprintf`, `fgetl`, `fgets`, `frewind`, `fseek`, `ftell`, `ferror`. Usually only `fopen`, `fprintf`, `fclose` are needed.
+- `'w'` is write mode. `\n` new line, `%4i` integer in width 4, `%8.2f` fixed point, width 8, 2 decimals.
+- Data matrix is read column by column, so a 2-row `t` is written as two columns.
+
+```matlab
+% TEMTABLE - generates and writes a temperature table
+F = -40:5:100;                                % take Fahrenheit values
+C = (F-32)*5/9;                               % compute corresponding C
+t = [F; C];                                   % matrix with 2 rows
+fid = fopen('Temperature.table','w');
+fprintf(fid,'    Temperature Table\n');
+fprintf(fid,' Fahrenheit   Celsius\n');
+fprintf(fid,'    %4i      %8.2f\n',t);
+fclose(fid);
+```
+
+```matlab
+type Temperature.table
+
+    Temperature Table
+ Fahrenheit   Celsius
+      -40        -40.00
+      -35        -37.22
+      -30        -34.44
+      -25        -31.67
+```
+
+- First rows only (the file has 29 rows, F from -40 to 100).
+
+### 4.4 Advanced Data Objects
+
+#### 4.4.1 Multidimensional matrices
+
+- `zeros`, `ones`, `rand`, `randn` take n sizes. `A = zeros(4,4,3)` is three 4 by 4 pages. `B = rand(2,4,5,6)`.
+- Index one more subscript per extra dimension: `A(4,4,2) = 6` changes row 4, column 4 of page 2. `C(1,1,:,:,:,:)` takes the first element of every page, notebook, and so on.
+- Linear algebra functions (and `*`) work only on 2-D matrices. Element-by-element operations and `5*A`, `sin(A)`, `A+B` (same size) work on any dimension.
+
+```matlab
+A = zeros(4,4,3);
+A(4,4,2) = 6;
+A(:,:,2)
+
+ans =
+
+     0     0     0     0
+     0     0     0     0
+     0     0     0     0
+     0     0     0     6
+```
+
+#### 4.4.2 Structures
+
+- Structure = data with named fields. Different fields can hold different types. Fields are named with a dot.
+- Structure array: add an index. Each element must have the same fields, sizes can differ.
+- `struct('field1',value1,'field2',value2,...)` is the other way to build one.
+- Cannot do `a = FallSem(:).score` (invalid). Use a loop: `for k = 1:3, all_scores(k,:) = FallSem(k).score; end`.
+- Helpers: `fieldnames`, `setfield`, `getfield`, `rmfield`, `isfield`.
+
+```matlab
+FallSem(1).course = 'cs101';
+FallSem(1).prof = 'Turing';
+FallSem(1).score = [80 75 95];
+FallSem(2).course = 'phy200';  FallSem(3).course = 'math211';
+FallSem(2).prof = 'Fiegenbaum'; FallSem(3).prof = 'Ramanujan';
+FallSem(2).score = [72 75 78];  FallSem(3).score = [85 35 66];
+FallSem
+FallSem(3).score(1)
+for k = 1:3, all_scores(k,:) = FallSem(k).score; end
+all_scores
+
+FallSem = 
+
+1x3 struct array with fields:
+
+    course
+    prof
+    score
+
+
+ans =
+
+    85
+
+
+all_scores =
+
+    80    75    95
+    72    75    78
+    85    35    66
+```
+
+- Fig. 4.1: screen listing of a tutorial lesson on structures.
+- Same data as one structure with field arrays: `FallSem.course = char('cs101','phy200','math211')`. `score` is then a 3 by 3 matrix, `course` a 3 by 7 character array.
+
+#### 4.4.3 Cell arrays
+
+- Cell = container that holds any data (numbers, strings, structures, other cells). Array of cells = cell array.
+- `C(i,j)` is the container (shows type and size). `C{i,j}` is the content. Curly braces are to cells what square brackets are to arrays.
+- `cell(2,2)` makes empty cells. `cellplot(C)` draws the cell schematically.
+
+```matlab
+C = cell(2,2);
+C{1,1} = rand(3);
+C{1,2} = char('john','raj');
+C{2,1} = FallSem;
+C{2,2} = cell(3,3);
+C2 = {rand(3) char('john','raj'); FallSem cell(3,3)};
+C{1,1}
+class(C{2,1})
+cellplot(C)
+```
+
+- Fig. 4.2 and 4.3: screen listing and `cellplot` picture.
+
+
+
+\newpage
+
+
+## Contents
+
+- [HO — Pratap Grey Scans (Ch. 2 and 3 Book Pages)](#ho--pratap-grey-scans-ch-2-and-3-book-pages)
+  - [Page 18 — Fig. 2.1](#page-18--fig-21)
+  - [Page 22 — Fig. 2.2](#page-22--fig-22)
+  - [Page 26 — Fig. 2.3](#page-26--fig-23)
+  - [Page 40 — Fig. 2.6](#page-40--fig-26)
+  - [Page 41 — Fig. 2.7](#page-41--fig-27)
+  - [Page 44 — Fig. 2.8](#page-44--fig-28)
+  - [Page 45 — Fig. 2.9](#page-45--fig-29)
+  - [Page 48 — Fig. 2.10](#page-48--fig-210)
+  - [Page 49 — Fig. 2.11](#page-49--fig-211)
+  - [Page 52 — Fig. 2.12](#page-52--fig-212)
+  - [Page 53 — Fig. 2.13](#page-53--fig-213)
+  - [Page 56 — Fig. 2.14](#page-56--fig-214)
+  - [Page 67 — Fig. 3.1](#page-67--fig-31)
+  - [Page 71 — Fig. 3.2](#page-71--fig-32)
+  - [Page 78 — Fig. 3.3](#page-78--fig-33)
+
+## HO — Pratap Grey Scans (Ch. 2 and 3 Book Pages)
+
+> **Source:** scanned book pages from Rudra Pratap, *Getting Started with MATLAB* (grey scans handout). Printed page numbers are used for the image names.
+
+| Book page | Figure | What it shows | Notebook section |
+|---|---|---|---|
+| p. 18 | Fig. 2.1 | Lesson 1: some simple calculations in MATLAB | [2.1 Lesson 1: A Minimum MATLAB Session](#21-lesson-1-a-minimum-matlab-session) |
+| p. 22 | Fig. 2.2 | Lesson 2: some simple calculations with vectors | [2.2 Lesson 2: Arrays of Numbers](#22-lesson-2-arrays-of-numbers) |
+| p. 26 | Fig. 2.3 | Lesson 3: plotting and printing a simple graph | [2.3 Lesson 3: Simple Plots](#23-lesson-3-simple-plots) |
+| p. 40 | Fig. 2.6 | Lesson 6: examples of matrix input and matrix manipulation | [2.6 Lesson 6: Arrays and Matrices](#26-lesson-6-arrays-and-matrices) |
+| p. 41 | Fig. 2.7 | Lesson 6: matrix transpose, multiplication and array operations | [2.6 Lesson 6: Arrays and Matrices](#26-lesson-6-arrays-and-matrices) |
+| p. 44 | Fig. 2.8 | Lesson 7: creating and evaluating anonymous functions | [2.7 Lesson 7: Anonymous Functions](#27-lesson-7-anonymous-functions) |
+| p. 45 | Fig. 2.9 | Lesson 7: more exploration with anonymous functions | [2.7 Lesson 7: Anonymous Functions](#27-lesson-7-anonymous-functions) |
+| p. 48 | Fig. 2.10 | Lesson 8: symbolic calculations | [2.8 Lesson 8: Symbolic Computation](#28-lesson-8-symbolic-computation) |
+| p. 49 | Fig. 2.11 | Lesson 8: symbolic calculations, continued | [2.8 Lesson 8: Symbolic Computation](#28-lesson-8-symbolic-computation) |
+| p. 52 | Fig. 2.12 | Lesson 9: saving and loading data (Mat-files) | [2.9 Lesson 9: Importing and Exporting Data](#29-lesson-9-importing-and-exporting-data) |
+| p. 53 | Fig. 2.13 | Lesson 9: importing data from other programs | [2.9 Lesson 9: Importing and Exporting Data](#29-lesson-9-importing-and-exporting-data) |
+| p. 56 | Fig. 2.14 | Lesson 10: working with files and directories | [2.10 Lesson 10: Files and Directories](#210-lesson-10-files-and-directories) |
+| p. 67 | Fig. 3.1 | Examples of matrix input and matrix manipulation | [3.1 Matrices and Vectors](#31-matrices-and-vectors) |
+| p. 71 | Fig. 3.2 | Examples of matrix manipulation with utility matrices and functions | [3.1 Matrices and Vectors](#31-matrices-and-vectors) |
+| p. 78 | Fig. 3.3 | Differences between matrix functions and array functions | [3.2.5 Matrix functions](#325-matrix-functions) |
+
+### Page 18 — Fig. 2.1
+
+*Lesson 1: Some simple calculations in MATLAB.*
+
+```matlab
+2 + 2
+x = 2 + 2
+y = 2^2 + log(pi)*sin(x);   % semicolon suppresses output
+y
+theta = acos(-1)
+format short e
+theta
+format long
+theta
+format short                % back to the default display
+```
+
+Output (as printed in the book):
+
+```text
+ans =
+     4
+x =
+     4
+y =
+    3.1337
+theta =
+    3.1416
+theta =
+   3.1416e+000
+theta =
+   3.141592653589793
+```
+
+
+### Page 22 — Fig. 2.2
+
+*Lesson 2: Some simple calculations with vectors.*
+
+```matlab
+x = [1 2 3]
+y = [2; 1; 5]
+z = [2 1 0];
+a = x + z
+% b = x + y             % error: a row vector cannot be added to a column vector
+a = x.*z
+b = 2*a
+x = linspace(0,10,5)
+y = sin(x);
+z = sqrt(x).*y
+```
+
+Output (as printed in the book):
+
+```text
+x =
+     1     2     3
+y =
+     2
+     1
+     5
+a =
+     3     3     3
+??? Error using ==> plus
+Matrix dimensions must agree.
+a =
+     2     2     0
+b =
+     4     4     0
+x =
+         0    2.5000    5.0000    7.5000   10.0000
+z =
+         0    0.9463   -2.1442    2.5688   -1.7203
+```
+
+
+### Page 26 — Fig. 2.3
+
+*Lesson 3: Plotting and printing a simple graph.*
+
+```matlab
+theta = linspace(0,2*pi,100);
+x = cos(theta);
+y = sin(theta);
+plot(x,y,'LineWidth',2)
+axis('equal');
+xlabel('x')
+ylabel('y')
+title('Circle of unit radius')
+% print                 % sends the plot to the default printer
+```
+
+![Fig. 2.3 output: circle of unit radius](media/pratap_greyscan_fig2_3_plot.png)
+
+
+### Page 40 — Fig. 2.6
+
+*Lesson 6: Examples of matrix input and matrix manipulation.*
+
+```matlab
+A = [1 2 3; 4 5 6; 7 8 8]
+A(2,3)
+A(3,3) = 9
+B = A(2:3,1:3)
+B = A(2:3,:)
+B(:,2) = []
+```
+
+Output (as printed in the book):
+
+```text
+A =
+     1     2     3
+     4     5     6
+     7     8     8
+ans =
+     6
+A =
+     1     2     3
+     4     5     6
+     7     8     9
+B =
+     4     5     6
+     7     8     9
+B =
+     4     5     6
+     7     8     9
+B =
+     4     6
+     7     9
+```
+
+
+### Page 41 — Fig. 2.7
+
+*Lesson 6: Matrix transpose, matrix multiplication, matrix exponentiation and array exponentiation.*
+
+```matlab
+A = [1 2 3; 4 5 6; 7 8 9];
+x = A(1,:)'
+x'*x
+x*x'
+A*x
+A^2
+A.^2
+```
+
+Output (as printed in the book):
+
+```text
+x =
+     1
+     2
+     3
+ans =
+    14
+ans =
+     1     2     3
+     2     4     6
+     3     6     9
+ans =
+    14
+    32
+    50
+ans =
+    30    36    42
+    66    81    96
+   102   126   150
+ans =
+     1     4     9
+    16    25    36
+    49    64    81
+```
+
+
+### Page 44 — Fig. 2.8
+
+*Lesson 7: Creating and evaluating anonymous functions in one variable.*
+
+```matlab
+f = @(x) x^3-3*x^2+x*log(x-1)+100
+f(0)
+f(1)
+values = [f(0) f(1) f(2) f(10)]
+x = [0 1 2 10];
+% f(x)                  % error: f is not vectorized (x^3 is a matrix power)
+f = @(x) x.^3-3*x.^2+x.*log(x-1)+100;
+f(x)
+x = linspace(-10,10);
+plot(x,f(x),'LineWidth',2)
+xlabel('x'), ylabel('f(x)')
+```
+
+Output (as printed in the book):
+
+```text
+f =
+    @(x)x^3-3*x^2+x*log(x-1)+100
+ans =
+   100
+ans =
+  -Inf
+values =
+  100.0000      -Inf   96.0000  821.9722
+???? Error using ==> mpower
+Matrix must be square.
+Error in ==> @(x)x^3-3*x^2+x*log(x-1)+100
+ans =
+  100.0000      -Inf   96.0000  821.9722
+Warning: Imaginary parts of complex X and/or Y arguments ignored
+```
+
+![Fig. 2.8 output: f(x) over -10 to 10 (imaginary parts ignored)](media/pratap_greyscan_fig2_8_plot.png)
+
+
+### Page 45 — Fig. 2.9
+
+*Lesson 7: More explorations with anonymous functions.*
+
+```matlab
+f = @(mu,x) mu*x - x.^3;
+x = linspace(-5,5)';
+f_many = [f(-5,x) f(0,x) f(5,x) f(45,x)];
+plot(x,f_many,'LineWidth',2)
+grid
+xlabel('x')
+ylabel('f(\mu,x)=\mu x - x^3')
+legend('\mu = -5','\mu = 0','\mu = 5','\mu = 45','Box','off')
+
+g = @(a,x) a(4)*x.^3 + a(3)*x.^2 + a(2)*x + a(1);
+a = [1 2 -1 0];
+g(a,5)
+g([1 2 -1 0],5)
+
+a = [-1 2 1 -1];
+% fplot(g(a),[-2 2])    % error: g needs two inputs, fplot expects one
+g = @(x) a(4)*x.^3 + a(3)*x.^2 + a(2)*x + a(1);
+fplot(g,[-2 2],'LineWidth',2)
+xlabel('x'), ylabel('g(x)')
+g_integral = integral(g,0,1)   % the book uses quad(g,0,1)
+```
+
+
+```text
+ans =
+   -14
+ans =
+   -14
+??? Input argument "x" is undefined.
+Error in ==> @(a,x)a(4)*x.^3+a(3)*x.^2+a(2)*x+a(1)
+g_integral =
+    0.0833
+```
+
+![Fig. 2.9 output: f(mu,x) for four values of mu](media/pratap_greyscan_fig2_9_family.png)
+
+![Fig. 2.9 output: fplot of g(x) on [-2, 2]](media/pratap_greyscan_fig2_9_fplot.png)
+
+
+
+### Page 48 — Fig. 2.10
+
+*Lesson 8: Symbolic calculations.*
+
+```matlab
+syms x y
+f = (x+y)^3
+expand(f)
+factor(ans)
+z = sin(x+y);
+expand(z)
+subs(z,y,pi-x)
+diff(z,x)
+z_xx = diff(z,x,2)
+int(z,x,0,pi/2)
+```
+
+
+```text
+f =
+(x + y)^3
+ans =
+x^3 + 3*x^2*y + 3*x*y^2 + y^3
+ans =
+(x + y)^3
+ans =
+cos(x)*sin(y) + cos(y)*sin(x)
+ans =
+0
+ans =
+cos(x + y)
+z_xx =
+-sin(x + y)
+ans =
+cos(y) + sin(y)
+```
+
+
+### Page 49 — Fig. 2.11
+
+*Lesson 8: Symbolic calculations.*
+
+```matlab
+v = [x; y];
+inner_product = v'*v
+syms x y real
+inner_product
+syms a b
+exp1 = 'a*x + b*y -3';
+exp2 = '-x + 2*a*y -5';
+[x,y] = solve(exp1,exp2)
+subs(exp1)
+simplify(ans)
+pretty(subs(exp2))
+```
+
+```text
+inner_product =
+x*conj(x) + y*conj(y)
+inner_product =
+x^2 + y^2
+x =
+(6*a - 5*b)/(2*a^2 + b)
+y =
+(5*a + 3)/(2*a^2 + b)
+ans =
+(b*(5*a + 3))/(2*a^2 + b) + (a*(6*a - 5*b))/(2*a^2 + b) - 3
+ans =
+0
+   2 a (5 a + 3)     6 a - 5 b
+   ------------- - --------- - 5
+        2              2
+     2 a  + b       2 a  + b
+```
+
+Run this after the Fig. 2.10 commands so `x` and `y` are already symbolic. In newer MATLAB, `solve` wants symbolic expressions (`exp1 = a*x + b*y - 3 == 0`) instead of strings.
+
+
+### Page 52 — Fig. 2.12
+
+*Lesson 9: Saving and loading data with MATLAB's native binary data format.*
+
+```matlab
+clear all
+theta = linspace(0,2*pi,201);
+r = sqrt(abs(2*sin(4*theta)));
+x = r.*cos(theta);
+y = r.*sin(theta);
+f = char('sqrt(abs(2*sin(4*theta)))');
+save xydata x y f
+whos
+
+clear all
+whos
+load xydata
+whos
+plot(x,y,'LineWidth',2), axis('square');
+xlabel('x'), ylabel('y')
+f
+
+clear all
+load xydata x y
+whos
+
+clear all
+% Action in the file browser: select xydata, double-click x in the data browser
+load xydata x
+size(x)
+```
+
+
+```text
+  Name       Size       Bytes  Class     Attributes
+  f          1x27          54  char
+  r          1x201       1608  double
+  theta      1x201       1608  double
+  x          1x201       1608  double
+  y          1x201       1608  double
+
+  Name       Size       Bytes  Class     Attributes
+  f          1x27          54  char
+  x          1x201       1608  double
+  y          1x201       1608  double
+
+f =
+sqrt(abs(2*sin(4*theta)))
+
+  Name       Size       Bytes  Class     Attributes
+  x          1x201       1608  double
+  y          1x201       1608  double
+
+ans =
+     1   201
+```
+
+![Fig. 2.12 output: plot(x,y) with axis square](media/pratap_greyscan_fig2_12_plot.png)
+
+
+
+### Page 53 — Fig. 2.13
+
+*Lesson 9: Loading data typed as text in a script file, and importing from an Excel file.*
+
+```matlab
+% TempData.m  -- script file holding the data (save these three lines as TempData.m)
+% Stand-in values: only Jan, Feb, Mar, Nov, Dec = 22, 25, 30, 21, 20 are printed in the book.
+SI_No    = (1:12)';
+Month    = char('January','February','March','April','May','June', ...
+                'July','August','September','October','November','December');
+Ave_Tmax = [22 25 30 36 38 35 31 28 26 24 21 20]';
+save TempData_vars SI_No Month Ave_Tmax   % lets this block run without a separate TempData.m
+
+% ---- Command Window part ----
+clear all
+load TempData_vars                         % the book runs the script file: TempData
+whos
+Month
+
+% Build TempData.xls once (header row + 12 rows), then read it back
+Month = cellstr(Month);
+writecell([{'SN','Month','Ave. Tmax.'}; num2cell(SI_No), Month, num2cell(Ave_Tmax)], 'TempData.xls');
+% [A,txt,raw] = xlsread('TempData.xls');  % book version; readcell is the current replacement
+raw = readcell('TempData.xls')
+sn = cell2mat(raw(2:13,1));
+months = char(raw{2:13,2});
+T = cell2mat(raw(2:13,3));
+bar(sn,T)
+xlabel('SN (month number)'), ylabel('Ave. Tmax')
+```
+
+Output (as printed in the book):
+
+```text
+  Name         Size       Bytes  Class     Attributes
+  Ave_Tmax     12x1          96  double
+  Month        12x9         216  char
+  Sl_No        12x1          96  double
+
+Month =
+January
+February
+March
+April
+...
+
+raw =
+    'SN'     'Month'        'Ave. Tmax.'
+    [ 1]     'January'      [        22]
+    [ 2]     'February'     [        25]
+    [ 3]     'March'        [        30]
+    ...
+    [11]     'November'     [        21]
+    [12]     'December'     [        20]
+```
+
+![Fig. 2.13 output: bar graph of average Tmax by month (stand-in data)](media/pratap_greyscan_fig2_9_13.png)
+
+**Data warning:** the book's `TempData.m` and `TempData.xls` are not in the scans, and only five of the twelve temperatures are printed.
+
+
+### Page 56 — Fig. 2.14
+
+*Lesson 10: Working with files and directories.*
+
+```matlab
+pwd
+dir
+mkdir lesson10dir
+ls
+cd lesson10dir
+ls
+x = 1:100;
+y = log10(x);
+save xydatafile x y
+ls
+what
+cd ..
+pwd
+copyfile circle.m lesson10dir/
+ls lesson10dir
+```
+
+
+```text
+ans =
+/Users/alexandrayakovleva/Documents/WVC/Matlab_2026/Matlab Code/chapter_scripts_runnable
+.    ..    circle.m    circlefn.m
+circle.m    circlefn.m    lesson10dir
+xydatafile.mat
+MAT-files in the current directory /Users/alexandrayakovleva/Documents/WVC/Matlab_2026/Matlab Code/chapter_scripts_runnable/lesson10dir
+xydatafile
+ans =
+/Users/alexandrayakovleva/Documents/WVC/Matlab_2026/Matlab Code/chapter_scripts_runnable
+circle.m    xydatafile.mat
+```
+
+
+### Page 67 — Fig. 3.1
+
+*Examples of matrix input and matrix index manipulation.*
+
+```matlab
+rng default                  % makes rand reproduce the book's numbers
+A = rand(4,3)
+A(3:4,2:3)
+A(:,4) = A(:,1)
+A(2:4,2:4) = eye(3)
+A([1 3],:) = []
+A = round(A)
+A(:)'
+```
+
+Output (as printed in the book):
+
+```text
+A =
+    0.8147    0.6324    0.9575
+    0.9058    0.0975    0.9649
+    0.1270    0.2785    0.1576
+    0.9134    0.5469    0.9706
+ans =
+    0.2785    0.1576
+    0.5469    0.9706
+A =
+    0.8147    0.6324    0.9575    0.8147
+    0.9058    0.0975    0.9649    0.9058
+    0.1270    0.2785    0.1576    0.1270
+    0.9134    0.5469    0.9706    0.9134
+A =
+    0.8147    0.6324    0.9575    0.8147
+    0.9058    1.0000         0         0
+    0.1270         0    1.0000         0
+    0.9134         0         0    1.0000
+A =
+    0.9058    1.0000         0         0
+    0.9134         0         0    1.0000
+A =
+     1     1     0     0
+     1     0     0     1
+ans =
+     1     1     1     0     0     1
+```
+
+
+### Page 71 — Fig. 3.2
+
+*Examples of matrix manipulation using utility matrices and functions.*
+
+```matlab
+eye(3)
+B = [ones(3) zeros(3,2); zeros(2,3) 4*eye(2)]
+diag(B)'
+diag(B,1)'
+d  = [2 4 6 8];
+d1 = [-3 -3 -3];
+d2 = [-1 -1];
+D = diag(d) + diag(d1,1) + diag(d2,-2)
+```
+
+Output (as printed in the book):
+
+```text
+ans =
+     1     0     0
+     0     1     0
+     0     0     1
+B =
+     1     1     1     0     0
+     1     1     1     0     0
+     1     1     1     0     0
+     0     0     0     4     0
+     0     0     0     0     4
+ans =
+     1     1     1     4     4
+ans =
+     1     1     0     0
+D =
+     2    -3     0     0
+     0     4    -3     0
+    -1     0     6    -3
+     0    -1     0     8
+```
+
+
+### Page 78 — Fig. 3.3
+
+*Examples of differences between matrix functions and array functions.*
+
+```matlab
+A = [1 2; 3 4]
+asqrt = sqrt(A)
+Asqrt = sqrtm(A)
+exp_aij = exp(A)
+exp_A = expm(A)
+```
+
+Output (as printed in the book):
+
+```text
+A =
+     1     2
+     3     4
+asqrt =
+    1.0000    1.4142
+    1.7321    2.0000
+Asqrt =
+   0.5537 + 0.4644i   0.8070 - 0.2124i
+   1.2104 - 0.3186i   1.7641 + 0.1458i
+exp_aij =
+    2.7183    7.3891
+   20.0855   54.5982
+exp_A =
+   51.9690   74.7366
+  112.1048  164.0738
+```
+
+
+
+
+\newpage
+
+
+## Contents
+
+- [Pratap Chapter 5 — Applications](#pratap-chapter-5--applications)
+  - [Summary of functions used in this chapter](#summary-of-functions-used-in-this-chapter)
+  - [5.1 Linear Algebra](#51-linear-algebra)
+  - [5.2 Curve Fitting and Interpolation](#52-curve-fitting-and-interpolation)
+  - [5.3 Data Analysis and Statistics](#53-data-analysis-and-statistics)
+  - [5.4 Numerical Integration (Quadrature)](#54-numerical-integration-quadrature)
+  - [5.5 Ordinary Differential Equations](#55-ordinary-differential-equations)
+  - [5.6 Nonlinear Algebraic Equations](#56-nonlinear-algebraic-equations)
+  - [5.7 Advanced Topics](#57-advanced-topics)
+- [Pratap Chapter 5 — Exercises](#pratap-chapter-5--exercises)
+
+## Grading Rubric - Pratap Chapter 5
+
+| Item | Pts | Pratap Book | Notebook link |
+|---|---|---|---|
+| Pratap Ch. 5 | 5 |  | [Pratap Chapter 5 — Applications](#pratap-chapter-5--applications) |
+
+## Pratap Chapter 5 — Applications
+
+> **Source:** Rudra Pratap, *Getting Started with MATLAB*, Ch. 5 (from p. 135)
+
+### Summary of functions used in this chapter
+
+| Function / keyword | What it does | Example |
+|---|---|---|
+| `A\b`, `linsolve` | solve A x = b | `x = A\b` |
+| `rref` | row reduced echelon form | `Cr = rref([A b])` |
+| `lu`, `det`, `inv` | LU factors, determinant, inverse | `[L,U,P] = lu(A)` |
+| `eig` | eigenvalues and eigenvectors | `[V,D] = eig(A)` |
+| `eigs`, `svds`, `spy`, `sparse` | sparse matrix tools | `help sparfun` |
+| `polyfit`, `polyval` | polynomial curve fit, evaluate polynomial | `a = polyfit(x,y,1)` |
+| `log`, `exp` | linearize exponential and power fits | `ybar = log(y)` |
+| `fminsearch`, `fitdemo` | general nonlinear fit | `fminsearch('expsin',c0,[],t,x)` |
+| `interp1` | 1-D interpolation | `interp1(x,y,xi,'cubic')` |
+| `mean median std max min sum prod sort` | basic data statistics | `std(x)` |
+| `cumsum cumprod diff trapz cumtrapz` | cumulative sums, differences, trapezoid | `trapz(x)` |
+| `quad`, `quadl`, `dblquad` | numerical integration | `quad('erfcousin',0,1)` |
+| `ode23`, `ode45`, `odeset` | solve ODEs | `[t,x] = ode23('simpode',[0 2],0)` |
+| `fzero`, `roots` | zero of a function, all roots of a polynomial | `roots([1 0 -3 1 0 -9])` |
+| `fminbnd`, `fminsearch` | minimum of a function | `help fminbnd` |
+| `dde23`, `ode15i`, `bvp4c`, `pdepe` | delay, implicit, boundary value, PDE solvers | `help bvp4c` |
+
+### 5.1 Linear Algebra
+
+#### 5.1.1 Solving a linear system
+
+- Steps: 1) rearrange so unknowns are on the left and constants on the right, 2) write the equations as `A x = b` (columns of A are the coefficients of each unknown), 3) `x = A\b`.
+- `\` is left division. `help slash`. Check with `A*x`. `linsolve` is for matrices with exploitable structure (triangular, positive definite).
+- Example: 5x - 3y + 2z = 10, -3x + 8y + 4z = 20, 2x + 4y - 9z = 9.
+
+```matlab
+A = [5 -3 2; -3 8 4; 2 4 -9];
+b = [10; 20; 9];
+x = A\b
+c = A*x
+
+x =
+
+    3.4442
+    3.1982
+    1.1868
+
+
+c =
+
+   10.0000
+   20.0000
+    9.0000
+```
+
+#### 5.1.2 Gaussian elimination
+
+- `C = [A b]` is the augmented matrix. `Cr = rref(C)` reduces it. The last column of `Cr` is the solution. Good for checking homework, not much else.
+
+```matlab
+C = [A b];
+Cr = rref(C)
+```
+
+#### 5.1.3 Eigenvalues and eigenvectors
+
+- A v = lambda v. `[V,D] = eig(A)`: V columns are eigenvectors, D has eigenvalues on the diagonal. `eig(A)` alone gives only the eigenvalues.
+
+```matlab
+A = [5 -3 2; -3 8 4; 4 2 -9];
+[V,D] = eig(A)
+
+V =
+
+    0.1725    0.8706   -0.5375
+    0.2382    0.3774    0.8429
+   -0.9558    0.3156   -0.0247
+
+
+D =
+
+  -10.2206         0         0
+         0    4.4246         0
+         0         0    9.7960
+```
+
+- Fig. 5.1: screen listing of this `eig` example.
+
+#### 5.1.4 Other factorizations and 5.1.5 Sparse matrices
+
+- MATLAB has the full suite of factorizations (LU, QR, Cholesky, SVD, Schur). Know which one you need and look up the syntax.
+- `eigs` (new in MATLAB 5) finds just a few eigenvalues and eigenvectors. Sparse matrix functions: `help sparfun` (utility `nnz`, `nzmax`, `spalloc`, `spy`, ordering `colamd`, `symamd`, linear algebra `eigs`, `svds`, `luinc`, `cholinc`, graph and tree plots `treeplot`, `gplot`).
+
+### 5.2 Curve Fitting and Interpolation
+
+#### 5.2.1 Polynomial curve fitting on the fly (Basic Fitting)
+
+- Plot the raw data, then in the figure window: Tools, Basic Fitting. Pick the fit (linear up to 10th order), tick Show equations, Plot residuals, Show norm of residuals.
+- Compare fits by the norm of the residuals. Smaller is better, but do not blindly raise the order.
+- Example 1: straight line through x = [5 10 20 50 100], y = [15 33 53 140 301]. Example 2: quadratic and cubic fits of noisy sine.
+
+```matlab
+x = [5 10 20 50 100];            % x-data
+y = [15 33 53 140 301];          % y-data
+plot(x,y,'o')
+
+x = 0:pi/30:pi/3;
+y = sin(x) + rand(size(x))/100;  % corrupted sine
+plot(x,y,'o')
+```
+
+![Section 5.2.1 — raw data (MATLAB output)](media/pratap_ch05_5_2_1_fig1.png)
+
+
+- Fig. 5.2 to 5.4: Basic Fitting window and fitted plots.
+
+#### 5.2.2 Do it yourself: polynomial fits
+
+- `a = polyfit(x,y,n)` gives the n+1 coefficients in decreasing powers. `yfit = polyval(a,xfine)` evaluates the polynomial.
+- Steps: 1) coefficients with `polyfit`, 2) evaluate at a finer grid with `polyval`, 3) plot data as points and fit as a line.
+- Spring constant example: masses 5, 10, 20, 50, 100 g, deflections 15.5, 33.07, 53.39, 140.24, 301.03 mm. F = m g. Slope of F against displacement is k.
+
+```matlab
+m = [5 10 20 50 100];                 % mass data (g)
+d = [15.5 33.07 53.39 140.24 301.03]; % displacement data (mm)
+F = m/1000*9.81;                      % spring force (N)
+a = polyfit(d,F,1)                    % fit a line (1st order polynomial)
+d_fit = 0:10:300;                     % finer grid
+F_fit = polyval(a,d_fit);
+plot(d,F,'o',d_fit,F_fit)
+xlabel('Displacement, \delta (mm)'), ylabel('Force (N)')
+
+a =
+
+    0.0033    0.0075
+```
+
+![Section 5.2.2 — linear fit of force vs displacement (MATLAB output)](media/pratap_ch05_5_2_2_fig1.png)
+
+
+- Slope a(1) is the spring constant in N/mm. The figure in the book is labeled K = 0.0032783 N/mm. Mine from the transcribed table is 0.00327. Check with your own run (computed, not run in MATLAB).
+- Rule of thumb: order above 4 or 5 is rarely needed. If the data looks exponential, convert to a log scale and fit a straight line.
+
+#### 5.2.3 Least squares curve fitting
+
+- `polyfit` already does least squares. For y = a e^(bx): fit ln y = ln a + b x. For y = c x^d: fit ln y = ln c + d ln x. Both are first order polynomial fits.
+- Steps: 1) new data `ybar = log(y)` (and `xbar = log(x)` for the power law), 2) `polyfit(xbar,ybar,1)`, 3) get the original constants back with `exp`, recompute and plot.
+- Example: vacuum pump pressure P(t) = P0 exp(-t/tau). ln P = ln P0 - t/tau, so a1 = -1/tau, a0 = ln P0.
+
+```matlab
+% EXPFIT - exponential curve fit example, P = P0*exp(-t/tau)
+t = [0 0.5 1 5 10 20];                % original data
+p = [760 625 528 85 14 0.16];
+pbar = log(p);                        % prepare new data for linear fit
+a = polyfit(t,pbar,1);                % a = [a1 a0]
+p0 = exp(a(2))                        % since a(2) = log(p0)
+tau = -1/a(1)                         % since a(1) = -1/tau
+
+p0 =
+
+  781.1432
+
+
+tau =
+
+    2.3739
+```
+
+```matlab
+tnew = linspace(0,20,20);
+pnew = p0*exp(-tnew/tau);
+plot(t,p,'o',tnew,pnew), grid                    % (a) linear scale
+xlabel('Time (sec)'), ylabel('Pressure (torr)')
+lpnew = exp(polyval(a,tnew));
+figure
+semilogy(t,p,'o',tnew,lpnew), grid               % (b) semilog scale
+xlabel('Time (sec)'), ylabel('Pressure (torr)')
+```
+
+![Section 5.2.3 — least-squares fit, linear and semilog scale (MATLAB output)](media/pratap_ch05_5_2_3_fig1.png)
+
+![Section 5.2.3 — least-squares fit, linear and semilog scale (MATLAB output)](media/pratap_ch05_5_2_3_fig2.png)
+
+
+- Fig. 5.6: exponential fit on (a) linear scale and (b) semilog scale. Only one of the two plots is needed.
+- Other linear-in-coefficients fits: write one equation per data point as `A*a = x` and solve `a = A\x`, for example x(t) = a1 cos t + a2 t sin t + a3 (A has columns `cos(t)`, `t.*sin(t)`, `ones(size(t))`).
+
+#### 5.2.4 General nonlinear fits
+
+- When coefficients sit inside nonlinear functions (e.g., y = C1 e^(l1 x) + C2 e^(l2 x)), use `fminsearch` to minimize the error from a guess of the nonlinear coefficients. `fitdemo` shows a demo. See Exercise 4.
+
+#### 5.2.5 Interpolation
+
+- Two steps: give the points `xi` where data is wanted, then call `interp1(x,y,xi,method)`. Methods: `'nearest'`, `'linear'`, `'cubic'`, `'spline'`.
+
+```matlab
+x = [0 0.785 1.570 2.356 3.141 3.927];
+y = [0 0.707 1.000 0.707 0.000 -0.707];
+xi = linspace(0,2*pi,50);                 % fifty equally spaced points
+yi = interp1(x,y,xi,'cubic');             % cubic interpolation
+plot(x,y,'o',xi,yi)
+```
+
+![Section 5.2.5 — interpolation (MATLAB output)](media/pratap_ch05_5_2_5_fig1.png)
+
+
+- Fig. 5.7: 1-D interpolation with nearest, linear, cubic, and spline.
+
+### 5.3 Data Analysis and Statistics
+
+- Tools menu of the figure window: Data Statistics (mean, median, std, min, max, range of the plotted data, can be plotted).
+- Vector argument: row or column does not matter. Matrix argument: the function works down each column.
+
+| Function | What it does | Example |
+|---|---|---|
+| `mean(x)` | arithmetic mean | `mean(x)` gives 3 for x = [1 2 3 4 5] |
+| `median(x)` | middle value | 3 |
+| `std(x)` | standard deviation, n-1 samples. `std(x,1)` uses n | 1.5811 and 1.4142 |
+| `max(x)`, `min(x)` | largest, smallest | 5, 1 |
+| `sum(x)`, `cumsum(x)` | sum, cumulative sum | 15, [1 3 6 10 15] |
+| `prod(x)`, `cumprod(x)` | product, cumulative product | 120, [1 2 6 24 120] |
+| `sort(x)` | sort ascending. `[y,j] = sort(z)` also returns the indices. `sort(A,'descend')` | `z = [22 18 35 44 9]` gives y = [9 18 22 35 44], j = [5 2 1 3 4] |
+| `diff(x)` | differences x(i+1) - x(i) | [1 1 1 1] |
+| `trapz(x)` | area under the data by the trapezoid rule | 12 |
+| `cumtrapz(x)` | cumulative integral | [0 1.5 4 7.5 12] |
+
+- Sort a whole matrix by one column: `[z,j] = sort(B(:,2)); Bnew = B(j,:)`. `sort(A,1)` sorts down columns, `sort(A,2)` along rows.
+- More statistics: Statistics Toolbox.
+
+```matlab
+x = [1 2 3 4 5];
+mean(x)
+std(x)
+std(x,1)
+cumsum(x)
+cumtrapz(x)
+
+ans =
+
+     3
+
+
+ans =
+
+    1.5811
+
+
+ans =
+
+    1.4142
+
+
+ans =
+
+     1     3     6    10    15
+
+
+ans =
+
+         0    1.5000    4.0000    7.5000   12.0000
+```
+
+### 5.4 Numerical Integration (Quadrature)
+
+- `quad('your_function',a,b,tol,trace,p1,p2,...)`: adaptive Simpson. `quadl`: adaptive Lobatto (the last letter is an ell), more accurate but more function evaluations, good for smooth integrands. Default tol = 1e-6. If `quad` is not accurate enough, try `quadl` before changing the tolerance.
+- Steps: 1) write a function that returns f(x) and works on a vector x (use `.*`, `./`, `.^`), 2) pick `quad` or `quadl`, 3) call it.
+
+```matlab
+function y = erfcousin(x)
+% ERFCOUSIN function to evaluate exp(-x^2)
+y = exp(-x.^2);       % array operator .^ because x may be a vector
+```
+
+```matlab
+I = quad('erfcousin',0,1)
+I = quadl('erfcousin',0,1)
+
+I =
+
+    0.7468
+
+
+I =
+
+    0.7468
+```
+
+- Limits 0 to 1 are my example (the book's own limits are not legible in my scan). This integral is related to the error function: exact value sqrt(pi)/2*erf(1) = 0.7468, so compare with `sqrt(pi)/2*erf(1)`.
+- Smaller `tol` means more function evaluations and a smaller error. `quadl` gets a smaller error than `quad` with the default tolerance for about the same number of evaluations (book table).
+- `dblquad('fxy_fun',xmin,xmax,ymin,ymax,tol,@method)` for double integrals. The function must accept a vector x and a scalar y.
+
+### 5.5 Ordinary Differential Equations
+
+- Steps: 1) write the equation as a system of first-order ODEs, 2) write a function that returns xdot (a column vector) given t and x, 3) call `ode23` or `ode45`, 4) extract and plot t and x.
+- `[t,x] = ode23('func',tspan,x0)`. Output t = time points, x = solution (one column per variable).
+
+#### 5.5.1 Example 1: xdot = x + t, x(0) = 0, 0 <= t <= 2
+
+```matlab
+function xdot = simpode(t,x)
+% SIMPODE computes xdot = x + t.
+% call syntax: xdot = simpode(t,x);
+xdot = x + t;
+```
+
+```matlab
+tspan = [0 2];
+x0 = 0;
+[t,x] = ode23('simpode',tspan,x0);
+plot(t,x)
+```
+
+![Section 5.5.1 — solution of xdot = x + t (MATLAB output)](media/pratap_ch05_5_5_1_fig1.png)
+
+
+- Exact answer x = e^t - t - 1, so x(2) = 4.3891.
+- Fig. 5.9: solution plot.
+
+#### 5.5.2 Example 2: nonlinear pendulum
+
+- theta'' = -w^2 sin(theta), theta(0) = 1, theta'(0) = 0, 0 <= t <= 20. Let z1 = theta, z2 = theta'. Then zdot = [z2; -w^2 sin(z1)].
+
+```matlab
+function zdot = pend(t,z)
+% Call syntax: zdot = pend(t,z);
+% z = [z(1); z(2)] = [theta; thetadot]
+% Output is: zdot = [z(2); -w^2*sin(z(1))]
+wsq = 1.56;                         % specify a value of w^2
+zdot = [z(2); -wsq*sin(z(1))];
+```
+
+```matlab
+tspan = [0 20]; z0 = [1; 0];        % assign values to tspan, z0
+[t,z] = ode23('pend',tspan,z0);     % run ode23
+x = z(:,1); y = z(:,2);             % x = column 1 of z, y = column 2
+plot(t,x,t,y)                       % displacement and velocity vs time
+xlabel('t'), ylabel('x and y')
+figure(2)                           % new figure window
+plot(x,y)                           % phase portrait
+xlabel('Displacement'), ylabel('Velocity')
+title('Phase Plane Plot')
+```
+
+![Section 5.5.2 — displacement and velocity vs time (MATLAB output)](media/pratap_ch05_5_5_2_fig1.png)
+
+
+![Section 5.5.2 — phase plane plot (MATLAB output)](media/pratap_ch05_5_5_2_fig2.png)
+
+
+- Fig. 5.10 and 5.11: displacement and velocity versus time, and the phase plane plot.
+- `zdot` must be a column vector.
+
+#### 5.5.3 ode23 versus ode45
+
+- `ode23` is quicker but less accurate (2nd/3rd order), `ode45` is the better general choice (4th/5th order). Book table: ode45 needs fewer steps for the same tolerance.
+
+#### 5.5.4 Specifying tolerance
+
+- Two tolerances: relative `RelTol` (default 1e-3) and absolute `AbsTol` (default 1e-6). Error at each step: `e <= max(RelTol*|y_i|, AbsTol)`. For d digits of accuracy set `RelTol = 10^-d`.
+- `options = odeset('RelTol',1e-6,'AbsTol',1e-8); [t,z] = ode45('pend',tspan,z0,options);`
+- Events: `options = odeset('events','on')` stops the solution when an event happens, for example the ball hits the ground in a projectile problem (Fig. 5.12: range 2.5484 m, time of flight 0.7208 s for v0 = 5 m/s at 45 degrees). Script `runproj`.
+
+### 5.6 Nonlinear Algebraic Equations
+
+- `fzero` solves one nonlinear equation of one variable and finds the zero closest to the initial guess. Steps: 1) write the equation as f(x) = 0, 2) write a function that returns f(x), 3) `x_sol = fzero('your_function',x0,tol,trace)`.
+- Example: sin x = e^x - 5, so f(x) = sin(x) - exp(x) + 5.
+
+```matlab
+function f = transf(x)
+% TRANSF computes f(x) = sin(x) - exp(x) + 5
+% call syntax: f = transf(x);
+f = sin(x) - exp(x) + 5;
+```
+
+```matlab
+x = fzero('transf',1)
+
+x =
+
+    1.7878
+```
+
+- Fig. 5.13: plot of f(x) with the zero at x = 1.7878.
+
+#### 5.6.1 Roots of polynomials
+
+- `fzero` finds only the closest root. `roots(c)` finds all roots of a polynomial. c = coefficients of x^n down to x^0 in a vector, including zeros. Length n+1 gives the order.
+- x^5 - 3x^3 + x^2 - 9 = 0 has c = [1 0 -3 1 0 -9].
+
+```matlab
+c = [1 0 -3 1 0 -9];
+roots(c)
+
+ans =
+
+   1.9316 + 0.0000i
+   0.5898 + 1.1934i
+   0.5898 - 1.1934i
+  -1.5556 + 0.4574i
+  -1.5556 - 0.4574i
+```
+
+- Several roots of a nonpolynomial or functions of several variables is a harder problem.
+- `fminbnd` and `fminsearch` find the unconstrained minimum of a function (MATLAB 6 and up).
+
+### 5.7 Advanced Topics
+
+- `dde23` delay differential equations with constant delays. `ode15i` implicit ODEs and DAEs (helper `odeic`). `bvp4c` two-point boundary value problems (example `twobvp`, see `type twoode.m`, `type twobc.m`). `pdepe` simple parabolic and elliptic PDEs (more in the Partial Differential Equation Toolbox).
+
+## Pratap Chapter 5 — Exercises
+
+<a id="pratap-ch5-ex-1"></a>**Exercise 1** — **Linear algebraic equations:** Find the solution of the set $x + 2y + 3z = 1$, $3x + 3y + 4z = 1$, $2x + 3y + 3z = 2$. Write the equations in matrix form and solve for $\mathbf{x} = [x\; y\; z]^T$ using the left division `\`. Find the solution again using `rref` on the augmented matrix. Can you use the LU decomposition to find the solution? [Hint: because $[L][U]\mathbf{x} = \mathbf{b}$, let $[U]\mathbf{x} = \mathbf{y}$, so that $[L]\mathbf{y} = \mathbf{b}$. First solve for $\mathbf{y}$ and then for $\mathbf{x}$.]
+
+<details><summary>Solution</summary>
+
+```matlab
+A = [1 2 3; 3 3 4; 2 3 3];
+b = [1; 1; 2];
+x = A\b
+Cr = rref([A b])
+[L,U,P] = lu(A);
+y = L\(P*b);
+x = U\y
+
+x =
+
+   -0.5000
+    1.5000
+   -0.5000
+
+
+Cr =
+
+    1.0000         0         0   -0.5000
+         0    1.0000         0    1.5000
+         0         0    1.0000   -0.5000
+
+
+x =
+
+   -0.5000
+    1.5000
+   -0.5000
+```
+
+- Solution x = -0.5, y = 1.5, z = -0.5 by all three methods. Last column of `rref` is the solution.
+- `lu(A)` with three outputs gives $PA = LU$, so $LUx = Pb$: solve `y = L\(P*b)` (forward substitution), then `x = U\y`. Outputs computed, not run in MATLAB.
+
+</details>
+
+<a id="pratap-ch5-ex-2"></a>**Exercise 2** — **Eigenvalues and eigenvectors:** Consider $A = \begin{bmatrix} 3 & -3 & 4 \\ 2 & -3 & 4 \\ 0 & -1 & 1 \end{bmatrix}$. Find the eigenvalues and eigenvectors of $A$. Show, by computation, that the eigenvalues of $A^2$ are the squares of the eigenvalues of $A$. Compute the square of the eigenvalues of $A^2$. You have now obtained the eigenvalues of $A^4$. From these eigenvalues, can you guess the structure of $A^4$? Compute $A^4$. Can you compute $A^{-1}$ without using the `inv` function?
+
+<details><summary>Solution</summary>
+
+```matlab
+A = [3 -3 4; 2 -3 4; 0 -1 1];
+[V,D] = eig(A);
+lambda = diag(D)
+lambda2 = eig(A^2)
+lambda.^2
+lambda4 = lambda.^4
+A^4
+A^3
+inv(A)
+
+lambda =
+
+   1.0000 + 0.0000i
+   0.0000 + 1.0000i
+   0.0000 - 1.0000i
+
+
+lambda2 =
+
+  -1.0000 + 0.0000i
+  -1.0000 - 0.0000i
+   1.0000 + 0.0000i
+
+
+ans =
+
+   1.0000 + 0.0000i
+  -1.0000 + 0.0000i
+  -1.0000 - 0.0000i
+
+
+lambda4 =
+
+   1.0000 + 0.0000i
+   1.0000 + 0.0000i
+   1.0000 + 0.0000i
+
+
+ans =
+
+     1     0     0
+     0     1     0
+     0     0     1
+
+
+ans =
+
+     1    -1     0
+    -2     3    -4
+    -2     3    -3
+```
+
+- Eigenvalues of $A$: $1$, $i$, $-i$. Of $A^2$: $1$, $-1$, $-1$ (the squares). Squares again: all 1, so the eigenvalues of $A^4$ are all 1.
+- $A^4 = I$ (identity). That means $A \cdot A^3 = I$, so $A^{-1} = A^3$: no `inv` needed, only `A^3`. `inv(A)` gives the same matrix (up to roundoff).
+- Order of the eigenvalues, and tiny imaginary parts like `-0.0000i`, can differ in your MATLAB. Outputs computed, not run in MATLAB.
+
+</details>
+
+<a id="pratap-ch5-ex-3"></a>**Exercise 3** — **Linear and quadratic curve fits:** The following data is given: $x = 0, 0.15, 0.2, 0.30, 0.4, 0.52, 0.6, 0.70, 0.8, 0.90, 1$ and $y = 0, 1.61, 2.2, 3.45, 4.8, 6.55, 7.8, 9.45, 11.2, 13.05, 15$. Enter vectors $x$ and $y$ and plot the raw data using `plot(x,y,'o')`. Click on the figure window. Select Basic Fitting from the Tools menu. Check the box for linear fit. In addition, check the boxes for Show equations, Plot residuals (select a scatter plot rather than a bar plot option), and Show norm of residuals. Now do a quadratic fit by checking the quadratic fit box and all other boxes as you did for the linear case. Compare the two fits. Which fit is better? There isn't really a competition, is there?
+
+<details><summary>Solution</summary>
+
+```matlab
+x = [0 0.15 0.2 0.3 0.4 0.52 0.6 0.7 0.8 0.9 1];
+y = [0 1.61 2.2 3.45 4.8 6.55 7.8 9.45 11.2 13.05 15];
+plot(x,y,'o')
+% Tools > Basic Fitting > linear, quadratic, Show equations,
+% Plot residuals (scatter), Show norm of residuals
+
+% same thing from the command line
+p1 = polyfit(x,y,1)
+p2 = polyfit(x,y,2)
+norm(y - polyval(p1,x))
+norm(y - polyval(p2,x))
+
+p1 =
+
+   15.0684   -0.8019
+
+
+p2 =
+
+    5.0014    9.9994   -0.0006
+
+
+ans =
+
+    1.4349
+
+
+ans =
+
+    0.0027
+```
+
+![Exercise 3 — raw data (MATLAB output)](media/pratap_ch05_Exercise3_fig1.png)
+
+
+- Linear: y = 15.07 x - 0.80, norm of residuals 1.43, and the residual plot shows a clear curved pattern.
+- Quadratic: y = 5.00 x^2 + 10.00 x - 0.0006, norm of residuals 0.0027, residuals are random and tiny. The data is basically y = 5x^2 + 10x, so the quadratic is the right model. Not a competition.
+- Plot: raw data, fitted curve, residual scatter. Basic Fitting is menu clicks, so recreate it in the figure window. Coefficients computed, not run in MATLAB.
+
+</details>
+
+<a id="pratap-ch5-ex-4"></a>**Exercise 4** — **A nonlinear curve fit:** Enter the following experimental data in the MATLAB workspace: `t = [0 1.40 2.79 4.19 5.58 6.98 8.38 9.77 11.17 12.57];` and `x = [0 1.49 0.399 -0.75 -0.42 0.32 0.32 -0.10 -0.21 0];`. You are told that this data comes from measuring the displacement $x$ of a damped oscillator at time instants $t$. The response is expected to have the form $x = Ce^{-\lambda_1 t}\sin(\lambda_2 t)$. Find the constants $C$, $\lambda_1$, $\lambda_2$ by fitting. First see the built-in demo for nonlinear curve fits by typing `fitdemo`. Write a function that computes the norm of the error in the fitted curve given some initial guess of the values of the constants. Now find the best constants iteratively by minimizing the norm of the error with `fminsearch`. Evaluate the formula at the given $t$ and plot the fitted curve along with the given data.
+
+<details><summary>Solution</summary>
+
+```matlab
+t = [0 1.40 2.79 4.19 5.58 6.98 8.38 9.77 11.17 12.57];
+x = [0 1.49 0.399 -0.75 -0.42 0.32 0.32 -0.10 -0.21 0];
+constants = [1 0.1 0.8];                  % initial guess of [C l1 l2]
+constants = fminsearch('expsin',constants,[],t,x)
+tfit = linspace(0,12.57,200);
+xfit = constants(1)*exp(-constants(2)*tfit).*sin(constants(3)*tfit);
+plot(t,x,'o',tfit,xfit)
+xlabel('t'), ylabel('x')
+
+constants =
+
+    2.0030    0.2005    1.0004
+
+
+function er_norm = expsin(constants,t_data,x_data)
+% EXPSIN norm of the error between data and C*exp(-l1*t)*sin(l2*t)
+% given constants = [C l1 l2]
+t = t_data'; x = x_data';                  % make sure t and x are columns
+C = constants(1); l1 = constants(2); l2 = constants(3);
+xnew = C*exp(-l1*t).*sin(l2*t);            % evaluate the model
+er_norm = norm(xnew - x);                  % compare with data, compute error
+```
+
+![Exercise 4 — data and fitted curve (MATLAB output)](media/pratap_ch05_Exercise4_fig1.png)
+
+
+- Result: C = 2.00, lambda1 = 0.20, lambda2 = 1.00 (data looks like 2 exp(-0.2 t) sin t plus noise). Same answer from different starting guesses I tried. Norm of the error about 0.008.
+- `fminsearch(fun,x0,options,p1,p2)`: `[]` for default options, then extra arguments `t,x` are passed on to the function. The function goes in its own file `expsin.m` (in the book's typed version the sine term must use `l2*t`).
+- Plot: oscillation that decays, 3 or 4 swings, fit curve passes through the circles. Computed with Nelder-Mead in Python (same algorithm as `fminsearch`), not run in MATLAB.
+
+</details>
+
+<a id="pratap-ch5-ex-5"></a>**Exercise 5** — **Data statistics:** MATLAB provides a graphical tool for finding simple statistical measures on data. Consider the data given in Problem 3. Plot the raw data with the marker `'o'`. Select Data Statistics from the Tools pull-down menu of the figure window. A new window appears that shows the basic statistical measures of the data set. To include any of these measures in your plot, simply check the appropriate box.
+
+<details><summary>Solution</summary>
+
+```matlab
+plot(x,y,'o')
+% Tools > Data Statistics, tick the boxes to draw mean, median, etc.
+
+% same numbers from the command line
+mean(y)
+median(y)
+std(y)
+min(y)
+max(y)
+max(y)-min(y)
+
+ans =
+
+    6.8282
+
+
+ans =
+
+    6.5500
+
+
+ans =
+
+    4.9325
+
+
+ans =
+
+     0
+
+
+ans =
+
+    15
+
+
+ans =
+
+    15
+```
+
+- Statistics of y: mean 6.8282, median 6.55, std 4.9325, min 0, max 15, range 15. For x: mean 0.5064, median 0.52, std 0.3260, min 0, max 1.
+- Plot: raw data with horizontal lines for the checked measures. Menu clicks, recreate in the figure window.
+
+</details>
+
+<a id="pratap-ch5-ex-6"></a>**Exercise 6** — **Length of a curve through quadrature:** The length of a parametric curve defined by $x(t)$ and $y(t)$ over $a \le t \le b$ is given by the integral $\int_a^b \sqrt{(x')^2 + (y')^2}\,dt$ where $x' = dx/dt$ and $y' = dy/dt$. Find the length of a hypocycloid defined by $x(\theta) = a\cos^3\theta$ and $y(\theta) = a\sin^3\theta$ for $0 \le \theta \le \pi/2$. Take $a = 1$.
+
+<details><summary>Solution</summary>
+
+```matlab
+% hypolen.m - integrand of the arc length
+function L = hypolen(th)
+xp = -3*cos(th).^2.*sin(th);              % dx/dtheta
+yp =  3*sin(th).^2.*cos(th);              % dy/dtheta
+L = sqrt(xp.^2 + yp.^2);
+
+length = quad('hypolen',0,pi/2)
+
+length =
+
+    1.5000
+```
+
+- By hand: $x' = -3\cos^2\theta\sin\theta$, $y' = 3\sin^2\theta\cos\theta$, so $\sqrt{x'^2+y'^2} = 3\sin\theta\cos\theta$ and the integral is $3/2$. The numerical result 1.5000 agrees (whole curve, 4 quarters, is 6).
+- Array operators `.^` and `.*` so `quad` can pass a vector of angles.
+
+</details>
+
+<a id="pratap-ch5-ex-7"></a>**Exercise 7** — **A second-order linear ODE, the phenomenon of beats and resonance:** Consider the simple linear ODE of second order $\ddot{x} + x = F_0\cos\omega t$. Convert the given equation to a set of first-order ODEs and program the set of equations in a function to be used for numerical solution with `ode45`. Set $F_0 = 0$ and solve with the initial conditions $x(0) = 0$, $\dot{x}(0) = 1$. By plotting the solution, make sure that you get a periodic solution. Can you find the period of this solution? Let $F_0 = 1$ and $\omega = 0.9$. Starting with zero initial conditions ($x(0) = \dot{x}(0) = 0$), find the solutions $x$ and $\dot{x}$ for $0 \le t \le 70$. Plot $x$ against $t$. How is the amplitude of the rapidly oscillating solution modulated? You should see the beats phenomenon. Let $F_0 = 1$ and $\omega = 1$. Again starting with zero initial conditions, find the solution for $0 \le t \le 40$. How does the amplitude of the solution, $x$, change with time in this case? This is the phenomenon of resonance. Experiment with the solution of the system by adding a damping term, say $\zeta\dot{x}$, on the left-hand side of the equation.
+
+<details><summary>Solution</summary>
+
+```matlab
+% z(1) = x, z(2) = xdot
+function zdot = forced(t,z)
+global F0 w zeta
+zdot = [z(2); -z(1) - zeta*z(2) + F0*cos(w*t)];
+
+global F0 w zeta
+zeta = 0;
+F0 = 0; w = 1;                                  % free vibration
+[t,z] = ode45('forced',[0 20],[0; 1]);
+plot(t,z(:,1))
+F0 = 1; w = 0.9;                                % beats
+[t,z] = ode45('forced',[0 70],[0; 0]);
+figure, plot(t,z(:,1))
+F0 = 1; w = 1;                                  % resonance
+[t,z] = ode45('forced',[0 40],[0; 0]);
+figure, plot(t,z(:,1))
+zeta = 0.1;                                     % add damping
+[t,z] = ode45('forced',[0 40],[0; 0]);
+figure, plot(t,z(:,1))
+```
+
+- Convert: $z_1 = x$, $z_2 = \dot{x}$, so $\dot{z}_1 = z_2$, $\dot{z}_2 = -z_1 + F_0\cos\omega t$ (minus $\zeta z_2$ with damping).
+- $F_0 = 0$: $x = \sin t$, period $2\pi \approx 6.28$, amplitude 1.
+- $F_0 = 1$, $\omega = 0.9$: $x = \dfrac{F_0}{1-\omega^2}(\cos\omega t - \cos t)$. Fast oscillation at frequency $(1+\omega)/2 = 0.95$ inside a slow envelope $\dfrac{2F_0}{1-\omega^2}\left|\sin\dfrac{(1-\omega)t}{2}\right|$: beats. Maximum amplitude about 10.5. The envelope is zero at $t = 0$ and again near $t = \pi/0.05 \approx 63$, so about one full beat fits in 0 to 70.
+- $F_0 = 1$, $\omega = 1$: resonance, $x = \dfrac{F_0}{2}\,t\sin t$. Amplitude grows linearly without bound (about 20 at $t = 40$; checked numerically).
+- With damping the growth stops: amplitude levels off at a finite value (steady state) after the transient dies out. At $\omega = 1$ the steady-state amplitude is $F_0/\zeta$, so about 10 for $\zeta = 0.1$.
+- Plots: sine wave; beats (fast wave in a slow envelope that touches zero); growing oscillation; damped version that levels off. Maximum amplitudes checked in Python, not run in MATLAB.
+
+</details>
+
+
+
+\newpage
+
+
+## Contents
+
+- [HO — Sample Final: Infectious World War Z and Bacteria Growth](#ho--sample-final-infectious-world-war-z-and-bacteria-growth)
+  - [Final exam learning outcomes](#final-exam-learning-outcomes)
+  - [Part 1: Infectious World War Z](#part-1-infectious-world-war-z)
+  - [Part 2: Bacteria Growth and Interpretation](#part-2-bacteria-growth-and-interpretation)
+
+## Grading Rubric - Handout (100 pts)
+
+| Handout | Pts | Source | Notebook link |
+|---|---|---|---|
+| Sample Final (extra credit Wk14) | 100 | Canvas HO | [HO — Sample Final: Infectious World War Z and Bacteria Growth](#ho--sample-final-infectious-world-war-z-and-bacteria-growth) |
+
+## HO — Sample Final: Infectious World War Z and Bacteria Growth
+
+> **Source:** Week 14 handout `SwineOutbreak-2.docx`, "Practice for hands-on portion of Final".
+
+### Final exam learning outcomes
+
+1. Synthesize knowledge of multi-dimensional arrays (matrices) from class and apply it to perform basic matrix operations, including definition and indexing.
+2. Demonstrate basic understanding of repetitive tools, specifically `for` loops, in matrix operations.
+3. Demonstrate plotting abilities with x-y and semi-log plots.
+
+### Part 1: Infectious World War Z
+
+**Problem:** An infectious swine disease threatens a U.S. outbreak. The CDC needs enough vaccine for the first 10 hours of the outbreak. One infected person needs a 0.5 ml high dose every hour for 10 hours. Each next generation of infected people also needs 0.5 ml every hour. Spread: one infected person gets a dose at hour 0, then visits one other person in the first hour. That gives 2 more dosages in hour 1, for a total of 3 (the one at hour 0 plus two at hour 1). These two each pick up one person, so 4 in contact at hour 2, then 8, 16, and so on, doubling every hour. Using loops in MATLAB, find the total quantity of vaccine needed each hour for the 10-hour outbreak, then plot the data on a semi-log plot. A student wrote the code below on the final: how would one plot it on a semi-log plot without capturing the data?
+
+<details><summary>Student code and what is wrong with it</summary>
+
+```matlab
+x=-1; y=1;
+total=0; totalvalue = 0; loopHour = 0;
+for i = 0:12
+if i<1
+totalvalue = total +y
+else
+totalvalue = (total + y)-1;
+total = totalvalue +1;
+loopHour = loopHour + 1;
+x=x+1;
+y=2^x;
+fprintf('Entering loop #%d\n', loopHour )
+fprintf('Hour is %d Victims are %d\n',i-2,totalvalue)
+fprintf('Total accumulated nationwide need for vaccine in ml is %d\n',totalvalue*.5 )
+fprintf('End of loop #%d\n', loopHour )
+endif
+endfor
+```
+
+- Nothing is stored: `totalvalue` and `y` are scalars that are overwritten on every pass, so at the end only the last value exists. To plot, store each hour in a vector and index it with the loop counter.
+- `endif` and `endfor` are Octave. MATLAB wants plain `end`.
+- Offsets `x=-1`, `i-2`, `-1` and the 13 passes (`0:12`) are workarounds to make the printed hours line up. Loop over the hours themselves (`0:10`).
+- The `if i<1` branch only prints `totalvalue = 1` and skips everything else, so the first pass is wasted.
+- Its printed results are right: hour 1 gives 3 victims and 1.5 ml, hour 2 gives 7 and 3.5, hour 10 gives 2047 and 1023.5.
+
+</details>
+
+<details><summary>Solution</summary>
+
+```matlab
+hours = 0:10;
+victims = zeros(size(hours));       % preallocate one slot per hour
+total = 0;                          % victims so far
+new = 1;                            % newly reached this hour: 1, 2, 4, 8, ...
+for k = 1:length(hours)
+    total = total + new;            % add this hour's new victims
+    victims(k) = total;             % store, indexed by the loop counter
+    new = 2*new;                    % doubles every hour
+end
+ml = 0.5*victims;                   % 0.5 ml per victim
+for k = 1:length(hours)
+    fprintf('Hour %2d:  victims %5d   vaccine needed %7.1f ml\n',hours(k),victims(k),ml(k))
+end
+figure
+semilogy(hours,ml,'o-')
+grid on
+xlabel('Hour'), ylabel('Vaccine needed (ml)')
+title('Vaccine needed per hour, semi-log scale')
+
+Hour  0:  victims     1   vaccine needed     0.5 ml
+Hour  1:  victims     3   vaccine needed     1.5 ml
+Hour  2:  victims     7   vaccine needed     3.5 ml
+Hour  3:  victims    15   vaccine needed     7.5 ml
+Hour  4:  victims    31   vaccine needed    15.5 ml
+Hour  5:  victims    63   vaccine needed    31.5 ml
+Hour  6:  victims   127   vaccine needed    63.5 ml
+Hour  7:  victims   255   vaccine needed   127.5 ml
+Hour  8:  victims   511   vaccine needed   255.5 ml
+Hour  9:  victims  1023   vaccine needed   511.5 ml
+Hour 10:  victims  2047   vaccine needed  1023.5 ml
+```
+
+![Part 1 — vaccine needed per hour (semi-log) (MATLAB output)](media/ho_sample_final_Part_1_Infectious_World_War_Z_fig1.png)
+
+
+- Victims after hour h are $2^{h+1} - 1$ (1, 3, 7, 15, ...), doubling plus one. Vaccine needed in hour h is 0.5 ml times the number of victims, up to 1023.5 ml at hour 10. Assumption: every victim is dosed every hour, as the student's program does.
+- Storing `victims(k)` is what makes the plot possible. `semilogy(hours,ml)` then gives a straight line, because exponential growth is a straight line when the y-axis is logarithmic.
+- Plot: straight line rising from 0.5 to 1023.5 on a log y-axis, one marker per hour.
+- Sample plots on the handout: `X = -2:0.5:10; Y = exp(X/2); plot(X,Y)` shoots off the scale, `semilogy(X,Y)` gives a straight line.
+- Outputs computed, not run in MATLAB.
+
+</details>
+
+### Part 2: Bacteria Growth and Interpretation
+
+**Problem:** The population of a bacteria culture is $P = \dfrac{1000}{a}e^{0.5\,a\,t}$ (MATLAB: `P = 1000/a*exp(.5*a*t)`). Create a plot of how the population behaves for different values of $a$ between 1 and 2 in steps of 0.1 ($a = 1, 1.1, 1.2, \ldots, 2$) and plot all of them on the same figure (11 different functions). Hint: before the `for` loop use `figure` to create a new figure window and `hold on` to keep all plots on the same figure. To submit: a 1-page PDF with screen shots showing the code and results. (The handout's sample plot uses $0 \le t \le 5$ hours, y-axis "Bacteria Population, P(t)", x-axis "Time (hours)", grid, and a legend "a = 1.0" through "a = 2.0".)
+
+<details><summary>Solution</summary>
+
+```matlab
+t = linspace(0,5,200);                  % time in hours
+figure
+hold on
+for a = 1:0.1:2
+    P = 1000/a*exp(0.5*a*t);
+    plot(t,P,'DisplayName',sprintf('a = %.1f',a))
+end
+hold off
+grid on
+xlabel('Time (hours)')
+ylabel('Bacteria Population, P(t)')
+legend('Location','northwest')
+```
+
+![Part 2 — bacteria population for different growth rates (MATLAB output)](media/ho_sample_final_Part_2_Bacteria_Growth_and_Interpretation_fig1.png)
+
+
+- Practice loop from the handout: `x = []; for i = 1:5, x(i) = i*2, end` gives `x = 2 4 6 8 10`.
+- At $t = 0$ the population is $1000/a$, so larger $a$ starts lower. All 11 curves cross near $t = 1.5$ hours where $P \approx 2100$ to 2200. After that larger $a$ grows faster: at $t = 5$, $a = 1$ gives 12182 and $a = 2$ gives 74207 (about 1.2e4 and 7.4e4, the top of the sample plot).
+- `1000/a*exp(...)` is evaluated left to right, so it is (1000/a) times the exponential.
+- Plot: 11 rising exponential curves, fanning out after t = 1.5. Recreate in MATLAB and screenshot code plus figure for the 1-page PDF. Optional: `set(gca,'YScale','log')` shows the curves as straight lines.
+
+</details>
