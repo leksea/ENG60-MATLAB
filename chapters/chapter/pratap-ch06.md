@@ -1283,10 +1283,6 @@ for k = 2:length(theta)
 end
 ```
 
-![Figure 6.20 — a bead on a circular path leaves a trail](../../media/pratap_ch06_fig6_20_bead_trail.png)
-
-*Fig. 6.20 (p. 224): the bead and its trail around the circle.*
-
 **Example 3: A bar pendulum swings in 2-D**
 
 - Pendulum ODE: $\ddot{\theta} + \sin\theta = 0$. Solved by Euler's method inside the animation loop.
