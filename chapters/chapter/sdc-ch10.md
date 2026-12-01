@@ -193,11 +193,9 @@ f(x) = -83.31$x^7$ + 3173$x^6$ + 7351$x^5$ - 6261$x^4$ - 16370$x^3$ + 2738$x^2$ 
 - Click to expand the fitting options in the central panel of the Curve Fitting Tool. On your own: scroll down and examine the full list.
 - Types in the list: Polynomial, Custom Equation, Exponential, Fourier, Gaussian, Interpolant, Linear Fitting, Polynomial, Power.
 
-![Figure 10.8 — Fitting Types Expanded](../../media/ch10_fig_10_8.png)
 
 - Click **Exponential**.
 
-![Figure 10.9 — Exponential Growth Fit for Computer Use Data](../../media/ch10_fig_10_9.png)
 
 - Model form f(x) = a*exp(b*x). R-square = 0.9842.
 - Still a pretty good fit statistically. But it reflects a belief that the rate of change in households with computers keeps increasing. In fact we would expect market saturation to slow the rate over time.
