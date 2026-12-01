@@ -362,7 +362,6 @@ y4 =
 - x = 13, y4 = 3.322651899999999 (3322 F).
 - Tip: more or fewer decimals in the Command Window with the `format` command.
 
-![Figure 10.17 — Equation with 4th Order Coefficients in the Editor](../../media/ch10_fig_10_17.png)
 
 **On your own:** change x to 5, run `curve4` again: y4 = 1.845237500000000. Try x = 1: y4 = 0.012427900000000.
 
@@ -405,7 +404,6 @@ y5 =
    1.441723399999984
 ```
 
-![Figure 10.18 — Equation with 5th Order Coefficients in the Editor](../../media/ch10_fig_10_18.png)
 
 - x = 13: y5 = 1.441723399999984 vs curve4 y4 = 3.322651899999999. Data is in thousands of degrees, so this difference is very significant for predictions.
 - Try `curve5` with x = 1 then x = 5:
