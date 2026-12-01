@@ -496,7 +496,7 @@ raw =
     [12]     'December'     [        20]
 ```
 
-![Fig. 2.13 output: bar graph of average Tmax by month (stand-in data)](../../media/pratap_greyscan_fig2_13_bar.png)
+![Fig. 2.13 output: bar graph of average Tmax by month (stand-in data)](../../media/pratap_greyscan_fig2_9_13.png)
 
 **Data warning:** the book's `TempData.m` and `TempData.xls` are not in the scans, and only five of the twelve temperatures are printed.
 
