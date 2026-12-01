@@ -348,17 +348,31 @@ plot(x,y)
 <details><summary>Solution</summary>
 
 File not available. Solution: 
-1. Home, **Import Data**, open `Mortality-1.xlsx`.
-2. Select only the 16 numeric cells in the Finland row, **Import Selection**.
+1. Download data from https://pxdata.stat.fi/PxWeb/pxweb/en/StatFin/StatFin__kuol/12ag.px/chart/chartViewLine/
+2. Import data into Matlab.
 
 ```matlab
-years = 2000:2015;
-finland = finland(:)';        % name from the Import Tool, make it a row
-plot(years, finland)
-title('Mortality data for Finland')
-xlabel('Year')
-ylabel('Value from Mortality-1.xlsx')
+T = readmatrix('12ag_20261201-045448.xlsx', 'Range', 'D3:AW4');
+Year   = T(1,:)';          % 1980 ... 2025
+Deaths = T(2,:)';
+
+scatter(Year, Deaths), hold on
+for deg = 2:6
+    [p, S, mu] = polyfit(Year, Deaths, deg);          % centered and scaled
+    fit = polyval(p, Year, S, mu);
+    SSE = sum((Deaths - fit).^2);
+    R2  = 1 - SSE/sum((Deaths - mean(Deaths)).^2);
+    fprintf('deg %d: SSE = %.4g, R-square = %.4f\n', deg, SSE, R2)
+    if ismember(deg, [2 3 6])
+        tt = linspace(1980, 2025, 300);
+        plot(tt, polyval(p, tt, S, mu), 'LineWidth', 2, 'DisplayName', sprintf('Degree %d', deg))
+    end
+end
+hold off
+xlabel('Year'), ylabel('Deaths per year')
+legend('Box', 'off')
 ```
+![Exercise 9.4 — y = x^3 - 12x (MATLAB output)](../../media/sdc_ch09_Exercise9_5_fig1.png)
 
 </details>
 
