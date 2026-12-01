@@ -106,18 +106,9 @@ Fit a curve:
 
 Results panel, upper portion:
 
-```text
-Linear model Poly1:
-f(x) = p1*x + p2
-Coefficients (with 95% confidence bounds):
-p1 = 1252 (1153, 1351)
-p2 = -2.396e+06 (-2.595e+06, -2.198e+06)
-```
 
-- Fit form `f(x) = p1*x + p2`, then specific coefficients for your data.
-- 1st degree polynomial fit: f(x) = 1252x - 2396000.
+- 1st degree polynomial fit: f(x) = 446*x-2.783e+06
 - Goodness of Fit (lower part of Results panel) $\rightarrow$ next section.
-- Tip: more on polynomial order later in this chapter. Wikipedia also has it.
 
 #### Key Terms
 
