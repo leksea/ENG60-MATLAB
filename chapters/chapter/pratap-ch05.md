@@ -157,7 +157,7 @@ a =
 ![Section 5.2.2 — linear fit of force vs displacement (MATLAB output)](../../media/pratap_ch05_5_2_2_fig1.png)
 
 
-- Slope a(1) is the spring constant in N/mm. The figure in the book is labeled K = 0.0032783 N/mm. Mine from the transcribed table is 0.00327. Check with your own run (computed, not run in MATLAB).
+- Slope a(1) is the spring constant in N/mm. The figure in the book is labeled K = 0.0032783 N/mm.
 - Rule of thumb: order above 4 or 5 is rarely needed. If the data looks exponential, convert to a log scale and fit a straight line.
 
 #### 5.2.3 Least squares curve fitting
