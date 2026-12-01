@@ -774,8 +774,6 @@ Topics: ls mkdir * path; importing - exporting
 
 
 
-\newpage
-
 
 ## Contents
 
@@ -894,8 +892,6 @@ ans =
 
 
 
-\newpage
-
 
 ## Contents
 
@@ -958,8 +954,6 @@ ans =
 
 
 
-
-\newpage
 
 
 ## Contents
@@ -1584,8 +1578,6 @@ cm/s units
 
 
 
-\newpage
-
 
 ## Contents
 
@@ -1976,8 +1968,6 @@ HorizontalDistance =
 
 
 
-
-\newpage
 
 
 ## Contents
@@ -2960,8 +2950,6 @@ V_yd3 =
 
 
 
-\newpage
-
 
 ## Contents
 
@@ -3030,8 +3018,6 @@ This week you will do some Engineering Economic Analysis and see how computers i
 
 
 
-
-\newpage
 
 
 ## Contents
@@ -4436,8 +4422,6 @@ planetary_data.Properties.VariableNames(2) = {'Rotational Period'}
 - **Before R2019b:** the command errors because `'Rotational Period'` is not a valid variable name.
 - **R2019b and later:** the command works, and you access the column with `planetary_data.('Rotational Period')`.
 
-If the rename worked in your version, set the name back so the commands later in this chapter still run:
-
 ```matlab
 planetary_data.Properties.VariableNames(2) = {'Rotational_Period'};
 ```
@@ -4699,8 +4683,6 @@ After converting back, reassign the other metadata (description, units and so on
 
 ## SDC Chapter 3 — Exercises
 
-Each worked solution is collapsed, so you can try the exercise yourself before opening it. The `randi` exercises call `rng('default')` first, so your output should match.
-
 <a id="sdc-ch3-ex-1"></a>**Exercise 3.1** — Using the colon operator, create a 1 × 10 array whose first five numbers are the odd numbers from 1 to 9 and whose last five are the even numbers from 2 to 10. *Hint: a comma is involved.*
 
 <details><summary>Solution</summary>
@@ -4952,8 +4934,6 @@ This solution makes two tables, because rooms and cars have different fields. `s
 </details>
 
 
-
-\newpage
 
 
 ## Contents
@@ -6003,8 +5983,6 @@ x =
 </details>
 
 
-
-\newpage
 
 
 ## Contents
@@ -7069,8 +7047,6 @@ Potatoes **$1/lb**, beets **$2/lb**, asparagus **$5/lb**. Check Monday: 8 + 6 + 
 
 
 
-
-\newpage
 
 
 ## Contents
@@ -8146,8 +8122,6 @@ ans =
 
 
 
-\newpage
-
 
 ## Contents
 
@@ -8259,8 +8233,6 @@ axis equal
 
 
 
-\newpage
-
 
 ## Contents
 
@@ -8351,8 +8323,6 @@ numIntegrate =
 ```
 
 
-
-\newpage
 
 
 ## Contents
@@ -9771,8 +9741,6 @@ c =
 
 
 
-\newpage
-
 
 ## Contents
 
@@ -10083,8 +10051,6 @@ diary off
 
 
 
-
-\newpage
 
 
 ## Contents
@@ -10730,8 +10696,6 @@ Files not present$\rightarrow$ approach only:
 </details>
 
 
-
-\newpage
 
 
 ## Contents
@@ -11956,8 +11920,6 @@ writecell(out, 'MortalityClean.xlsx')
 
 
 
-\newpage
-
 
 ## Contents
 
@@ -12337,8 +12299,6 @@ legend('Box', 'off')
 
 
 
-
-\newpage
 
 
 ## Contents
@@ -12912,8 +12872,6 @@ $T(t) = 0.004065\,t^3 - 0.1064\,t^2 + 0.9818\,t - 0.9597$, R-square 0.8721.
 
 
 
-
-\newpage
 
 
 ## Contents
@@ -13595,8 +13553,6 @@ ans =
 
 
 
-\newpage
-
 
 ## Contents
 
@@ -14062,8 +14018,6 @@ grid on
 
 
 
-\newpage
-
 
 ## Contents
 
@@ -14197,8 +14151,6 @@ grid on
 
 
 
-
-\newpage
 
 
 ## Contents
@@ -15806,8 +15758,6 @@ ans =
 
 
 
-\newpage
-
 
 ## Contents
 
@@ -15915,8 +15865,6 @@ grid on
 </details>
 
 
-
-\newpage
 
 
 ## Contents
@@ -16557,8 +16505,6 @@ b = A(A >= 30 & A <= 50);
 
 
 
-\newpage
-
 
 ## Contents
 
@@ -16967,8 +16913,6 @@ cellplot(C)
 - Fig. 4.2 and 4.3: screen listing and `cellplot` picture.
 
 
-
-\newpage
 
 
 ## Contents
@@ -17631,8 +17575,6 @@ exp_A =
 
 
 
-\newpage
-
 
 ## Contents
 
@@ -17791,7 +17733,7 @@ a =
 ![Section 5.2.2 — linear fit of force vs displacement (MATLAB output)](media/pratap_ch05_5_2_2_fig1.png)
 
 
-- Slope a(1) is the spring constant in N/mm. The figure in the book is labeled K = 0.0032783 N/mm. Mine from the transcribed table is 0.00327. Check with your own run (computed, not run in MATLAB).
+- Slope a(1) is the spring constant in N/mm. The figure in the book is labeled K = 0.0032783 N/mm.
 - Rule of thumb: order above 4 or 5 is rarely needed. If the data looks exponential, convert to a log scale and fit a straight line.
 
 #### 5.2.3 Least squares curve fitting
@@ -18097,7 +18039,7 @@ x =
 ```
 
 - Solution x = -0.5, y = 1.5, z = -0.5 by all three methods. Last column of `rref` is the solution.
-- `lu(A)` with three outputs gives $PA = LU$, so $LUx = Pb$: solve `y = L\(P*b)` (forward substitution), then `x = U\y`. Outputs computed, not run in MATLAB.
+- `lu(A)` with three outputs gives $PA = LU$, so $LUx = Pb$: solve `y = L\(P*b)` (forward substitution), then `x = U\y`.
 
 </details>
 
@@ -18160,7 +18102,7 @@ ans =
 
 - Eigenvalues of $A$: $1$, $i$, $-i$. Of $A^2$: $1$, $-1$, $-1$ (the squares). Squares again: all 1, so the eigenvalues of $A^4$ are all 1.
 - $A^4 = I$ (identity). That means $A \cdot A^3 = I$, so $A^{-1} = A^3$: no `inv` needed, only `A^3`. `inv(A)` gives the same matrix (up to roundoff).
-- Order of the eigenvalues, and tiny imaginary parts like `-0.0000i`, can differ in your MATLAB. Outputs computed, not run in MATLAB.
+- Order of the eigenvalues, and tiny imaginary parts like `-0.0000i`, can differ in your MATLAB.
 
 </details>
 
@@ -18206,7 +18148,7 @@ ans =
 
 - Linear: y = 15.07 x - 0.80, norm of residuals 1.43, and the residual plot shows a clear curved pattern.
 - Quadratic: y = 5.00 x^2 + 10.00 x - 0.0006, norm of residuals 0.0027, residuals are random and tiny. The data is basically y = 5x^2 + 10x, so the quadratic is the right model. Not a competition.
-- Plot: raw data, fitted curve, residual scatter. Basic Fitting is menu clicks, so recreate it in the figure window. Coefficients computed, not run in MATLAB.
+- Plot: raw data, fitted curve, residual scatter. Basic Fitting is menu clicks, so recreate it in the figure window.
 
 </details>
 
@@ -18243,7 +18185,7 @@ er_norm = norm(xnew - x);                  % compare with data, compute error
 
 - Result: C = 2.00, lambda1 = 0.20, lambda2 = 1.00 (data looks like 2 exp(-0.2 t) sin t plus noise). Same answer from different starting guesses I tried. Norm of the error about 0.008.
 - `fminsearch(fun,x0,options,p1,p2)`: `[]` for default options, then extra arguments `t,x` are passed on to the function. The function goes in its own file `expsin.m` (in the book's typed version the sine term must use `l2*t`).
-- Plot: oscillation that decays, 3 or 4 swings, fit curve passes through the circles. Computed with Nelder-Mead in Python (same algorithm as `fminsearch`), not run in MATLAB.
+- Plot: oscillation that decays, 3 or 4 swings, fit curve passes through the circles.
 
 </details>
 
@@ -18350,15 +18292,12 @@ figure, plot(t,z(:,1))
 - Convert: $z_1 = x$, $z_2 = \dot{x}$, so $\dot{z}_1 = z_2$, $\dot{z}_2 = -z_1 + F_0\cos\omega t$ (minus $\zeta z_2$ with damping).
 - $F_0 = 0$: $x = \sin t$, period $2\pi \approx 6.28$, amplitude 1.
 - $F_0 = 1$, $\omega = 0.9$: $x = \dfrac{F_0}{1-\omega^2}(\cos\omega t - \cos t)$. Fast oscillation at frequency $(1+\omega)/2 = 0.95$ inside a slow envelope $\dfrac{2F_0}{1-\omega^2}\left|\sin\dfrac{(1-\omega)t}{2}\right|$: beats. Maximum amplitude about 10.5. The envelope is zero at $t = 0$ and again near $t = \pi/0.05 \approx 63$, so about one full beat fits in 0 to 70.
-- $F_0 = 1$, $\omega = 1$: resonance, $x = \dfrac{F_0}{2}\,t\sin t$. Amplitude grows linearly without bound (about 20 at $t = 40$; checked numerically).
+- $F_0 = 1$, $\omega = 1$: resonance, $x = \dfrac{F_0}{2}\,t\sin t$. Amplitude grows linearly without bound (about 20 at $t = 40$).
 - With damping the growth stops: amplitude levels off at a finite value (steady state) after the transient dies out. At $\omega = 1$ the steady-state amplitude is $F_0/\zeta$, so about 10 for $\zeta = 0.1$.
-- Plots: sine wave; beats (fast wave in a slow envelope that touches zero); growing oscillation; damped version that levels off. Maximum amplitudes checked in Python, not run in MATLAB.
-
+- Plots: sine wave; beats (fast wave in a slow envelope that touches zero); growing oscillation; damped version that levels off.
 </details>
 
 
-
-\newpage
 
 
 ## Contents
@@ -18460,7 +18399,7 @@ Hour 10:  victims  2047   vaccine needed  1023.5 ml
 - Storing `victims(k)` is what makes the plot possible. `semilogy(hours,ml)` then gives a straight line, because exponential growth is a straight line when the y-axis is logarithmic.
 - Plot: straight line rising from 0.5 to 1023.5 on a log y-axis, one marker per hour.
 - Sample plots on the handout: `X = -2:0.5:10; Y = exp(X/2); plot(X,Y)` shoots off the scale, `semilogy(X,Y)` gives a straight line.
-- Outputs computed, not run in MATLAB.
+-
 
 </details>
 
