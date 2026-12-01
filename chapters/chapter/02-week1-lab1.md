@@ -23,7 +23,7 @@ should return `25`.
 
 Once comfortable with the basic operations from the slides, the lab moves on to computations and symbolic algebra in MATLAB (or Octave, if MATLAB isn't installed).
 
-![Basic operators & command reference](../media/lab1_operators_ref.png)
+![Basic operators & command reference](../../media/lab1_operators_ref.png)
 
 Useful commands to memorize (used frequently throughout the course):
 
