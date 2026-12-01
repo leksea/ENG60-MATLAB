@@ -248,7 +248,18 @@ t
 - Script `ratecurve.m` = starting point for generating the rate of change curves. **On your own:** load `ratecurve.m`.
 - Data file `heatTreatCoeff.mat` = coefficients copied and pasted from the curve fit table of the previous chapter. `ratecurve.m` loads it. May need to set the path to your datafiles, or copy `heatTreatCoeff.mat` into your current folder.
 
+
 ```matlab
+Time = [1 2 3 4 5 6 7 3.5 4.2 8 10 11 12]';
+Temperature = [0.101 0.466 1.03 1.8 2.22 2.04 2.3 0.9 1.5 1.8 1.99 2.8 2.406]';
+
+HeatTreatCoef = zeros(6,7);          % row n = coefficients of the nth-order fit
+for n = 1:6
+    p = polyfit(Time, Temperature, n);
+    HeatTreatCoef(n, 1:n+1) = p;     % highest power first, zeros pad the rest
+end
+save('heatTreatCoeff.mat', 'HeatTreatCoef')
+
 % Don't forget to load ('heatTreatCoeff.mat') from the datafiles
 load('heatTreatCoeff.mat')
 
