@@ -295,13 +295,13 @@ p4 = -0.9597 (-2.171, 0.2514)
 - R-square improved (0.847 $\rightarrow$ 0.8721) and visually the 3rd order fit matches the points better.
 - **On your own:** add the fits for the fourth, fifth and sixth order polynomials. Table of Fits (Figure 10.16):
 
-| Fit | Fit type | SSE | R-square | DFE | Adj R-sq | RMSE | # Coeff |
-|---|---|---|---|---|---|---|---|
-| Heat Treat Poly 2 | poly2 | 1.181 | 0.8470 | 10 | 0.8165 | 0.3437 | 3 |
-| Heat Treat Poly 3 | poly3 | 0.9878 | 0.8721 | 9 | 0.8295 | 0.3313 | 4 |
-| Heat Treat Poly 4 | poly4 | 0.9168 | 0.8813 | 8 | 0.8220 | 0.3385 | 5 |
-| Heat Treat Poly 5 | poly5 | 0.5668 | 0.9266 | 7 | 0.8742 | 0.2846 | 6 |
-| Heat Treat Poly 6 | poly6 | 0.3284 | 0.9575 | 6 | 0.9150 | 0.2340 | 7 |
+| Fit | Fit type | Equation | SSE | R-square | DFE | Adj R-sq | RMSE | # Coeff |
+|---|---|---|---|---|---|---|---|---|
+| Heat Treat Poly 2 | poly2 | y = -0.02871x² + 0.5729x - 0.4151 | 1.181 | 0.8470 | 10 | 0.8165 | 0.3437 | 3 |
+| Heat Treat Poly 3 | poly3 | y = 0.004065x³ - 0.1064x² + 0.9818x - 0.9597 | 0.9878 | 0.8721 | 9 | 0.8295 | 0.3313 | 4 |
+| Heat Treat Poly 4 | poly4 | y = 0.0008579x⁴ - 0.01787x³ + 0.07824x² + 0.4089x - 0.4577 | 0.9168 | 0.8813 | 8 | 0.8220 | 0.3385 | 5 |
+| Heat Treat Poly 5 | poly5 | y = -0.0007062x⁵ + 0.02394x⁴ - 0.2925x³ + 1.52x² - 2.774x + 1.703 | 0.5668 | 0.9266 | 7 | 0.8742 | 0.2846 | 6 |
+| Heat Treat Poly 6 | poly6 | y = -0.000235x⁶ + 0.008337x⁵ - 0.1103x⁴ + 0.6743x³ - 1.958x² + 2.956x - 1.474 | 0.3284 | 0.9575 | 6 | 0.9150 | 0.2340 | 7 |
 
 ![Figure 10.16 — Sixth Order Polynomial Fit of Temperature (T) at Time (t)](../../media/ch10_fig_10_16.png)
 
