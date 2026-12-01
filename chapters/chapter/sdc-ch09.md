@@ -33,7 +33,7 @@
 | `#2 Graph y=2X-X^2` | 5 | P.202 | [Ex 9.2](#sdc-ch9-ex-2) |
 | `#3 Graph y=sqrt(x-1)` | 5 | P.202 | [Ex 9.3](#sdc-ch9-ex-3) |
 | `#4 Graph y=x^3-12x` | 5 | P.202 | [Ex 9.4](#sdc-ch9-ex-4) |
-| #5 Graph Mortality-1.xlsx | 5 | P202 | [Ex 9.5](#sdc-ch9-ex-5) |
+| `#5 Graph Mortality-1.xlsx` | 5 | P202 | [Ex 9.5](#sdc-ch9-ex-5) |
 
 ## SDC Chapter 9 — Plotting and Data Visualization
 
