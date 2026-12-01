@@ -572,7 +572,7 @@ ans =
 
 - Linear: y = 15.07 x - 0.80, norm of residuals 1.43, and the residual plot shows a clear curved pattern.
 - Quadratic: y = 5.00 x^2 + 10.00 x - 0.0006, norm of residuals 0.0027, residuals are random and tiny. The data is basically y = 5x^2 + 10x, so the quadratic is the right model. Not a competition.
-- Plot: raw data, fitted curve, residual scatter. Basic Fitting is menu clicks, so recreate it in the figure window. Coefficients computed, not run in MATLAB.
+- Plot: raw data, fitted curve, residual scatter.
 
 </details>
 
