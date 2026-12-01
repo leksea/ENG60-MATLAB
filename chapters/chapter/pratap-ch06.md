@@ -1257,10 +1257,6 @@ for k = 2:length(theta)                     % cycle through all positions
 end
 ```
 
-![Figure 6.19 — a bead on a circular path](../../media/pratap_ch06_fig6_19_bead.png)
-
-*Fig. 6.19 (p. 223): snapshot of the animation, one bead on the circle.*
-
 **Example 2: The bead going around a circular path leaves its trail**
 
 - Draw the bead twice: bead (big marker) and a point at each location with `erasemode` `none`, so the previous positions stay and make a trail.
