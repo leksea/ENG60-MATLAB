@@ -91,7 +91,7 @@ Topics: SDC Ch1 - Intro Load; Load Bearing data  Save; Running the Script Vt; Co
 
 ### 1.1 The MATLAB Screen
 
-![Figure 1.1 — The MATLAB Application Desktop](../media/ch1_matlab_screen.png)
+![Figure 1.1 — The MATLAB Application Desktop](../../media/ch1_matlab_screen.png)
 
 | Part | Where | Does |
 |---|---|---|
@@ -116,7 +116,7 @@ ans =
 
    454
 ```
-![Figure 1.2 — The Command Window](../media/ch1_command_window.png)
+![Figure 1.2 — The Command Window](../../media/ch1_command_window.png)
 
 - No variable named $\rightarrow$ MATLAB makes **`ans`** and shows it in the Workspace.
 
@@ -156,9 +156,9 @@ ans =
 3. **Numeric format** drop-down $\rightarrow$ **long**.
 4. **Apply** $\rightarrow$ **OK**.
 
-![Figure 1.3 — The Preferences Dialog Box](../media/ch1_home_settings.png)
+![Figure 1.3 — The Preferences Dialog Box](../../media/ch1_home_settings.png)
 
-![Numeric format drop-down](../media/ch1_numeric_settings.png)
+![Numeric format drop-down](../../media/ch1_numeric_settings.png)
 
 ```matlab
 >> 1/3
@@ -194,7 +194,7 @@ format long
 4. Scroll down for the full list of options (Figure 1.6).
 5. Click **X** to close.
 
-![Figure 1.4 — Help Browser Search Box](../media/ch1_help.png)
+![Figure 1.4 — Help Browser Search Box](../../media/ch1_help.png)
 
 
 **Help from the prompt:**
@@ -249,7 +249,7 @@ clear
 2. Select **datafiles-matlab** $\rightarrow$ current folder, or use **Browse for folder**.
 3. Double-click **bearingdata.mat**.
 
-![Figure 1.5 — Browsing to a Folder](../media/ch1_files.png)
+![Figure 1.5 — Browsing to a Folder](../../media/ch1_files.png)
 
 - Double-click runs `load` for you (Figure 1.5). Same as typing:
 
@@ -326,7 +326,7 @@ save('bearingdata_grams', 'data_grams')
 - Press the **Up Arrow** key $\rightarrow$ list of earlier commands above the prompt (Figure 1.6).
 - Up/down to pick one $\rightarrow$ it appears at the prompt $\rightarrow$ edit $\rightarrow$ **Enter**. Great for fixing typos.
 
-![Figure 1.6 — Command History](../media/ch1_history.png)
+![Figure 1.6 — Command History](../../media/ch1_history.png)
 
 > **Tip:** MATLAB Online: Up Arrow still scrolls previous commands, but no history window.
 
@@ -431,7 +431,7 @@ edit terminal_velocity
 
 3. Prompt: file doesn't exist, create it? $\rightarrow$ **Yes**. File made in the current folder, `.m` extension.
 
-![Figure 1.7 — Command History](../media/ch1_editor.png)
+![Figure 1.7 — Command History](../../media/ch1_editor.png)
 
 > **Tip:** also **HOME** $\rightarrow$ **New** $\rightarrow$ **Script**. Then save it with a name.
 > **Note:** `edit` with an existing file name opens that file, so it's easy to overwrite one by accident.
@@ -481,7 +481,7 @@ comment, script, suppress display
 `edit`, `%`, `;`, `disp`
 
 ### 1.11 Running a Script, Saving & Closing
-![Figure 1.8 — Run Icon on the Editor Tab](../media/ch1_editor_script.png)
+![Figure 1.8 — Run Icon on the Editor Tab](../../media/ch1_editor_script.png)
 
 - Run: **Editor** tab $\rightarrow$ **Run**, or type the name:
 
