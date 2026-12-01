@@ -443,6 +443,7 @@ none listed
 ## SDC Chapter 10 — Exercises
 
 Using the data file `USPopulationData.xlsx`, where the population of the USA in 1920 was 106,461,000 and the population in 2010 was 310,232,863, answer the following questions.
+**Note: file not available, using the provided model.**
 
 <a id="sdc-ch10-ex-1"></a>**Exercise 10.1** — Projecting exponential growth, what will be the projected population of the USA in 2020?
 
