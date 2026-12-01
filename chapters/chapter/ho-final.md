@@ -236,4 +236,4 @@ President Jones, for your 50.00 kiloton blast at 500.00 miles, your particle con
 
 ## Optional: image of the explosion
 
-![Explosion](../../media/blast.png)
+![Explosion](../../media/blast.jpeg)
