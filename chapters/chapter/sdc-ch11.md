@@ -24,9 +24,9 @@
 | Item | Pts | SDC Book | Notebook link |
 |---|---|---|---|
 | `>> syms x; f(x) = sin(x); fplot(f)` | 5 | P.221 | [11.2 Getting Started with Sym Variables](#112-getting-started-with-sym-variables) |
-| `>> fplot (sin(x), '-.b')` | 5 | P.222 | - |
+| `>> fplot (sin(x), '-.b')` | 5 | P.222 | [11.2 Line style: fplot (sin(x), '-.b')](#sdc-ch11-linespec) |
 | Live Editor | 5 | P.223-30 | [11.3 The Live Editor: Velocity Formula](#113-the-live-editor-velocity-formula) |
-| `>>syms x;  p1 = .0008579` | 5 | P.230-31 | - |
+| `>>syms x;  p1 = .0008579` | 5 | P.230-31 | [11.7 Typing the coefficients by hand](#sdc-ch11-p1-poly) |
 | load ratecurve.m | 5 | P.232-33 | [11.7 Rate of Change Curves: ratecurve.m](#117-rate-of-change-curves-ratecurvem) |
 | `>> terminal_velocitySymUnits` | 5 | P.233-36 | [11.10 terminal_velocitySymUnits](#1110-terminal_velocitysymunits) |
 | **Exercises11  #1 - 5** |  |  |  |
@@ -91,6 +91,13 @@ fplot (f)
 - Plot window appears (Figure 11.1).
 
 ![Figure 11.1 — Plot of f(x) = sin x](../../media/ch11_fig_11_1.png)
+
+<a id="sdc-ch11-linespec"></a>**Line style:** add a line specification as the second argument of `fplot`. Here `'-.b'` gives a dash-dot blue line.
+
+```matlab
+syms x
+fplot (sin(x), '-.b')
+```
 
 #### Key Commands
 
@@ -244,22 +251,25 @@ t
 
 ![Figure 11.16 — Differential Curve for 4th Order Polynomial](../../media/ch11_fig_11_16.png)
 
+<a id="sdc-ch11-p1-poly"></a>**Typing the coefficients by hand** (from the 4th-order fit in Chapter 10, `curve4.m`), then taking the derivative:
+
+```matlab
+syms x
+p1 = .0008579;
+p2 = -.01787;
+p3 = .07824;
+p4 = .4089;
+p5 = -.4577;
+f = p1*x^4 + p2*x^3 + p3*x^2 + p4*x + p5;
+g = diff(f, x)
+fplot(g)
+```
+
 - Problems: typing all the coefficients each time, and the default plot starts at -5 = before the heat-treating process even started. Set the `fplot` range.
 - Script `ratecurve.m` = starting point for generating the rate of change curves. **On your own:** load `ratecurve.m`.
 - Data file `heatTreatCoeff.mat` = coefficients copied and pasted from the curve fit table of the previous chapter. `ratecurve.m` loads it. May need to set the path to your datafiles, or copy `heatTreatCoeff.mat` into your current folder.
 
-
 ```matlab
-Time = [1 2 3 4 5 6 7 3.5 4.2 8 10 11 12]';
-Temperature = [0.101 0.466 1.03 1.8 2.22 2.04 2.3 0.9 1.5 1.8 1.99 2.8 2.406]';
-
-HeatTreatCoef = zeros(6,7);          % row n = coefficients of the nth-order fit
-for n = 1:6
-    p = polyfit(Time, Temperature, n);
-    HeatTreatCoef(n, 1:n+1) = p;     % highest power first, zeros pad the rest
-end
-save('heatTreatCoeff.mat', 'HeatTreatCoef')
-
 % Don't forget to load ('heatTreatCoeff.mat') from the datafiles
 load('heatTreatCoeff.mat')
 
