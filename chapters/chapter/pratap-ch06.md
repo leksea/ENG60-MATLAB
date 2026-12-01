@@ -1386,11 +1386,6 @@ end
 ```
 
 
-![Figure 6.21 — bar pendulum animation with position and velocity data](../../media/pratap_ch06_fig6_21_pendulum_data.png)
-
-*Fig. 6.21 (p. 227): four panels: pendulum, tip position, displacement vs time, velocity vs time (and phase plane).*
-
-
 ## Pratap Chapter 6 — Exercises
 
 *The scan (Ch. 6-1, pp. 175-227) has no exercise pages.*
