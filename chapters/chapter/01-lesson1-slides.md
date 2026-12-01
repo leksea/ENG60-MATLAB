@@ -56,7 +56,7 @@ MATLAB is:
 
 Running MATLAB opens one or more windows. The primary one is the **MATLAB Desktop**, the main graphical user interface, which contains and manages all other MATLAB windows. Depending on configuration, some windows may or may not be visible — check the **View** menu.
 
-![MATLAB Desktop](../media/matlab_desktop.png)
+![MATLAB Desktop](../../media/matlab_desktop.png)
 
 **MATLAB Desktop windows:**
 
