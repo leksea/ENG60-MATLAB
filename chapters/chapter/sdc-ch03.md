@@ -1402,8 +1402,6 @@ planetary_data.Properties.VariableNames(2) = {'Rotational Period'}
 - **Before R2019b:** the command errors because `'Rotational Period'` is not a valid variable name.
 - **R2019b and later:** the command works, and you access the column with `planetary_data.('Rotational Period')`.
 
-If the rename worked in your version, set the name back so the commands later in this chapter still run:
-
 ```matlab
 planetary_data.Properties.VariableNames(2) = {'Rotational_Period'};
 ```
