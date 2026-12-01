@@ -94,7 +94,7 @@ sgtitle('Radioactive Particle Concentration vs. Time');
 
 ### Results
 
-![Concentration vs time: linear scale (left) and log scale (right)](media/ho_final_problem1.png)
+![Concentration vs time: linear scale (left) and log scale (right)](../../media/ho_final_problem1.png)
 
 ## Problem 2: Interactive Safety Zone Calculator
 
@@ -230,10 +230,10 @@ President Jones, for your 50.00 kiloton blast at 500.00 miles, your particle con
 
 ### Plot
 
-![Problem 2: particle concentration vs. distance, with the DANGER and WARNING cutoffs](media/ho_final_problem2.png)
+![Problem 2: particle concentration vs. distance, with the DANGER and WARNING cutoffs](../../media/ho_final_problem2.png)
 
 
 
 ## Optional: image of the explosion
 
-![Explosion](media/blast.png)
+![Explosion](../../media/blast.png)
