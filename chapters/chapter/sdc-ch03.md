@@ -1663,8 +1663,6 @@ After converting back, reassign the other metadata (description, units and so on
 
 ## SDC Chapter 3 — Exercises
 
-Each worked solution is collapsed, so you can try the exercise yourself before opening it. The `randi` exercises call `rng('default')` first, so your output should match.
-
 <a id="sdc-ch3-ex-1"></a>**Exercise 3.1** — Using the colon operator, create a 1 × 10 array whose first five numbers are the odd numbers from 1 to 9 and whose last five are the even numbers from 2 to 10. *Hint: a comma is involved.*
 
 <details><summary>Solution</summary>
