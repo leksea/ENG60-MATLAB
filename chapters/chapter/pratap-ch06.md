@@ -204,8 +204,6 @@ gtext('First 3 terms')
 gtext('in Taylor series')
 ```
 
-> **Note:** after Enter on `gtext`, click a location in the graphics window.
-
 ![Figure 6.2 — overlay plot with xlabel, ylabel, title, axis, text and gtext](../../media/pratap_ch06_fig6_2_overlay.png)
 
 *Fig. 6.2 (p. 180): $y_1 = \sin t$, $y_2 = t$, $y_3 = t - t^3/6 + t^5/120$.*
@@ -270,9 +268,7 @@ legend('sin(t)','linear approx.','fifth-order approx.')   % add legend
 | `stairs` | stair graph |
 | `stem` | stem graph |
 
-> **Note:** the scan lists `rose`, `scatter`, `semilogx`, `semilogy`, `stairs`, `stem` with the description text only (names cut off at the page edge). Names filled in from the descriptions and the example pages.
 
-Example scripts (pp. 184-188). Each block below is one example from the book's table. Fixed `plot` of each is in the figure shown on the page.
 
 ```matlab
 % fplot: f(t) = t sin t, 0 <= t <= 100  (function written in terms of x)
@@ -445,10 +441,6 @@ pcolor(Z), axis('off')
 shading interp
 ```
 
-> **Book typo:** in the scan the polar example reads `polar(t,r)` after `x = sqrt(abs(...))`; the variable must be `r`, so I wrote `r =`. Same for the `fill`, `bar`, `stairs` blocks. The book's `contour` header says |x| <= 5; the `contour` loop vector is `-5:.2:5`.
-
-> **Alert: plots in this section.** The book shows a plot for each of the 20 examples above (pp. 184-188). Run each block in MATLAB to recreate it. Nothing to transcribe: the scripts above are the whole content. See the figure list in the chat reply.
-
 ### 6.2 Using subplot for Multiple Graphs
 
 - `subplot(m,n,p)`: window divided into m by n subwindows, next plot goes in the p-th, counted row-wise.
@@ -495,9 +487,6 @@ shading interp
 - Elevation: vertical angle, positive above xy-plane.
 - Defaults: azimuth $-37.5^\circ$, elevation $30^\circ$.
 
-![Figure 6.4 — viewing angles azimuth and elevation](../../media/pratap_ch06_fig6_4_view_angles.png)
-
-*Fig. 6.4 (p. 190): diagram of azimuth and elevation (not a MATLAB plot).*
 
 - `view(90,0)`: viewer on positive x-axis, looking at the yz-plane = 2-D projection onto yz-plane.
 
@@ -511,7 +500,7 @@ subplot(2,2,4), plot3(x,y,z), view(90,0), grid
 
 ![Figure 6.5 — plot3, subplot and view: circular helix and its projections](../../media/pratap_ch06_fig6_5_helix_views.png)
 
-*Fig. 6.5 (p. 191): (a) default view, (b) XY projection `view(0,90)`, (c) XZ projection `view(0,0)`, (d) YZ projection `view(90,0)`. Labels and titles added as before. `grid` is in the figure but not in the book's command list.*
+*Fig. 6.5 (p. 191): (a) default view, (b) XY projection `view(0,90)`, (c) XZ projection `view(0,0)`, (d) YZ projection `view(90,0)`.*
 
 **`view(2)` and `view(3)`**
 
@@ -519,10 +508,6 @@ subplot(2,2,4), plot3(x,y,z), view(90,0), grid
 |---|---|---|
 | `view(2)` | `view(0,90)` | default 2-D view (xy-plane) |
 | `view(3)` | `view(-37.5,30)` | default 3-D view |
-
-> **Book typo:** the book says `view(2)` "shows the projection in the xz-plane". `view(0,90)` looks down the z-axis, so it is the xy-plane (and Fig. 6.5(b) is labeled XY).
-
-- `view(3)` shows a 2-D object in 3-D.
 
 ```matlab
 %---- script file to draw a filled circle and view it in 3D ----
@@ -596,9 +581,8 @@ title('Plot created by meshc')
 
 ![Figure 6.8 — surface plotted with mesh and meshc](../../media/pratap_ch06_fig6_8_mesh_meshc.png)
 
-*Fig. 6.8 (p. 195): left `mesh`, right `meshc`. In MATLAB they open as two figure windows (`figure(2)`).*
+*Fig. 6.8 (p. 195): left `mesh`, right `meshc`.*
 
-> **Note:** the formula is 0/0 at x = y = 0, but the 50-point grid has an even count so x = 0 is not a grid point and no NaN appears.
 
 **Shading and parametric surfaces**
 
@@ -627,8 +611,6 @@ fill3(X,Y,Z,fillcolor)
 view(120,30)
 ```
 
-> **Book note:** the matrices X, Y, Z for `fill3` were hard to read in the scan (signs and a few entries). Check them against the book page 196 before relying on this block.
-
 ```matlab
 % contour3: z = -5/(1 + x^2 + y^2), |x| <= 3, |y| <= 3
 x = linspace(-3,3,50);
@@ -652,8 +634,6 @@ surfl(Z)
 shading interp
 colormap hot
 ```
-
-> **Note (book):** `surf(X,Y,Z)` shows proper values on x and y axes. `surf(Z)` shows row and column indices of Z. Same for `mesh`, `contour3`, etc. Compare first and last figure in the book's table.
 
 ```matlab
 % mesh: z = -5/(1 + x^2 + y^2), |x| <= 3, |y| <= 3
@@ -737,7 +717,6 @@ r = sin(3*pi*z) + 2;
 cylinder(r), axis square
 ```
 
-> **Book typo:** the book writes `r = sin(3*pi+z) + 2`. From the formula $r = \sin(3\pi z) + 2$ it must be `3*pi*z` (the same typo appears in 6.5.1 below).
 
 ```matlab
 % slice: f = cos^2 x + sin^2 y - z^2, |x|,|y|,|z| <= 3
@@ -749,9 +728,6 @@ zv = [-2.5 0];
 slice(x,y,z,f,xv,yv,zv);
 ```
 
-> **Book note:** the slice planes in the book text read "x = -2 and 2, y = 2, z = -2.5 and 0"; the script has `xv = [-2 2.5]`. The scan is unclear whether it is `[-2 2]` or `[-2 2.5]`. Check page 200.
-
-> **Alert: plots in this section.** Fig. 6.1 is a UI screenshot; Figs. 6.2, 6.3, 6.5, 6.6, 6.8 and the catalog pages (196-200) are plots you can recreate with the code above.
 
 #### 6.3.4 Vector field and volumetric plots
 
@@ -787,8 +763,6 @@ y0 = [-2 -.5 .5 2 -2 2 -2 2 -2 -.5 .5 2 -.04 .01 -.01 .01];
 streamline(X,Y,U,V,x0,y0)
 axis square
 ```
-
-> **Book note:** the `x0`, `y0` start-point lists are partly unreadable in the scan (about 16 points each). Treat them as approximate and check book p. 202.
 
 ![Figure 6.9 — streamlines of the 2-D vector field](../../media/pratap_ch06_fig6_9_streamline2d.png)
 
@@ -826,8 +800,6 @@ yi = xi';                               % create uniformly spaced yi
                                         % v4 (MATLAB 4 griddata) method
 figure, surf(Xi,Yi,Zi)                  % plot the interpolated surface
 ```
-
-> **Book note:** the book's text says 50 random points but the script uses 100. The comment "show data as stem plot" is wrong, `scatter3` makes a scatter plot. Current MATLAB wants `griddata` with the `[xi,yi]` grid made by `meshgrid` and the output as a single matrix, e.g. `Zi = griddata(xv,yv,zv,Xi,Yi,'v4')`. Also the figure window: add `figure` before `surf` or the scatter plot is replaced.
 
 ![Figure 6.11 — interpolated surface](../../media/pratap_ch06_fig6_11_interp_surface.png)
 
@@ -896,7 +868,7 @@ get(h1,'linestyle')         % current line style
 - `set(handle)` lists settable properties and options.
 - `set(handle,'PropertyName','PropertyValue')`. String values in single quotes.
 
-Fig. 6.12 transcribed (Command Window text, no placeholder):
+Fig. 6.12:
 
 ```matlab
 t = linspace(0,pi,50);
@@ -933,8 +905,6 @@ set(hL) output (many more properties follow):
         ZData
 ```
 
-> **Book note:** Fig. 6.12 is the old MATLAB (6.x) property list (`EraseMode` is gone in current MATLAB, and `get(hL)` shows many more properties).
-
 **Example:** create line with handle, then `set` to change line style, thickness, data.
 
 ```matlab
@@ -951,7 +921,7 @@ set(hL,'ydata',yvec)
 
 ![Example — line with handle hL, dashed, thick with markers, ydata modified (4 panels)](../../media/pratap_ch06_hL_line_example.png)
 
-*p. 209: four stages of the plot (original, dashed, thick with circle markers, modified y data). The `yvec(15:20) = 0` indices are my reading of a blurry scan (`yvec(i5:20)`).*
+*p. 209: four stages of the plot (original, dashed, thick with circle markers, modified y data).*
 
 #### 6.4.4 Modifying an existing plot
 
@@ -977,8 +947,6 @@ set(hxl,'fontsize',20,'fontweight','bold')
 ![Figure 6.13 — Fig. 6.2 modified with Handle Graphics](../../media/pratap_ch06_fig6_13_modified_plot.png)
 
 *Fig. 6.13 (p. 210): result after running the script on Fig. 6.2.*
-
-> **Book note:** the indices `hline(7)`, `hline(6)`, `hline(3)` depend on the book's old child order. In current MATLAB check the order with `get(hline,'type')` (children are still listed last-created-first). The book's 7 children: 3 lines + 4 text objects.
 
 **Understanding a vector of handles**
 
@@ -1041,8 +1009,6 @@ set(polarch(1),'linewidth',3)           % set the line width of the first child
 
 *Fig. 6.14 (p. 213): sine plot with an inset of $(\sin t)^2$ and a polar plot.*
 
-> **Book typo:** the scan reads `t = limspace(0,2*pi)` and `polar(t,y./t)`. I wrote `linspace`. In the inset, the `fill(t,y.^2,'r')` ylabel string `'(sin t)^2'` is my reading of the scan.
-
 **Example 2: Fun with spirals**
 
 - Spiral $r(\theta) = e^{-\theta/10}$, $0 \le \theta \le 8\pi$, filled, in 4 differently sized axes. Same data, smaller spirals because of axes size.
@@ -1078,8 +1044,6 @@ set(h4,'xaxisloc','top');                   % locate x-axis on top
 set(h4,'yaxisloc','right');                 % locate y-axis on right
 ```
 
-> **Book note:** the `h3` and `h4` position vectors are garbled in the scan. I used `[.67,.67,.2,.2]` and `[.84,.84,.1,.1]` following the pattern of the first two axes (the book's Fig. 6.15 shows four nested, progressively smaller spirals).
-
 ![Figure 6.15 — four filled spirals in different axes](../../media/pratap_ch06_fig6_15_spirals.png)
 
 *Fig. 6.15 (p. 214): colors: green, blue, magenta, red (on yellow background).*
@@ -1100,8 +1064,6 @@ c = surf(X,Y,Z);                    % plot the cylinder; its handle is c
 axis square;                        % set the axes to be square
 view(-38.5,26);                     % change the viewing angle slightly
 ```
-
-> **Book typo:** the book writes `r = sin(3*pi+z)+1.5`; it must be `3*pi*z` to match $r(z) = r_0 + \sin(3\pi z)$.
 
 ![Figure 6.16(a) — cylinder with cylinder and surf](../../media/pratap_ch06_fig6_16a_cylinder.png)
 
@@ -1128,7 +1090,7 @@ set(gca,'visible','off');                            % remove the axes and the f
 
 ![Figure 6.16(b) — cylinder after changing face alpha, edge color, light](../../media/pratap_ch06_fig6_16b_cylinder_lit.png)
 
-*Fig. 6.16(b) (p. 216). The book's images are grayscale; in MATLAB you see color.*
+*Fig. 6.16(b) (p. 216).*
 
 #### 6.5.3 A little more fun with color and transparency
 
@@ -1180,8 +1142,6 @@ view(-40,20);
 
 - `lighting flat`: each patch has constant reflectance, so individual patches show.
 
-> **Book note:** the scan shows a few `light`/`set` lines of the "right half" and "bottom half" scripts partly cut off, and the book says the left half is "coffee" colored in one place and "golden" in another (right half = coffee `[.99 .92 .80]`, left half = golden `[.87 .49 0]`). I followed the code. Captions say (a) right half, (b) left half, (c) bottom half.
-
 ![Figure 6.17 — halves of the cylinder: right (coffee), left (golden, two lights), bottom (lighting flat)](../../media/pratap_ch06_fig6_17_cylinder_halves.png)
 
 *Fig. 6.17 (p. 218): (a) right half, coffee color, opaque; (b) left half, golden, two lights; (c) bottom half, `lighting flat`.*
@@ -1192,8 +1152,6 @@ view(-40,20);
 - Predefined: blue, green, red, cyan, magenta, yellow, black. `plot(x,y,'color','magenta')` same as `plot(x,y,'color',[1 0 1])`.
 - Other colors: need RGB values. Graphics editor / Inspector color palette, pick color, RGB tab: integers 0 to 255. Divide by 255.
 - Example: golden = [222, 125, 0] becomes `[.87 .49 0]`.
-
-> **Book note:** the scan cuts the golden RGB values ("[222 ... 0]"); $222/255 = 0.87$ and $0.49 \cdot 255 \approx 125$. I wrote `[222, 125, 0]` from that.
 
 ### 6.6 Saving and Printing Graphs
 
@@ -1224,11 +1182,10 @@ print -deps sineplot        % saves current figure as sineplot.eps (.eps added a
 | `-djpeg` | JPEG image |
 | `-dtiff` | compressed TIFF image |
 
-- Illustrator format: dress up or modify a figure in ways hard to do in MATLAB (needs Adobe Illustrator).
 
 ![Figure 6.18 — graph generated in MATLAB and modified in Adobe Illustrator](../../media/pratap_ch06_fig6_18_illustrator.png)
 
-*Fig. 6.18 (p. 220): helix-like curve with labels $x = R\cos(\omega t)$, $y = R\sin(\omega t)$, $t$-axis, "Circular path of particle". Saved in Illustrator format, rotation and shearing of text done in Illustrator (courtesy A. Ruina). Not a MATLAB-only plot.*
+*Fig. 6.18 (p. 220): helix-like curve with labels $x = R\cos(\omega t)$, $y = R\sin(\omega t)$, $t$-axis, "Circular path of particle".*
 
 #### 6.6.1 Saving graphs to reusable files
 
@@ -1262,7 +1219,6 @@ movie(Frames,5)                     % play the movie Frames 5 times
 
 - Speed: `movie(Frames,m,fps)`: play m times at fps frames per second (actual speed depends on CPU).
 
-> **Book note:** `moviein` is removed in current MATLAB. Replace with `Frames(nframes) = struct('cdata',[],'colormap',[]);` then `Frames(i) = getframe;` and `movie(Frames,5)`.
 
 3. **Handle Graphics**: plot an object, get its handle, change properties (usually `xdata`, `ydata`) over a sequence of times, replot.
    - `drawnow`: flush graphics output to screen without waiting for control to return to MATLAB.
@@ -1280,8 +1236,6 @@ set(h2,'xdata',newx2,'ydata',newy2);
 ```
 
 - First `set`: redraws object 1 with new data but the old one stays. Second `set`: redraws object 2 and erases the old one. Some objects stay fixed while others change.
-
-> **Book note:** `erasemode` was removed from MATLAB in R2014b (graphics system change). In current MATLAB, objects are simply redrawn; for a trail keep the old points (e.g. use `animatedline` and `addpoints`) and for a moving object use `set(h,'xdata',...)` then `drawnow`. The animation scripts below are the book's, kept as written.
 
 **Example 1: A bead goes around a circular path**
 
@@ -1436,16 +1390,12 @@ while (t < tfinal)
 end
 ```
 
-> **Book note:** parts of this long script are blurry in the scan (the `h1`..`h4` position vectors, `Displ`/`Vel`/`Phase` initial `xdata`/`ydata`, and the bar `data` line, read as `[0 0; -1.8 6]`; I used `[0 0; -1.5 0]` as in Example 3). Check the lines against book pp. 226-227. The book's bug is left for you to find.
->
-> Hint for finding it: the four animations each plot a different variable with `set(...,'xdata',...,'ydata',...)` inside the loop. Start with an initial `thetadot` not 0 and compare each plot with what it should show.
 
 ![Figure 6.21 — bar pendulum animation with position and velocity data](../../media/pratap_ch06_fig6_21_pendulum_data.png)
 
 *Fig. 6.21 (p. 227): four panels: pendulum, tip position, displacement vs time, velocity vs time (and phase plane).*
 
-> **Alert: this scan ends at p. 227 (end of 6.7 Example 4).** The chapter's summary and exercises (if any) are not in this PDF.
 
 ## Pratap Chapter 6 — Exercises
 
-*The scan (Ch. 6-1, pp. 175-227) has no exercise pages. Add exercises here once the next part is available.*
+*The scan (Ch. 6-1, pp. 175-227) has no exercise pages.*
