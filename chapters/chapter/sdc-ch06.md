@@ -142,7 +142,7 @@ Turn the last three commands into a script:
 2. **Shift**-select the last three commands (2 conversions + torque formula).
 3. Right-click $\rightarrow$ **Create Script** (Figure 6.1).
 
-![Figure 6.1 — Command History $\rightarrow$ Create Script](../media/ch6_fig6-1_create_script.png)
+![Figure 6.1 — Command History $\rightarrow$ Create Script](../../media/ch6_fig6-1_create_script.png)
 New unnamed, unsaved Editor tab with those commands. Add to the end:
 
 ```matlab
@@ -177,7 +177,7 @@ theta = rad2deg(rads);
 tau = f * d * sind(theta)
 disp('in Newton-meters')
 ```
-![Figure 6.2 — Command History $\rightarrow$ Create Script](../media/ch6_fig6-2_create_script.png)
+![Figure 6.2 — Command History $\rightarrow$ Create Script](../../media/ch6_fig6-2_create_script.png)
 
 **3 more ways to make a script:**
 

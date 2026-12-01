@@ -47,7 +47,7 @@ $\boxtimes$ Check (1)
 
 **LEFT SIDE SENSOR** -- TI-84 Plus CE:
 
-![TI-84 result for left sensor](../media/matlab_midterm_ti84.png)
+![TI-84 result for left sensor](../../media/matlab_midterm_ti84.png)
 
 ```
 [A]*([B]+[C])
@@ -61,9 +61,9 @@ $\boxtimes$ Check (1)
 
 **RIGHT SIDE SENSOR** -- Python / NumPy:
 
-![NumPy A, B, C definitions](../media/matlab_midterm_numpy_ABC.png)
+![NumPy A, B, C definitions](../../media/matlab_midterm_numpy_ABC.png)
 
-![NumPy A*(B+C) vs A*B+A*C result](../media/matlab_midterm_numpy_result.png)
+![NumPy A*(B+C) vs A*B+A*C result](../../media/matlab_midterm_numpy_result.png)
 
 ```
 A = numpy.array([[2,6],[3,9]])
@@ -295,7 +295,7 @@ legend({'Fahrenheit','Celsius'}, 'FontAngle', 'italic', 'FontSize', 10, 'Box', '
 grid on;
 ```
 
-![My Altitude vs Temperature plot](../media/matlab_midterm_plot_actual.png)
+![My Altitude vs Temperature plot](../../media/matlab_midterm_plot_actual.png)
 
 Both lines slope down left $\rightarrow$ right as expected: Fahrenheit 105 at 0 ft $\rightarrow$ 0 at 30,000 ft; Celsius ~40.6 at 0 ft $\rightarrow$ ~-17.8 at 30,000 ft.
 

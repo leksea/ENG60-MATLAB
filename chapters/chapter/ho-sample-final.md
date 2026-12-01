@@ -92,6 +92,9 @@ Hour  9:  victims  1023   vaccine needed   511.5 ml
 Hour 10:  victims  2047   vaccine needed  1023.5 ml
 ```
 
+![Part 1 — vaccine needed per hour (semi-log) (MATLAB output)](../../media/ho_sample_final_Part_1_Infectious_World_War_Z_fig1.png)
+
+
 - Victims after hour h are $2^{h+1} - 1$ (1, 3, 7, 15, ...), doubling plus one. Vaccine needed in hour h is 0.5 ml times the number of victims, up to 1023.5 ml at hour 10. Assumption: every victim is dosed every hour, as the student's program does.
 - Storing `victims(k)` is what makes the plot possible. `semilogy(hours,ml)` then gives a straight line, because exponential growth is a straight line when the y-axis is logarithmic.
 - Plot: straight line rising from 0.5 to 1023.5 on a log y-axis, one marker per hour.
@@ -120,6 +123,9 @@ xlabel('Time (hours)')
 ylabel('Bacteria Population, P(t)')
 legend('Location','northwest')
 ```
+
+![Part 2 — bacteria population for different growth rates (MATLAB output)](../../media/ho_sample_final_Part_2_Bacteria_Growth_and_Interpretation_fig1.png)
+
 
 - Practice loop from the handout: `x = []; for i = 1:5, x(i) = i*2, end` gives `x = 2 4 6 8 10`.
 - At $t = 0$ the population is $1000/a$, so larger $a$ starts lower. All 11 curves cross near $t = 1.5$ hours where $P \approx 2100$ to 2200. After that larger $a$ grows faster: at $t = 5$, $a = 1$ gives 12182 and $a = 2$ gives 74207 (about 1.2e4 and 7.4e4, the top of the sample plot).

@@ -73,7 +73,7 @@ ylabel('Sales per quarter (millions)')
 title('Trend projection')
 ```
 
-![Figure H.1 — Quarterly sales, trend line, dashed projection](../media/trnd_projection_1.png)
+![Figure H.1 — Quarterly sales, trend line, dashed projection](../../media/trnd_projection_1.png)
 
 - **Curve fitting:** graphic (by eye) or statistical:
   - constant rate of change (linear): $S_t = S_0 + b \cdot t$
@@ -196,7 +196,7 @@ title('Sales Forecast')
 legend('Data', 'Regression line', '+/- error', '', 'Forecast 2020', 'Location', 'northwest')
 grid on
 ```
-![Figure H.2 — Sales forecast: points, regression line (red), error band (green dashed), 2020 forecast (red triangle)](../media/trnd_sales_forecast.png) 
+![Figure H.2 — Sales forecast: points, regression line (red), error band (green dashed), 2020 forecast (red triangle)](../../media/trnd_sales_forecast.png) 
  
 ### H.4 Stats by Hand and by Excel
 #### Key Terms
@@ -366,7 +366,7 @@ grid on
 * Error: $\varepsilon$ = 66.36, so the forecast is 1987.8 $\pm$ 66.4 ($K).
 * Average annual growth rate (assuming compound growth from 2010 to 2019): about 4.5% per year
 
-![Figure H.3 — Sales forecast: points, regression line (red), error band (green dashed), 2020 forecast (red triangle)](../media/trnd_e1.png) 
+![Figure H.3 — Sales forecast: points, regression line (red), error band (green dashed), 2020 forecast (red triangle)](../../media/trnd_e1.png) 
 
 </details>
 
@@ -420,7 +420,7 @@ legend('Monthly price', 'Regression (trend) line', '+/- error', '', 'Location', 
 grid on
 ```
 
-![Figure H.4 — TSLA forecast: points, regression line (red), error band (green dashed)](../media/trnd_e2.png) 
+![Figure H.4 — TSLA forecast: points, regression line (red), error band (green dashed)](../../media/trnd_e2.png) 
 
 
 * Trend: the price rises on average by about $5.37 per month. That is roughly $64 over the 12 months, or about 2.4% of the average price per month.

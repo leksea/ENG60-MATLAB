@@ -90,7 +90,7 @@ fplot (f)
 
 - Plot window appears (Figure 11.1).
 
-![Figure 11.1 — Plot of f(x) = sin x](../media/ch11_fig_11_1.png)
+![Figure 11.1 — Plot of f(x) = sin x](../../media/ch11_fig_11_1.png)
 
 #### Key Commands
 
@@ -146,7 +146,7 @@ for n = 1:numv0
 end
 ```
 
-![Figure 11.10 — Code Input in the Live Editor](../media/ch11_fig_11_10.png)
+![Figure 11.10 — Code Input in the Live Editor](../../media/ch11_fig_11_10.png)
 
 - Four initial velocities (0, 200000, 500000, 800000). Loop runs four times, each pass plots velocity as a function of time. What results do you expect?
 - Click **Run**.
@@ -197,7 +197,7 @@ t =
 t
 ```
 
-![Figure 11.11 — Results in the Live Editor](../media/ch11_fig_11_11.png)
+![Figure 11.11 — Results in the Live Editor](../../media/ch11_fig_11_11.png)
 
 - For each initial velocity, as time increases velocity approaches the asymptote = **terminal velocity**.
 - Try negative values for `v0`, similar range, e.g. -200000, 0, 300000, 600000 so the lines have some separation. What is the result? What does a negative `v0` represent?
@@ -208,9 +208,9 @@ t
 - Click **Open in figure window** button. Figure window opens: annotations, save to other formats.
 - Click **File, Save As**. **On your own:** file type `.jpg`, name `TerminalVelocityLaunchedObj.jpg`. Close the Figure window.
 
-![Figure 11.12 — Plot Tools](../media/ch11_fig_11_12.png)
+![Figure 11.12 — Plot Tools](../../media/ch11_fig_11_12.png)
 
-![Figure 11.13 — Save As Dialog Box](../media/ch11_fig_11_13.png)
+![Figure 11.13 — Save As Dialog Box](../../media/ch11_fig_11_13.png)
 
 
 
@@ -227,7 +227,7 @@ t
 
 - Document should look like Figure 11.14.
 
-![Figure 11.14 — Text Added in Live Editor](../media/ch11_fig_11_14.png)
+![Figure 11.14 — Text Added in Live Editor](../../media/ch11_fig_11_14.png)
 
 
 ### 11.6 Embedding Images in the Live Editor
@@ -242,7 +242,7 @@ t
 
 - Figure 11.16: differential curve for the 4th order polynomial (default `fplot` range -5 to 5).
 
-![Figure 11.16 — Differential Curve for 4th Order Polynomial](../media/ch11_fig_11_16.png)
+![Figure 11.16 — Differential Curve for 4th Order Polynomial](../../media/ch11_fig_11_16.png)
 
 - Problems: typing all the coefficients each time, and the default plot starts at -5 = before the heat-treating process even started. Set the `fplot` range.
 - Script `ratecurve.m` = starting point for generating the rate of change curves. **On your own:** load `ratecurve.m`.
@@ -281,12 +281,12 @@ end
 hold off
 ```
 
-![Figure 11.17 — ratecurve.m in the Editor](../media/ch11_fig_11_17.png)
+![Figure 11.17 — ratecurve.m in the Editor](../../media/ch11_fig_11_17.png)
 
 - `rowNum` starts at 2 = 2nd order polynomial. Each row of `HeatTreatCoef` = coefficients of one fit. `diff(F,x)` = rate curve.
 - **On your own:** run `ratecurve.m` (path adjustments if needed). Figure window opens like Figure 11.18. Click **Insert Legend** button, drag / resize the legend to a better place.
 
-![Figure 11.18 — Differential Curves for 2nd through 6th Order](../media/ch11_fig_11_18.png)
+![Figure 11.18 — Differential Curves for 2nd through 6th Order](../../media/ch11_fig_11_18.png)
 
 - Reading the rate curves = rate of change of the polynomial fit equations for the heat-treatment data.
 - Higher order polynomial had the best fit to the data, but its rate of change fluctuates radically. Keep this in mind when selecting the best fit curve.
@@ -581,6 +581,9 @@ fplot(sinh(x))
 hold off
 legend('sin(x)','asin(x)','sinh(x)')
 ```
+
+![Exercise 11.3 — cosd, tand, secd with asymptotes (MATLAB output)](../../media/sdc_ch11_Exercise11_3_fig1.png)
+
 
 - Default range -5 to 5. `asin(x)` is real only for -1 to 1, so only that piece is drawn. `sinh(x)` grows fast ($\approx$ 74 at x = 5).
 

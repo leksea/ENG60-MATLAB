@@ -846,7 +846,7 @@ workspace
 openvar('A1')
 ```
 
-![Workspace and Variables window — A1, A2, A3, V](../media/matlab_ch3_workspace.png)
+![Workspace and Variables window — A1, A2, A3, V](../../media/matlab_ch3_workspace.png)
 
 | Function | Action |
 |---|---|

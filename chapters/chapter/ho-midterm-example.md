@@ -105,5 +105,5 @@ ylabel('Comparison of Degrees')
 legend({'Celcius', 'Farenheight', 'Kevin'})
 axis equal
 ```
-![C vs F vs K plot](../media/midterm_spacebee_plot.png)
+![C vs F vs K plot](../../media/midterm_spacebee_plot.png)
 

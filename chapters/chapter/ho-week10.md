@@ -50,7 +50,7 @@ grid on
 *Intercept: 500x = 600x - 2800 gives x = 28 hours, at 14,000 miles from LAX.
 *Answer: the B737 flew 28 hours. The fighter flew 27.5 hours, because it left half an hour later.
 
-![Figure 1 — Intercept](../media/HW_Week_10_Intercept.png) 
+![Figure 1 — Intercept](../../media/HW_Week_10_Intercept.png) 
 
 </details>
 
@@ -94,7 +94,7 @@ xlabel('seconds'); ylabel('distance in meters')
 legend('Elizabeth (2/7 m/s, +6 m)', 'Kim (3/5 m/s, +2 m)', 'Jill (1 m/s)', 'Location', 'northwest')
 grid on
 ```
-![Figure 2 — Race](../media/HW_Week_10_Race.png) 
+![Figure 2 — Race](../../media/HW_Week_10_Race.png) 
 
 * Speeds: Elizabeth 2/7 = 0.29 m/s, Kim 3/5 = 0.60 m/s, Jill 1 m/s.
 * Who rides fastest: Jill is fastest, then Kim, then Elizabeth. In the first question (Elizabeth against Kim only), Kim is faster.

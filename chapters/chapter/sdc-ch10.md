@@ -56,7 +56,7 @@
 - Add-ons $\rightarrow$ you may or may not have them licensed.
 - Main help screen shows toolboxes you have: click **Help** (?), look under **My Products**.
 
-![Figure 10.1 — Help Screen Showing My Products](../media/ch10_fig_10_1.png)
+![Figure 10.1 — Help Screen Showing My Products](../../media/ch10_fig_10_1.png)
 
 - Left side of help screen = products you have licenses for. Your list may differ.
 - No Curve Fitting Toolbox license $\rightarrow$ cannot complete this tutorial. Add-on toolboxes can be purchased any time.
@@ -74,7 +74,7 @@ toolboxes
 - **Package App** $\rightarrow$ package your own apps / toolboxes so others can use them.
 - Buttons at right depend on which apps you have licensed and installed.
 
-![Figure 10.2 — The Apps Tab](../media/ch10_fig_10_2.png)
+![Figure 10.2 — The Apps Tab](../../media/ch10_fig_10_2.png)
 
 
 ### 10.3 Curve Fitting: Computer Use Example
@@ -93,7 +93,7 @@ scatter(Year,ComputerUseinthousands)
 - Workspace shows two variables: `Year`, `ComputerUseinthousands`.
 - Same plot with **PLOTS** tab: select both variables, click **Scatter**.
 
-![Figure 10.3 — Scatter Plot of Year v. Computer Use](../media/ch10_fig_10_3.png)
+![Figure 10.3 — Scatter Plot of Year v. Computer Use](../../media/ch10_fig_10_3.png)
 
 Fit a curve:
 
@@ -102,7 +102,7 @@ Fit a curve:
 3. Y data: `ComputerUseinthousands`.
 4. Fit type: **Polynomial** (central area), Degree 1.
 
-![Figure 10.4 — Curve Fitting Tool](../media/ch10_fig_10_4.png)
+![Figure 10.4 — Curve Fitting Tool](../../media/ch10_fig_10_4.png)
 
 Results panel, upper portion:
 
@@ -147,7 +147,7 @@ RMSE: 1351
 | **Adjusted R-square** | R-square refined by the number of predictors in the model. Range similar to R-square. | closer to 1 |
 | **RMSE** (root mean squared error) | difference between actual and predicted values (**residuals**): square residuals, average, square root. | closer to 0 |
 
-![Figure 10.5 — Sum of Squares Deviations Illustrated](../media/ch10_fig_10_5.png)
+![Figure 10.5 — Sum of Squares Deviations Illustrated](../../media/ch10_fig_10_5.png)
 
 - Figure 10.5: error deviation shown as squares between the data points and the line.
 - R-square closer to 1 $\rightarrow$ fits data better, but does NOT mean it is a correct model for predicting future values.
@@ -160,7 +160,7 @@ RMSE: 1351
 - Tip: no menu bar if the tool is docked in the Command Window area. Press **CTRL + Shift + U**, or click the small arrow at upper right and choose **Undock**.
 - Tip: click and drag the legend to a better place. Use the corner grips to resize it.
 
-![Figure 10.6 — Residuals Plot](../media/ch10_fig_10_6.png)
+![Figure 10.6 — Residuals Plot](../../media/ch10_fig_10_6.png)
 
 #### Key Terms
 
@@ -187,7 +187,7 @@ Try degree 7:
 - Tip: warning that the curve is badly conditioned $\rightarrow$ Center and Scale should resolve it. Otherwise the warning is information you would not ignore.
 - With Center and scale on, x in the equation is the normalized year (centered and scaled), not the raw year.
 
-![Figure 10.7 — Degree 7 Polynomial Fit for Computer Use Data](../media/ch10_fig_10_7.png)
+![Figure 10.7 — Degree 7 Polynomial Fit for Computer Use Data](../../media/ch10_fig_10_7.png)
 
 > **Book typo:** the caption of Figure 10.7 says "Exponential Growth Fit for Computer Use Data" but the figure shows the degree 7 polynomial fit. Exponential is Figure 10.9.
 
@@ -202,11 +202,11 @@ f(x) = -83.31$x^7$ + 3173$x^6$ + 7351$x^5$ - 6261$x^4$ - 16370$x^3$ + 2738$x^2$ 
 - Click to expand the fitting options in the central panel of the Curve Fitting Tool. On your own: scroll down and examine the full list.
 - Types in the list: Polynomial, Custom Equation, Exponential, Fourier, Gaussian, Interpolant, Linear Fitting, Polynomial, Power.
 
-![Figure 10.8 — Fitting Types Expanded](../media/ch10_fig_10_8.png)
+![Figure 10.8 — Fitting Types Expanded](../../media/ch10_fig_10_8.png)
 
 - Click **Exponential**.
 
-![Figure 10.9 — Exponential Growth Fit for Computer Use Data](../media/ch10_fig_10_9.png)
+![Figure 10.9 — Exponential Growth Fit for Computer Use Data](../../media/ch10_fig_10_9.png)
 
 - Model form f(x) = a*exp(b*x). R-square = 0.9842.
 - Still a pretty good fit statistically. But it reflects a belief that the rate of change in households with computers keeps increasing. In fact we would expect market saturation to slow the rate over time.
@@ -261,7 +261,7 @@ scatter(Time,Temperature)
 - Tip: plot not similar to the figure $\rightarrow$ use the **Swap** button in the Import tool to switch the variable order.
 - Tip: rule of thumb, max degree of the polynomial = one less than the number of points. Seven points $\rightarrow$ degree at most six.
 
-![Figure 10.13 — Scatter Plot of Temperature (T) at Time (t)](../media/ch10_fig_10_13.png)
+![Figure 10.13 — Scatter Plot of Temperature (T) at Time (t)](../../media/ch10_fig_10_13.png)
 
 Curve Fitting app: X data = **Time**, Y data = **Temperature**, **Degree 2**.
 
@@ -280,7 +280,7 @@ Adjusted R-square: 0.8165
 RMSE: 0.3437
 ```
 
-![Figure 10.14 — Second Order Polynomial Fit of Temperature (T) at Time (t)](../media/ch10_fig_10_14.png)
+![Figure 10.14 — Second Order Polynomial Fit of Temperature (T) at Time (t)](../../media/ch10_fig_10_14.png)
 
 Name this fit, then compare it with a third order fit:
 
@@ -301,7 +301,7 @@ p3 = 0.9818 (0.232, 1.732)
 p4 = -0.9597 (-2.171, 0.2514)
 ```
 
-![Figure 10.15 — Third Order Polynomial Fit of Temperature (T) at Time (t)](../media/ch10_fig_10_15.png)
+![Figure 10.15 — Third Order Polynomial Fit of Temperature (T) at Time (t)](../../media/ch10_fig_10_15.png)
 
 - R-square improved (0.847 $\rightarrow$ 0.8721) and visually the 3rd order fit matches the points better.
 - **On your own:** add the fits for the fourth, fifth and sixth order polynomials. Table of Fits (Figure 10.16):
@@ -314,7 +314,7 @@ p4 = -0.9597 (-2.171, 0.2514)
 | Heat Treat Poly 5 | poly5 | 0.5668 | 0.9266 | 7 | 0.8742 | 0.2846 | 6 |
 | Heat Treat Poly 6 | poly6 | 0.3284 | 0.9575 | 6 | 0.9150 | 0.2340 | 7 |
 
-![Figure 10.16 — Sixth Order Polynomial Fit of Temperature (T) at Time (t)](../media/ch10_fig_10_16.png)
+![Figure 10.16 — Sixth Order Polynomial Fit of Temperature (T) at Time (t)](../../media/ch10_fig_10_16.png)
 
 Fit equations, 2nd to 6th:
 
@@ -373,7 +373,7 @@ y4 =
 - x = 13, y4 = 3.322651899999999 (3322 F).
 - Tip: more or fewer decimals in the Command Window with the `format` command.
 
-![Figure 10.17 — Equation with 4th Order Coefficients in the Editor](../media/ch10_fig_10_17.png)
+![Figure 10.17 — Equation with 4th Order Coefficients in the Editor](../../media/ch10_fig_10_17.png)
 
 **On your own:** change x to 5, run `curve4` again: y4 = 1.845237500000000. Try x = 1: y4 = 0.012427900000000.
 
@@ -416,7 +416,7 @@ y5 =
    1.441723399999984
 ```
 
-![Figure 10.18 — Equation with 5th Order Coefficients in the Editor](../media/ch10_fig_10_18.png)
+![Figure 10.18 — Equation with 5th Order Coefficients in the Editor](../../media/ch10_fig_10_18.png)
 
 - x = 13: y5 = 1.441723399999984 vs curve4 y4 = 3.322651899999999. Data is in thousands of degrees, so this difference is very significant for predictions.
 - Try `curve5` with x = 1 then x = 5:
@@ -568,6 +568,9 @@ p3 =
 
     0.0041   -0.1064    0.9818   -0.9597
 ```
+
+![Exercise 10.5 — data with cubic fit (MATLAB output)](../../media/sdc_ch10_Exercise10_5_fig1.png)
+
 
 - Degree 3 fit (kiloFahrenheit, t in hours):
 

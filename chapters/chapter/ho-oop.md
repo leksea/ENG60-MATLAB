@@ -981,6 +981,9 @@ for j = 1:200
 end
 ```
 
+![Section 1.10 — ball drop simulation (MATLAB output)](../../media/ho_oop_1_10_fig1.png)
+
+
 ## HO — Object-Oriented Programming in Matlab — Exercises
 
 <a id="oop-ex-1"></a>**Exercise 1.1** — carOnLot is an object in a used-car inventory program. Which of the following variables and functions should be included in carOnLot? A lowercase first letter indicates a variable name, while uppercase and an ending () indicate a function.

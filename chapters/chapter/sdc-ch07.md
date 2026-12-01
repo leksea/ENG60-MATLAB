@@ -98,7 +98,7 @@ Did you mean:
 >> cos(sin(0.45))
 ```
 
-![Figure 7.1 — Error Indication in Matlab](../media/ch_7_errors.png)
+![Figure 7.1 — Error Indication in Matlab](../../media/ch_7_errors.png)
 
 - Arrow $\rightarrow$ where `)` should go. "Did you mean" $\rightarrow$  press **Enter** to accept. Often right.
 - **$\uparrow$** $\rightarrow$ Command History. Failed command has a **red dash**
@@ -264,8 +264,8 @@ function Vt = terminalVelocityDebug(planet)      % line 6
 | `dbstep in` | Step In |
 | `dbstep out` | Step Out |
 
-![Figure 7.1 — Debugging in Matlab](../media/ch7_debug_1.png)
-![Figure 7.2 — Debugging in Matlab](../media/ch7_debug_2.png)
+![Figure 7.1 — Debugging in Matlab](../../media/ch7_debug_1.png)
+![Figure 7.2 — Debugging in Matlab](../../media/ch7_debug_2.png)
 
 More 
 $\rightarrow$ Help topic **Debugging**.

@@ -252,7 +252,7 @@ title('Circle of unit radius')
 print
 ```
 
-![Figure 2.1 — Circle Plot](../media/2_unit_circle.png)
+![Figure 2.1 — Circle Plot](../../media/2_unit_circle.png)
 
 ### 2.4 Lesson 4: Script Files
 - Steps: new file (**File > New > Blank M-File**), type, **Save As...** `circle.m` in the current working folder, then run.
@@ -268,6 +268,9 @@ plot(x,y);                      % plot the circle
 axis('equal');                  % set equal scale on axes
 title('Circle of unit radius')  % put a title
 ```
+
+![Section 2.4 — circle script output (MATLAB output)](../../media/pratap_ch02_2_4_fig1.png)
+
 
 ```matlab
 help circle
@@ -465,6 +468,9 @@ fplot(g(a),[-2 2])
 Not enough input arguments.
 ```
 
+![Section 2.7 — fplot of an anonymous function (MATLAB output)](../../media/pratap_ch02_2_7_fig1.png)
+
+
 ```matlab
 g = @(x) a(4)*x.^3 + a(3)*x.^2 + a(2)*x + a(1);
 fplot(g,[-2 2])
@@ -589,6 +595,9 @@ ans =
      1   201
 ```
 
+![Section 2.9 — plot of imported data (MATLAB output)](../../media/pratap_ch02_2_9_fig1.png)
+
+
 - `save xydata x y f` writes a binary Mat-file `xydata.mat`. `load xydata` reads all variables back, `load xydata x y` only those. Or select the file in the Current Directory pane and double-click a variable in the data browser to load it.
 - `f = char('...')` stores the formula as text.
 
@@ -648,6 +657,9 @@ r = exp(-theta/10);              % compute r
 %% Now plot theta vs r using polar plot
 polar(theta,r)
 ```
+
+![Section 2.11 — polar plot (MATLAB output)](../../media/pratap_ch02_2_11_fig1.png)
+
 
 - Save as `spiralplot.m` in the current directory.
 
@@ -1031,6 +1043,9 @@ xlabel('x'), ylabel('sin(x)')
 title('Plot created by Alexandra Yakovleva')
 ```
 
+![Exercise 3.1 — simple sine plot (MATLAB output)](../../media/pratap_ch02_Exercise3_1_fig1.png)
+
+
 - Plot: one full sine period, from 0 up to 1, down to -1, back to 0.
 
 </details>
@@ -1040,6 +1055,12 @@ title('Plot created by Alexandra Yakovleva')
 <details><summary>Solution</summary>
 
 ```matlab
+
+![Exercise 3.2 — line and markers (MATLAB output)](../../media/pratap_ch02_Exercise3_2_fig2.png)
+
+
+![Exercise 3.2 — markers only (MATLAB output)](../../media/pratap_ch02_Exercise3_2_fig1.png)
+
 x = linspace(0,2*pi,100);
 y = sin(x);
 plot(x,y,'o')
@@ -1067,6 +1088,13 @@ for N = [10 50 100]
 end
 ```
 
+![Exercise 3.3 — N = 10 points (MATLAB output)](../../media/pratap_ch02_Exercise3_3_fig1.png)
+
+![Exercise 3.3 — N = 50 points (MATLAB output)](../../media/pratap_ch02_Exercise3_3_fig2.png)
+
+![Exercise 3.3 — N = 100 points (MATLAB output)](../../media/pratap_ch02_Exercise3_3_fig3.png)
+
+
 - Plot: three damped waves. 10 points look jagged and miss the peaks, 50 and 100 look smooth and almost identical.
 
 </details>
@@ -1076,6 +1104,9 @@ end
 <details><summary>Solution</summary>
 
 ```matlab
+
+![Exercise 3.4 — space curve (MATLAB output)](../../media/pratap_ch02_Exercise3_4_fig1.png)
+
 t = linspace(0,20,100);
 plot3(sin(t),cos(t),t)
 grid on
@@ -1104,6 +1135,13 @@ help plot
 <details><summary>Solution</summary>
 
 ```matlab
+
+![Exercise 3.6 — semilogx (MATLAB output)](../../media/pratap_ch02_Exercise3_6_fig1.png)
+
+![Exercise 3.6 — semilogy (MATLAB output)](../../media/pratap_ch02_Exercise3_6_fig2.png)
+
+![Exercise 3.6 — loglog (MATLAB output)](../../media/pratap_ch02_Exercise3_6_fig3.png)
+
 x = 0:10:1000;
 y = x.^3;
 semilogx(x,y)
@@ -1121,6 +1159,9 @@ figure, loglog(x,y)
 <details><summary>Solution</summary>
 
 ```matlab
+
+![Exercise 3.7 — overlay with legend names (MATLAB output)](../../media/pratap_ch02_Exercise3_7_fig1.png)
+
 x = linspace(0,pi,100);
 y = cos(x);
 z = 1 - x.^2/2 + x.^4/24;
@@ -1134,6 +1175,9 @@ hold on
 plot(x,z,'--')
 hold off
 ```
+
+![Exercise 3.7 — overlay with default legend (MATLAB output)](../../media/pratap_ch02_Exercise3_7_fig2.png)
+
 
 - Plot: $z$ is the Taylor polynomial of $\cos x$. The curves coincide near 0 and drift apart toward $\pi$ ($\cos\pi = -1$, $z(\pi) = 0.1239$).
 - Legend can be dragged with the mouse (page 147).
@@ -1153,6 +1197,9 @@ subplot(2,2,3), stem(x,h), title('stem')
 subplot(2,2,4), pie(h), title('pie')
 ```
 
+![Exercise 3.8 — bar, stairs, stem and pie (MATLAB output)](../../media/pratap_ch02_Exercise3_8_fig1.png)
+
+
 - Plot: four panels, same data shown as bars, steps, stems, pie slices.
 
 </details>
@@ -1169,6 +1216,9 @@ tt = linspace(1,numel(px),400);
 plot(spline(t,px,tt), spline(t,py,tt))
 axis equal
 ```
+
+![Exercise 3.9 — spline outline (MATLAB output)](../../media/pratap_ch02_Exercise3_9_fig1.png)
+
 
 - Optional (just kidding). `ginput` collects the clicked control points, `spline` interpolates a smooth curve through them (cubic spline for each coordinate against the point index).
 

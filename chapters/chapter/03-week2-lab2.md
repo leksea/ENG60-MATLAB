@@ -152,7 +152,7 @@ ans =
 >> title('Function y = sin2x')
 ```
 
-![y = sin(2x)](../media/plot_sin2x.png)
+![y = sin(2x)](../../media/plot_sin2x.png)
 
 ### T3-3: Plot $s = 2sin(3t+2) + \sqrt {(5t+1)}$ for $0 \le t \le 5$
 
@@ -167,7 +167,7 @@ ans =
 >> grid on
 ```
 
-![s = 2sin(3t+2) + sqrt(5t+1)](../media/plot_s2sin.png)
+![s = 2sin(3t+2) + sqrt(5t+1)](../../media/plot_s2sin.png)
 
 ### T3-4: $y = 4* \sqrt {6x+1}$ and $z = 5e^{0.3x} − 2x$ for $0 \le x \le 1.5$
 
@@ -183,7 +183,7 @@ ans =
 >> legend('y = 4sqrt(6x+1)')
 ```
 
-![y = 4sqrt(6x+1)](../media/plot_y4sqrt.png)
+![y = 4sqrt(6x+1)](../../media/plot_y4sqrt.png)
 
 ```matlab
 >> plot(x,z, '--*', 'MarkerSize', 3, 'MarkerEdgeColor', 'y')
@@ -193,7 +193,7 @@ ans =
 >> grid on
 ```
 
-![z = 5exp(0.3x) - 2x](../media/plot_z5exp.png)
+![z = 5exp(0.3x) - 2x](../../media/plot_z5exp.png)
 
 **Example) Plot of rocket height**
 
@@ -208,7 +208,7 @@ ans =
 >> legend('Rocket!', 'Box', 'off', 'fontsize', 20, 'FontAngle', 'italic')
 ```
 
-![Rocket Height vs. Downrange Distance](../media/plot_rocket.png)
+![Rocket Height vs. Downrange Distance](../../media/plot_rocket.png)
 
 ### Script Files
 

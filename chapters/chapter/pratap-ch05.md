@@ -128,6 +128,9 @@ y = sin(x) + rand(size(x))/100;  % corrupted sine
 plot(x,y,'o')
 ```
 
+![Section 5.2.1 — raw data (MATLAB output)](../../media/pratap_ch05_5_2_1_fig1.png)
+
+
 - Fig. 5.2 to 5.4: Basic Fitting window and fitted plots.
 
 #### 5.2.2 Do it yourself: polynomial fits
@@ -150,6 +153,9 @@ a =
 
     0.0033    0.0075
 ```
+
+![Section 5.2.2 — linear fit of force vs displacement (MATLAB output)](../../media/pratap_ch05_5_2_2_fig1.png)
+
 
 - Slope a(1) is the spring constant in N/mm. The figure in the book is labeled K = 0.0032783 N/mm. Mine from the transcribed table is 0.00327. Check with your own run (computed, not run in MATLAB).
 - Rule of thumb: order above 4 or 5 is rarely needed. If the data looks exponential, convert to a log scale and fit a straight line.
@@ -190,6 +196,11 @@ semilogy(t,p,'o',tnew,lpnew), grid               % (b) semilog scale
 xlabel('Time (sec)'), ylabel('Pressure (torr)')
 ```
 
+![Section 5.2.3 — least-squares fit, linear and semilog scale (MATLAB output)](../../media/pratap_ch05_5_2_3_fig1.png)
+
+![Section 5.2.3 — least-squares fit, linear and semilog scale (MATLAB output)](../../media/pratap_ch05_5_2_3_fig2.png)
+
+
 - Fig. 5.6: exponential fit on (a) linear scale and (b) semilog scale. Only one of the two plots is needed.
 - Other linear-in-coefficients fits: write one equation per data point as `A*a = x` and solve `a = A\x`, for example x(t) = a1 cos t + a2 t sin t + a3 (A has columns `cos(t)`, `t.*sin(t)`, `ones(size(t))`).
 
@@ -208,6 +219,9 @@ xi = linspace(0,2*pi,50);                 % fifty equally spaced points
 yi = interp1(x,y,xi,'cubic');             % cubic interpolation
 plot(x,y,'o',xi,yi)
 ```
+
+![Section 5.2.5 — interpolation (MATLAB output)](../../media/pratap_ch05_5_2_5_fig1.png)
+
 
 - Fig. 5.7: 1-D interpolation with nearest, linear, cubic, and spline.
 
@@ -315,6 +329,9 @@ x0 = 0;
 plot(t,x)
 ```
 
+![Section 5.5.1 — solution of xdot = x + t (MATLAB output)](../../media/pratap_ch05_5_5_1_fig1.png)
+
+
 - Exact answer x = e^t - t - 1, so x(2) = 4.3891.
 - Fig. 5.9: solution plot.
 
@@ -342,6 +359,12 @@ plot(x,y)                           % phase portrait
 xlabel('Displacement'), ylabel('Velocity')
 title('Phase Plane Plot')
 ```
+
+![Section 5.5.2 — displacement and velocity vs time (MATLAB output)](../../media/pratap_ch05_5_5_2_fig1.png)
+
+
+![Section 5.5.2 — phase plane plot (MATLAB output)](../../media/pratap_ch05_5_5_2_fig2.png)
+
 
 - Fig. 5.10 and 5.11: displacement and velocity versus time, and the phase plane plot.
 - `zdot` must be a column vector.
@@ -544,6 +567,9 @@ ans =
     0.0027
 ```
 
+![Exercise 3 — raw data (MATLAB output)](../../media/pratap_ch05_Exercise3_fig1.png)
+
+
 - Linear: y = 15.07 x - 0.80, norm of residuals 1.43, and the residual plot shows a clear curved pattern.
 - Quadratic: y = 5.00 x^2 + 10.00 x - 0.0006, norm of residuals 0.0027, residuals are random and tiny. The data is basically y = 5x^2 + 10x, so the quadratic is the right model. Not a competition.
 - Plot: raw data, fitted curve, residual scatter. Basic Fitting is menu clicks, so recreate it in the figure window. Coefficients computed, not run in MATLAB.
@@ -577,6 +603,9 @@ C = constants(1); l1 = constants(2); l2 = constants(3);
 xnew = C*exp(-l1*t).*sin(l2*t);            % evaluate the model
 er_norm = norm(xnew - x);                  % compare with data, compute error
 ```
+
+![Exercise 4 — data and fitted curve (MATLAB output)](../../media/pratap_ch05_Exercise4_fig1.png)
+
 
 - Result: C = 2.00, lambda1 = 0.20, lambda2 = 1.00 (data looks like 2 exp(-0.2 t) sin t plus noise). Same answer from different starting guesses I tried. Norm of the error about 0.008.
 - `fminsearch(fun,x0,options,p1,p2)`: `[]` for default options, then extra arguments `t,x` are passed on to the function. The function goes in its own file `expsin.m` (in the book's typed version the sine term must use `l2*t`).

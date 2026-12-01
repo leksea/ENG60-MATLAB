@@ -43,60 +43,60 @@
 
 ### Page 18 — Fig. 2.1
 
-![Book page 18, Fig. 2.1](../media/pratap_greyscan_p18.png)
+![Book page 18, Fig. 2.1](../../media/pratap_greyscan_p18.png)
 
 ### Page 22 — Fig. 2.2
 
-![Book page 22, Fig. 2.2](../media/pratap_greyscan_p22.png)
+![Book page 22, Fig. 2.2](../../media/pratap_greyscan_p22.png)
 
 ### Page 26 — Fig. 2.3
 
-![Book page 26, Fig. 2.3](../media/pratap_greyscan_p26.png)
+![Book page 26, Fig. 2.3](../../media/pratap_greyscan_p26.png)
 
 ### Page 40 — Fig. 2.6
 
-![Book page 40, Fig. 2.6](../media/pratap_greyscan_p40.png)
+![Book page 40, Fig. 2.6](../../media/pratap_greyscan_p40.png)
 
 ### Page 41 — Fig. 2.7
 
-![Book page 41, Fig. 2.7](../media/pratap_greyscan_p41.png)
+![Book page 41, Fig. 2.7](../../media/pratap_greyscan_p41.png)
 
 ### Page 44 — Fig. 2.8
 
-![Book page 44, Fig. 2.8](../media/pratap_greyscan_p44.png)
+![Book page 44, Fig. 2.8](../../media/pratap_greyscan_p44.png)
 
 ### Page 45 — Fig. 2.9
 
-![Book page 45, Fig. 2.9](../media/pratap_greyscan_p45.png)
+![Book page 45, Fig. 2.9](../../media/pratap_greyscan_p45.png)
 
 ### Page 48 — Fig. 2.10
 
-![Book page 48, Fig. 2.10](../media/pratap_greyscan_p48.png)
+![Book page 48, Fig. 2.10](../../media/pratap_greyscan_p48.png)
 
 ### Page 49 — Fig. 2.11
 
-![Book page 49, Fig. 2.11](../media/pratap_greyscan_p49.png)
+![Book page 49, Fig. 2.11](../../media/pratap_greyscan_p49.png)
 
 ### Page 52 — Fig. 2.12
 
-![Book page 52, Fig. 2.12](../media/pratap_greyscan_p52.png)
+![Book page 52, Fig. 2.12](../../media/pratap_greyscan_p52.png)
 
 ### Page 53 — Fig. 2.13
 
-![Book page 53, Fig. 2.13](../media/pratap_greyscan_p53.png)
+![Book page 53, Fig. 2.13](../../media/pratap_greyscan_p53.png)
 
 ### Page 56 — Fig. 2.14
 
-![Book page 56, Fig. 2.14](../media/pratap_greyscan_p56.png)
+![Book page 56, Fig. 2.14](../../media/pratap_greyscan_p56.png)
 
 ### Page 67 — Fig. 3.1
 
-![Book page 67, Fig. 3.1](../media/pratap_greyscan_p67.png)
+![Book page 67, Fig. 3.1](../../media/pratap_greyscan_p67.png)
 
 ### Page 71 — Fig. 3.2
 
-![Book page 71, Fig. 3.2](../media/pratap_greyscan_p71.png)
+![Book page 71, Fig. 3.2](../../media/pratap_greyscan_p71.png)
 
 ### Page 78 — Fig. 3.3
 
-![Book page 78, Fig. 3.3](../media/pratap_greyscan_p78.png)
+![Book page 78, Fig. 3.3](../../media/pratap_greyscan_p78.png)

@@ -90,7 +90,7 @@ Topics: While Loops - 4 hr Video (Hr 1 Vectors); For Loops; If - Else Conditiona
 - `edit` $\rightarrow$ new blank unnamed file; ribbon switches to Editor tab.
 - `edit filename` $\rightarrow$ new blank file saved as `filename.m` in current folder.
 
-![Figure 4.1 — New $\rightarrow$ Function](../media/matlab_ch4_fig4-1_new_function.png)
+![Figure 4.1 — New $\rightarrow$ Function](../../media/matlab_ch4_fig4-1_new_function.png)
 
 ```matlab
 edit loops
@@ -99,7 +99,7 @@ edit loops
 Select **Yes** if asked to create the file. Editor opens above the Command Window (Figure 4.2).Don't need `.m` — MATLAB adds it. `edit loops.m` also works.
 
 
-![Figure 4.2 — Editor window with loops.m](../media/matlab_ch4_fig4-2_editor.png)
+![Figure 4.2 — Editor window with loops.m](../../media/matlab_ch4_fig4-2_editor.png)
 
 
 Enter skeleton, blank line before `end` (Figure 4.3):
@@ -109,7 +109,7 @@ function loops()
 
 end
 ```
-![Figure 4.3 — Editor window with loops.m](../media/matlab_ch4_fig4-3_editor.png)
+![Figure 4.3 — Editor window with loops.m](../../media/matlab_ch4_fig4-3_editor.png)
 
 
 > **Tip:** Can also type code in any editor (Notepad etc.) and paste into the MATLAB Editor later.
@@ -709,7 +709,7 @@ edit negative
 
 | Before | After |
 |---|---|
-| ![Figure 4.4 — pretty.png](../media/ch4_fig4-14_pretty.png) | ![Figure 4.5 — Negative](../media/ch4_fig4-14_pretty_inv.png) |
+| ![Figure 4.4 — pretty.png](../../media/ch4_fig4-14_pretty.png) | ![Figure 4.5 — Negative](../../media/ch4_fig4-14_pretty_inv.png) |
 
 ```matlab
 negative

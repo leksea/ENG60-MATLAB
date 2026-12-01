@@ -294,6 +294,11 @@ eig(A)
 - `print resp_amp.eps -deps` saves the current plot as an encapsulated PostScript file.
 
 ```matlab
+
+![Section 3.5 — fplot (MATLAB output)](../../media/pratap_ch03_3_5_fig1.png)
+
+![Section 3.5 — ezplot (MATLAB output)](../../media/pratap_ch03_3_5_fig2.png)
+
 x = 0:0.2:20;
 y = exp(0.1*x).*sin(x);
 plot(x,y)

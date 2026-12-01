@@ -86,14 +86,14 @@ y = x/2;
 plot(x,y)
 ```
 
-![Figure 9.1 — Plot window, x = 1:10](../media/ch9_plot_xy.png)
+![Figure 9.1 — Plot window, x = 1:10](../../media/ch9_plot_xy.png)
 
 - Opens separate plot window with own menu bar. All plot types also available as typed commands in scripts/functions.
 - x on **horizontal axis**, y on **vertical axis**. Graph starts at x = 1, not 0,0 (0,0 not a data point).
 - Drag window borders to resize $\rightarrow$ axes **scaling** changes. Equal axis scale shows true slope but may hide values. Scaling can exaggerate or hide differences, be fair with your own graphs.
   
 **Toolbar:** New Figure, Open File, Save Figure, Zoom, Pan, Rotate 3D, Data Cursor, Brush/Select Data, Link Plot, Edit Plot, Insert Colorbar, Insert Legend, Hide Plot Tools, Show Plot Tools and Dock Figure.
-![Figure 9.2 — Plot window tool buttons](../media/ch9_plot_toolbar.png)
+![Figure 9.2 — Plot window tool buttons](../../media/ch9_plot_toolbar.png)
 
 - Click **Show Plot Tools and Dock Figure** $\rightarrow$ Figure Palette (left), Plot Browser (right), Property Editor (bottom).
 
@@ -121,7 +121,7 @@ plot(x,y)
 
 > **Tip:** tabs at bottom center select X, Y, or Z Axis. Font tab changes label font and size.
 
-![Figure 9.3 — Data point identified with the data cursor](../media/ch9_data_cursor.png)
+![Figure 9.3 — Data point identified with the data cursor](../../media/ch9_data_cursor.png)
 
 ### 9.3 Saving Figures and Graphics Help
 
@@ -130,7 +130,7 @@ plot(x,y)
 - On your own: save as `WormsVFish.fig` and `WormsVFish.pdf`.
 - **Help > Graphics Help**: Plotting Tools, Annotating Graphs, Printing and Exporting. Help window lists plot types (2D and 3D). Like `plot(x,y)`, all usable from command line or GUI. Click a type name to see it.
 
-![Figure 9.4 — Save As type options](../media/ch9_save_as.png)
+![Figure 9.4 — Save As type options](../../media/ch9_save_as.png)
 
 #### Key Terms
 
@@ -167,6 +167,9 @@ z = cos(x);
 plot(x,y,'DisplayName','y'); hold on; plot(x,z,'DisplayName','z'); hold off;
 ```
 
+![Section 9.4 — multiple series with legend (MATLAB output)](../../media/sdc_ch09_9_4_fig1.png)
+
+
 > **Tip:** `hold on` adds plots instead of overwriting. `hold off` goes back to overwrite.
 
 **Generate Code:** **Insert Legend**, then **File > Generate Code...** $\rightarrow$ code in Editor:
@@ -189,7 +192,7 @@ box(axes1,'on');
 legend(axes1,'show');
 ```
 
-![Figure 9.5 — Plots tab](../media/ch9_plots_tab.png)
+![Figure 9.5 — Plots tab](../../media/ch9_plots_tab.png)
 
 #### Key Commands
 
@@ -200,7 +203,7 @@ legend(axes1,'show');
 ### 9.5 Bar Charts
 - **Bar charts** = horizontal/vertical bars for categories. Good for quantities, trends, change over time.
 
-![Figure 9.6 — Bar plot](../media/ch9_bar_plot.png)
+![Figure 9.6 — Bar plot](../../media/ch9_bar_plot.png)
 #### Key Terms
 
 bar charts
@@ -228,7 +231,7 @@ explode =
 
 pie(Percentage, explode, Labels)
 ```
-![Figure 9.7 — Pie with legend](../media/ch9_pie_example.png)
+![Figure 9.7 — Pie with legend](../../media/ch9_pie_example.png)
 
 #### Key Terms
 
@@ -267,11 +270,11 @@ pie charts, exploded pie chart
 - GUI plotting = fast exploring. Generate the code and reuse it for similar graphs. Each GUI change is also issued in the Command Window, so Command History can be edited into code.
 - Daily volcano data $\rightarrow$ automating the plot saves time. Events stand out vs rows of numbers.
 
-![Figure 9.8 — Finished 3D_graph with labels](../media/ch9_3d_plot.png)
+![Figure 9.8 — Finished 3D_graph with labels](../../media/ch9_3d_plot.png)
 
 ## SDC Chapter 9 — Exercises
 
-![Figure 9.9 — Exercises](../media/ch9_e.png)
+![Figure 9.9 — Exercises](../../media/ch9_e.png)
 
 
 <a id="sdc-ch9-ex-1"></a>**Exercise 9.1** — Graph the equation y = x^2 from x = -3 to x = +3. Use a step of .1 between values in that interval.
@@ -283,6 +286,9 @@ x = -3:0.1:3;
 y = x.^2;
 plot(x,y)
 ```
+
+![Exercise 9.1 — y = x^2 (MATLAB output)](../../media/sdc_ch09_Exercise9_1_fig1.png)
+
 
 - `.^` = elementwise square. Parabola, vertex (0,0), y = 9 at both ends.
 
@@ -297,6 +303,9 @@ x = -2:0.01:4;
 y = 2*x - x.^2;
 plot(x,y)
 ```
+
+![Exercise 9.2 — y = 2x - x^2 (MATLAB output)](../../media/sdc_ch09_Exercise9_2_fig1.png)
+
 
 - Step 0.01 looks smooth. 0.1 is already OK, 1 is jagged.
 - Peak (1,1), y = -8 at both ends.
@@ -313,6 +322,9 @@ y = sqrt(x - 1);
 plot(x,y)
 ```
 
+![Exercise 9.3 — y = sqrt(x - 1) (MATLAB output)](../../media/sdc_ch09_Exercise9_3_fig1.png)
+
+
 - Start at x = 1: for x < 1 `sqrt` is complex and `plot` draws only the real part. Interval is my choice.
 
 </details>
@@ -326,6 +338,9 @@ x = -4:0.01:4;
 y = x.^3 - 12*x;
 plot(x,y)
 ```
+
+![Exercise 9.4 — y = x^3 - 12x (MATLAB output)](../../media/sdc_ch09_Exercise9_4_fig1.png)
+
 
 </details>
 

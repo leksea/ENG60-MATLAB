@@ -178,6 +178,11 @@ plot(tube_length,fluid_pressure,':',tube_length,...
      theoretical_pressure,'-')
 ```
 
+![Section 4.3.2 — spy plot (nz = 300) (MATLAB output)](../../media/pratap_ch04_4_3_2_fig1.png)
+
+![Section 4.3.2 — spy plot (nz = 250) (MATLAB output)](../../media/pratap_ch04_4_3_2_fig2.png)
+
+
 #### 4.3.3 Global variables
 
 - `global x y z` before any executable line, in every script and function that needs them. Use long names to avoid clashes.

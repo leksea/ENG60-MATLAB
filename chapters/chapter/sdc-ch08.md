@@ -113,7 +113,7 @@ curr_dir =
     '/Users/alexandrayakovleva/Documents/MATLAB/'
 ```
 
-![Figure 8.1 — Path in Matlab](../media/ch8_path_1.png)
+![Figure 8.1 — Path in Matlab](../../media/ch8_path_1.png)
 
 - Calling a function/script $\rightarrow$ MATLAB looks in current folder, then the **search path**. `path` $\rightarrow$ full list.
 - Not on path $\rightarrow$ `cd` there, or call with full path.
@@ -442,7 +442,7 @@ M = readmatrix midterm_ay_log.txt
 M = readmatrix('midterm_ay_log.txt')
 ```
 
-![Figure 8.2 — Import in Matlab](../media/ch8_import_data_view.png)
+![Figure 8.2 — Import in Matlab](../../media/ch8_import_data_view.png)
 
 
 
@@ -848,7 +848,7 @@ c = readcell('MixedDataExample.csv')
 - Interactive: pick data visually $\rightarrow$ **writes the code for you** $\rightarrow$ learning tool; paste into your functions.
 - Open: **Home $\rightarrow$ Import Data** (Figure 8.2), or right-click file in Current Folder $\rightarrow$ **Import Data...** (Figure 8.6).
 
-![Figure 8.2 — Data Import Tab ](../media/ch8_import_data.png)
+![Figure 8.2 — Data Import Tab ](../../media/ch8_import_data.png)
 
 **Import tab options** 
 
