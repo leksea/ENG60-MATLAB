@@ -609,7 +609,7 @@ er_norm = norm(xnew - x);                  % compare with data, compute error
 
 - Result: C = 2.00, lambda1 = 0.20, lambda2 = 1.00 (data looks like 2 exp(-0.2 t) sin t plus noise). Same answer from different starting guesses I tried. Norm of the error about 0.008.
 - `fminsearch(fun,x0,options,p1,p2)`: `[]` for default options, then extra arguments `t,x` are passed on to the function. The function goes in its own file `expsin.m` (in the book's typed version the sine term must use `l2*t`).
-- Plot: oscillation that decays, 3 or 4 swings, fit curve passes through the circles. Computed with Nelder-Mead in Python (same algorithm as `fminsearch`), not run in MATLAB.
+- Plot: oscillation that decays, 3 or 4 swings, fit curve passes through the circles.
 
 </details>
 
@@ -718,6 +718,5 @@ figure, plot(t,z(:,1))
 - $F_0 = 1$, $\omega = 0.9$: $x = \dfrac{F_0}{1-\omega^2}(\cos\omega t - \cos t)$. Fast oscillation at frequency $(1+\omega)/2 = 0.95$ inside a slow envelope $\dfrac{2F_0}{1-\omega^2}\left|\sin\dfrac{(1-\omega)t}{2}\right|$: beats. Maximum amplitude about 10.5. The envelope is zero at $t = 0$ and again near $t = \pi/0.05 \approx 63$, so about one full beat fits in 0 to 70.
 - $F_0 = 1$, $\omega = 1$: resonance, $x = \dfrac{F_0}{2}\,t\sin t$. Amplitude grows linearly without bound (about 20 at $t = 40$; checked numerically).
 - With damping the growth stops: amplitude levels off at a finite value (steady state) after the transient dies out. At $\omega = 1$ the steady-state amplitude is $F_0/\zeta$, so about 10 for $\zeta = 0.1$.
-- Plots: sine wave; beats (fast wave in a slow envelope that touches zero); growing oscillation; damped version that levels off. Maximum amplitudes checked in Python, not run in MATLAB.
-
+- Plots: sine wave; beats (fast wave in a slow envelope that touches zero); growing oscillation; damped version that levels off.
 </details>
