@@ -1186,10 +1186,6 @@ print -deps sineplot        % saves current figure as sineplot.eps (.eps added a
 | `-dtiff` | compressed TIFF image |
 
 
-![Figure 6.18 — graph generated in MATLAB and modified in Adobe Illustrator](../../media/pratap_ch06_fig6_18_illustrator.png)
-
-*Fig. 6.18 (p. 220): helix-like curve with labels $x = R\cos(\omega t)$, $y = R\sin(\omega t)$, $t$-axis, "Circular path of particle".*
-
 #### 6.6.1 Saving graphs to reusable files
 
 - Save the graphics as a list of commands, regenerate and modify later.
