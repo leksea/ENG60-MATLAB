@@ -18,6 +18,7 @@ SDC *MATLAB Programming for Engineers* - Pratap *Getting Started with MATLAB*
 
 ---
 
+CHAPTERBREAKMARK
 
 ## Table of Contents
 - [Syllabus](#syllabus)
@@ -265,6 +266,9 @@ SDC *MATLAB Programming for Engineers* - Pratap *Getting Started with MATLAB*
   - [Final exam learning outcomes](#final-exam-learning-outcomes)
   - [Part 1: Infectious World War Z](#part-1-infectious-world-war-z)
   - [Part 2: Bacteria Growth and Interpretation](#part-2-bacteria-growth-and-interpretation)
+- [HO — Final: Radioactive Blast Concentration and Safety Zones](#ho--final-radioactive-blast-concentration-and-safety-zones)
+  - [Problem 1: Concentration vs. time](#problem-1-concentration-vs-time)
+  - [Problem 2: Interactive Safety Zone Calculator](#problem-2-interactive-safety-zone-calculator)
 
 
 ---
@@ -345,6 +349,7 @@ Uses MATLAB to teach computer-based problem solving for science and engineering:
 | Sample Midterm | 100 | Canvas HO | [HO — Midterm Example](#ho--midterm-example) |
 | Midterm | 5 | Canvas HO | [HO — Midterm](#ho--midterm) |
 | Sample Final (extra credit Wk14) | 100 | Canvas HO | [HO — Sample Final: Infectious World War Z and Bacteria Growth](#ho--sample-final-infectious-world-war-z-and-bacteria-growth) |
+| Final Hands-on (radioactive blast) | 100 | Canvas HO | [HO — Final: Radioactive Blast Concentration and Safety Zones](#ho--final-radioactive-blast-concentration-and-safety-zones) |
 | Object-Oriented Prog | 100 | Canvas HO | [HO — Object-Oriented Programming in Matlab](#ho--object-oriented-programming-in-matlab) |
 | Numerical Integration | 100 | Canvas HO | [HO — Numerical Integration](#ho--numerical-integration) |
 
@@ -785,6 +790,7 @@ Topics: ls mkdir * path; importing - exporting
 
 
 
+CHAPTERBREAKMARK
 
 
 ## Contents
@@ -904,6 +910,7 @@ ans =
 
 
 
+CHAPTERBREAKMARK
 
 
 ## Contents
@@ -968,6 +975,7 @@ ans =
 
 
 
+CHAPTERBREAKMARK
 
 
 ## Contents
@@ -1592,6 +1600,7 @@ cm/s units
 
 
 
+CHAPTERBREAKMARK
 
 
 ## Contents
@@ -1984,6 +1993,7 @@ HorizontalDistance =
 
 
 
+CHAPTERBREAKMARK
 
 
 ## Contents
@@ -2966,6 +2976,7 @@ V_yd3 =
 
 
 
+CHAPTERBREAKMARK
 
 
 ## Contents
@@ -3036,6 +3047,7 @@ This week you will do some Engineering Economic Analysis and see how computers i
 
 
 
+CHAPTERBREAKMARK
 
 
 ## Contents
@@ -4953,6 +4965,7 @@ This solution makes two tables, because rooms and cars have different fields. `s
 
 
 
+CHAPTERBREAKMARK
 
 
 ## Contents
@@ -6003,6 +6016,7 @@ x =
 
 
 
+CHAPTERBREAKMARK
 
 
 ## Contents
@@ -7068,6 +7082,7 @@ Potatoes **$1/lb**, beets **$2/lb**, asparagus **$5/lb**. Check Monday: 8 + 6 + 
 
 
 
+CHAPTERBREAKMARK
 
 
 ## Contents
@@ -8143,6 +8158,7 @@ ans =
 
 
 
+CHAPTERBREAKMARK
 
 
 ## Contents
@@ -8255,6 +8271,7 @@ axis equal
 
 
 
+CHAPTERBREAKMARK
 
 
 ## Contents
@@ -8347,6 +8364,7 @@ numIntegrate =
 
 
 
+CHAPTERBREAKMARK
 
 
 ## Contents
@@ -9765,6 +9783,7 @@ c =
 
 
 
+CHAPTERBREAKMARK
 
 
 ## Contents
@@ -10077,6 +10096,7 @@ diary off
 
 
 
+CHAPTERBREAKMARK
 
 
 ## Contents
@@ -10723,6 +10743,7 @@ Files not present$\rightarrow$ approach only:
 
 
 
+CHAPTERBREAKMARK
 
 
 ## Contents
@@ -11947,6 +11968,7 @@ writecell(out, 'MortalityClean.xlsx')
 
 
 
+CHAPTERBREAKMARK
 
 
 ## Contents
@@ -12328,6 +12350,7 @@ legend('Box', 'off')
 
 
 
+CHAPTERBREAKMARK
 
 
 ## Contents
@@ -12902,6 +12925,7 @@ $T(t) = 0.004065\,t^3 - 0.1064\,t^2 + 0.9818\,t - 0.9597$, R-square 0.8721.
 
 
 
+CHAPTERBREAKMARK
 
 
 ## Contents
@@ -13583,6 +13607,7 @@ ans =
 
 
 
+CHAPTERBREAKMARK
 
 
 ## Contents
@@ -14049,6 +14074,7 @@ grid on
 
 
 
+CHAPTERBREAKMARK
 
 
 ## Contents
@@ -14184,6 +14210,7 @@ grid on
 
 
 
+CHAPTERBREAKMARK
 
 
 ## Contents
@@ -15791,6 +15818,7 @@ ans =
 
 
 
+CHAPTERBREAKMARK
 
 
 ## Contents
@@ -15900,6 +15928,7 @@ grid on
 
 
 
+CHAPTERBREAKMARK
 
 
 ## Contents
@@ -16540,6 +16569,7 @@ b = A(A >= 30 & A <= 50);
 
 
 
+CHAPTERBREAKMARK
 
 
 ## Contents
@@ -16950,6 +16980,7 @@ cellplot(C)
 
 
 
+CHAPTERBREAKMARK
 
 
 ## Contents
@@ -17612,6 +17643,7 @@ exp_A =
 
 
 
+CHAPTERBREAKMARK
 
 
 ## Contents
@@ -18337,6 +18369,7 @@ figure, plot(t,z(:,1))
 
 
 
+CHAPTERBREAKMARK
 ## Contents
 
 - [Pratap Chapter 6 — Graphics](#pratap-chapter-6--graphics)
@@ -18489,7 +18522,7 @@ axis([-5 inf -inf 22])      % x lower and y upper set, others automatic
 - Other tools in menu bar: text (A), arrow, line.
 - Also from command line: `plotedit`, `propedit`.
 
-![Figure 6.1 — figure window menu bar with plot editing tools](media/pratap_ch06_fig6_1_menu_bar.png)
+*(Figure missing: Figure 6.1 — figure window menu bar with plot editing tools)*
 
 *Fig. 6.1 (p. 178): screenshot of the Figure window menu bar (arrow = plot editor, plot data cursor, rotate 3-D, insert legend, insert colorbar).*
 
@@ -19723,6 +19756,7 @@ end
 
 *The scan (Ch. 6-1, pp. 175-227) has no exercise pages.*
 
+CHAPTERBREAKMARK
 
 
 ## Contents
@@ -19858,3 +19892,255 @@ legend('Location','northwest')
 - Plot: 11 rising exponential curves, fanning out after t = 1.5. Recreate in MATLAB and screenshot code plus figure for the 1-page PDF. Optional: `set(gca,'YScale','log')` shows the curves as straight lines.
 
 </details>
+
+CHAPTERBREAKMARK
+## Contents
+
+- [HO — Final: Radioactive Blast Concentration and Safety Zones](#ho--final-radioactive-blast-concentration-and-safety-zones)
+  - [Problem 1: Concentration vs. time](#problem-1-concentration-vs-time)
+  - [Problem 2: Interactive Safety Zone Calculator](#problem-2-interactive-safety-zone-calculator)
+
+## Grading Rubric - Handout (100 pts)
+
+| Handout | Pts | Source | Notebook link |
+|---|---|---|---|
+| Final Hands-on (radioactive blast) | 100 | Canvas HO | [HO — Final: Radioactive Blast Concentration and Safety Zones](#ho--final-radioactive-blast-concentration-and-safety-zones) |
+
+## HO — Final: Radioactive Blast Concentration and Safety Zones
+
+**Name:** Alexandra Yakovleva
+**Date:** December 1, 2026
+
+### Problem statement
+
+"You are located 50 miles away from the blast area with particle count of $1.2 \times 10^9$ radioactive particles growing from a 1 mile to a 50 mile radius. The area is increasing two miles in radius every hour. Show a graphic (multiple PLOT) of the decreasing concentration hour by hour (plot concentration vs time) until it reaches your location. Use this formula for the different megaton blasts from 1 to 10 kilotons with radioactive particles being generated by the formula $= a \cdot 1.2 \times 10^9$ ($0 \le a \le 10$) where $a$ = kilotons of blast."
+
+### Given values
+
+| Item | Value |
+|---|---|
+| distance to blast area | 50 miles |
+| particle count for $a = 1$ kt | $1.2 \times 10^9$ particles |
+| starting radius | 1 mile |
+| radius growth rate | 2 miles per hour |
+| blast yields | $a = 1$ to $10$ kt |
+
+### Problem 1: Concentration vs. time
+
+#### Mathematical Breakdown
+
+1. **Linear Radius Growth, $r(t)$:** Starts at $1\text{ mile}$ at $t = 0\text{ hr}$ and increases by $2\text{ miles/hour}$:
+   $$r(t) = 1 + 2t$$
+
+2. **Time to Reach Your Location ($50\text{ miles}$):** Set $r(t) = 50$ and solve for $t$:
+   $$50 = 1 + 2t \implies t = \frac{49}{2} = 24.5\text{ hours}$$
+
+3. **Expanding Circular Area, $A(t)$:** Area of a circle with radius $r(t)$:
+   $$A(t) = \pi [r(t)]^2 = \pi (1 + 2t)^2\text{ sq mi}$$
+
+4. **Total Radioactive Particles, $N(a)$:** Scales linearly with blast yield $a$ ($1 \le a \le 10\text{ kilotons}$):
+   $$N(a) = a \cdot 1.2 \times 10^9\text{ particles}$$
+
+5. **Particle Concentration Over Time, $C(a, t)$:** Particles per square mile. The concentration falls as the inverse square of the radius, and the radius grows linearly with time:
+   $$C(a, t) = \frac{N(a)}{A(t)} = \frac{a \cdot 1.2 \times 10^9}{\pi (1 + 2t)^2}$$
+
+#### Sample Values Table
+
+| Time $t$ (hrs) | Radius $r$ (mi) | Area $A$ ($\text{mi}^2$) | Concentration ($a = 1\text{ kt}$) | Concentration ($a = 10\text{ kt}$) |
+| :--- | :--- | :--- | :--- | :--- |
+| **0** | 1 | 3.14 | $3.82 \times 10^8$ | $3.82 \times 10^9$ |
+| **1** | 3 | 28.27 | $4.24 \times 10^7$ | $4.24 \times 10^8$ |
+| **2** | 5 | 78.54 | $1.53 \times 10^7$ | $1.53 \times 10^8$ |
+| **10** | 21 | 1,385.44 | $8.66 \times 10^5$ | $8.66 \times 10^6$ |
+| **24.5** | 50 | 7,853.98 | $1.53 \times 10^5$ | $1.53 \times 10^6$ |
+
+#### MATLAB Code
+
+```matlab
+% ENGR 60 MATLAB FINAL - PROBLEM #1
+clear; clc; close all;
+
+% Define time vector (hour by hour until radius reaches 50 miles)
+% Since r(t) = 1 + 2*t, r = 50 occurs at t = 24.5 hours
+t = 0:1:24.5;          % Hour-by-hour time steps
+if t(end) ~= 24.5
+    t = [t, 24.5];     % Ensures the plot goes all the way to r = 50 miles (t = 24.5 hrs)
+end
+
+r = 1 + 2*t;           % Radius expanding 2 miles per hour starting from 1 mile
+Area = pi * (r.^2);    % Circular area in square miles
+
+% Blast yields 'a' from 1 to 10 kilotons
+a_values = 1:1:10;
+
+figure('Position', [100 100 1200 500]);
+
+for k = 1:2                                  % k = 1: linear scale, k = 2: log scale
+    subplot(1, 2, k);
+    hold on;
+    for a = a_values
+        particles = a * 1.2e9;
+        concentration = particles ./ Area;
+        plot(t, concentration, '-o', 'LineWidth', 2, 'DisplayName', ['a = ' num2str(a) ' kt']);
+    end
+    hold off;
+    grid on;
+    xlabel('Time (hours)');
+    ylabel('Particle Concentration (particles / sq mile)');
+    legend('show', 'Location', 'northeast', 'Box', 'off');
+    if k == 1
+        title('Linear scale');
+    else
+        set(gca, 'YScale', 'log');
+        title('Log scale');
+    end
+end
+sgtitle('Radioactive Particle Concentration vs. Time');
+
+```
+
+#### Results
+
+![Concentration vs time: linear scale (left) and log scale (right)](media/ho_final_problem1.png)
+
+### Problem 2: Interactive Safety Zone Calculator
+
+#### Problem 2 Statement
+
+> Are you in a safe location (see below)?
+>
+> You now write a program where your boss can enter/input the number of kilotons and the distance to derive the particle concentration count.
+>
+> After the prompts of kilotons and distance, the output states:
+>
+> `President Jones, for your ______ kiloton blast at _____ miles, your particle concentration is ________ and you are in the ______ zone.`
+>
+> The output states the "CONCENTRATION COUNT" and:
+> * If it's above $10^6$, it outputs `"DANGER ZONE"`
+> * If it's above $10^5$ it outputs `"WARNING ZONE"`
+> * If it's below $10^5$ it outputs `"SAFETY ZONE"`
+
+#### Mathematical Breakdown
+
+1. **User Inputs:**
+   * $a$ = blast yield in kilotons
+   * $d$ = distance from blast in miles (replaces $r$)
+
+2. **Static Area at Distance $d$:**
+   $$A(d) = \pi d^2\text{ sq mi}$$
+
+3. **Instantaneous Particle Concentration, $C(a, d)$:**
+   $$C(a, d) = \frac{a \cdot 1.2 \times 10^9}{\pi d^2}\text{ particles/sq mi}$$
+
+4. **Piecewise Zone Classification:**
+   $$\text{Zone}(C) = \begin{cases} \text{DANGER ZONE}, & C > 10^6 \\ \text{WARNING ZONE}, & 10^5 < C \le 10^6 \\ \text{SAFETY ZONE}, & C \le 10^5 \end{cases}$$
+
+#### MATLAB Code
+
+```matlab
+% ENGR 60 MATLAB FINAL - PROBLEM #2 (With Interactive Prompts & Zone Plot)
+clear; clc; close all;
+
+% 1. Prompt the user (President Jones) for kilotons and distance
+kilotons = input('Enter the number of kilotons of the blast: ');
+distance = input('Enter your distance from the blast in miles: ');
+
+% 2. Calculate total particles, circular area, and concentration
+particles = kilotons * 1.2e9;
+area = pi * (distance^2);
+concentration = particles / area;
+
+% 3. Determine the safety zone based on concentration thresholds
+if concentration > 1e6
+    zone = 'DANGER ZONE';
+elseif concentration > 1e5
+    zone = 'WARNING ZONE';
+else
+    zone = 'SAFETY ZONE';
+end
+
+% 4. Output the exact required statement
+fprintf('\nPresident Jones, for your %.2f kiloton blast at %.2f miles, your particle concentration is %.2e and you are in the %s.\n', ...
+    kilotons, distance, concentration, zone);
+
+% 5. Visualize the Blast Radius & Safety Zones around Saratoga, CA
+r_danger  = sqrt((kilotons * 1.2e9) / (pi * 1e6));
+r_warning = sqrt((kilotons * 1.2e9) / (pi * 1e5));
+
+theta = linspace(0, 2*pi, 300);
+
+figure;
+hold on;
+axis equal;
+
+% Plot Warning Zone outer boundary (Yellow/Orange)
+x_warn = r_warning * cos(theta);
+y_warn = r_warning * sin(theta);
+fill(x_warn, y_warn, [1 0.85 0.4], 'FaceAlpha', 0.35, 'EdgeColor', [0.9 0.6 0], 'LineWidth', 1.5, ...
+    'DisplayName', sprintf('Warning Zone (r \\leq %.1f mi)', r_warning));
+
+% Plot Danger Zone inner boundary (Red)
+x_dang = r_danger * cos(theta);
+y_dang = r_danger * sin(theta);
+fill(x_dang, y_dang, [1 0.3 0.3], 'FaceAlpha', 0.45, 'EdgeColor', 'r', 'LineWidth', 1.5, ...
+    'DisplayName', sprintf('Danger Zone (r \\leq %.1f mi)', r_danger));
+
+% Plot Blast Epicenter (Saratoga, CA)
+plot(0, 0, 'kp', 'MarkerSize', 12, 'MarkerFaceColor', 'k', ...
+    'DisplayName', 'Blast Origin (Saratoga, CA)');
+
+% Plot User's Location (placed at distance along East axis)
+plot(distance, 0, 'bo', 'MarkerSize', 10, 'MarkerFaceColor', 'b', ...
+    'DisplayName', sprintf('Your Location (%.1f mi - %s)', distance, zone));
+
+% Format axes and background (Light green = Safety Zone)
+max_extent = max(r_warning, distance) * 1.25;
+xlim([-max_extent, max_extent]);
+ylim([-max_extent, max_extent]);
+set(gca, 'Color', [0.92 0.98 0.92]);
+
+grid on;
+title(sprintf('Radiation Dispersion Zones for %.1f kt Blast (Saratoga, CA)', kilotons));
+xlabel('East-West Distance from Saratoga (miles)');
+ylabel('North-South Distance from Saratoga (miles)');
+legend('show', 'Location', 'northeastoutside');
+hold off;
+```
+
+#### Sample runs (tested for 50 kt)
+
+**Run 1:**
+
+```text
+Enter the number of kilotons of the blast: 50
+Enter your distance from the blast in miles: 20
+President Jones, for your 50.00 kiloton blast at 20.00 miles, your particle concentration is 4.77e+07 and you are in the DANGER ZONE.
+```
+
+**Run 2:**
+
+```text
+Enter the number of kilotons of the blast: 50
+Enter your distance from the blast in miles: 200
+
+President Jones, for your 50.00 kiloton blast at 200.00 miles, your particle concentration is 4.77e+05 and you are in the WARNING ZONE.
+```
+
+**Run 3:**
+
+```text
+Enter the number of kilotons of the blast: 50
+Enter your distance from the blast in miles: 500
+
+President Jones, for your 50.00 kiloton blast at 500.00 miles, your particle concentration is 7.64e+04 and you are in the SAFETY ZONE.
+```
+
+#### Plot
+
+![Problem 2: danger and warning zones around the blast, with your location marked](media/ho_final_problem2.png)
+
+### Optional: image of the explosion
+
+![Explosion](media/blast.png)
+
+[Back to Grading Rubric](#grading-rubric) · [Back to Table of Contents](#table-of-contents)
